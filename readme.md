@@ -1,12 +1,10 @@
 # Customer Retention Intelligence System
 
-An end-to-end, production-oriented customer retention intelligence system. The
-implemented foundation currently provides validated data ingestion, reproducible
-development/hold-out splitting, exploratory notebooks, automated development-data
-EDA, reproducible statistical reporting, and reusable feature preprocessing.
-Classical and PyTorch ANN experiments with local MLflow tracking are
-implemented. Development-only optimization, provisional calibration, and
-threshold selection are available; recommendation capabilities remain planned.
+An end-to-end customer retention intelligence system with validated data
+pipelines, a frozen sigmoid-calibrated XGBoost model, prediction-bound SHAP
+explanations, constrained retention recommendations, PostgreSQL persistence, and
+a versioned FastAPI backend. The API exposes the existing services without
+reimplementing model, explanation, or recommendation logic.
 
 ## Business Objective
 
@@ -43,16 +41,16 @@ IBM Telco Customer Churn dataset.
   extended search, and a precision-constrained recall operating point
 - Development-only error, calibration, segment, learning-curve, and model-capacity
   diagnostics; frozen selection in `configs/selected_model.yaml`
+- Frozen model artifact with a full-precision operating threshold, immutable
+  prediction snapshots, persisted explanations, and recommendation history
+- Versioned FastAPI endpoints for health/readiness, model metadata, customers,
+  predictions, explanations, and optional retention recommendations
+- Process-scoped model/explainer startup, database pooling, API-key protection
+  in deployment mode, bounded inference, request IDs, and safe JSON errors
 
-## Planned Capabilities
+## Next Capabilities
 
-- Final customer churn probability model and held-out evaluation
-- Customer risk segmentation
-- Further deep learning architecture comparison
-- Customer-level SHAP explanations
-- LLM-powered Next-Best-Action recommendations
-- Model versioning and registry
-- REST API and interactive analytics dashboard
+- Interactive Streamlit dashboard
 - Data drift and model performance monitoring
 - Automated testing and CI/CD
 
@@ -132,7 +130,9 @@ XGBoost with 535 depth-one trees and a full-precision threshold of
 configuration records all hyperparameters, hashes, score conventions, and
 source MLflow runs. Generated diagnostics are in
 `reports/generated/model_diagnostics/` when the development artifacts are present.
-The held-out split has not been evaluated.
+The frozen artifact's approved aggregate evaluation metrics are documented in
+[the final model card](docs/final_model_card.md); the REST API does not expose
+held-out observations.
 Depth 2–5 raised training AP but reduced validation AP; additional trees
 plateaued. Exact predictor profiles with conflicting labels and probability
 overlap limit discrimination with the recorded features. Mean fold AP is
@@ -159,6 +159,12 @@ ruff format --check .
 python -m pip check
 git diff --check
 ```
+
+## REST API
+
+See [API installation, configuration, authentication, and endpoint examples](docs/api.md).
+Start the local service with `python -m retention.api`; API development does not
+require `GOOGLE_API_KEY`. Gemini calls are deferred for manual owner verification.
 
 `scripts/test_suite.sh` runs the complete suite once with statement and branch
 coverage. It sets OpenMP, BLAS, and related native thread pools to one thread

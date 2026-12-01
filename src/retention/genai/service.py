@@ -8,6 +8,7 @@ import hashlib
 import json
 import time
 from dataclasses import dataclass
+from datetime import datetime
 from uuid import UUID, uuid4
 
 from sqlalchemy import select
@@ -38,6 +39,9 @@ class RecommendationResult:
     latency_ms: float
     input_tokens: int | None
     output_tokens: int | None
+    prompt_version: str
+    policy_version: str
+    created_at: datetime
 
 
 def _result(row: RecommendationRecord) -> RecommendationResult:
@@ -52,6 +56,9 @@ def _result(row: RecommendationRecord) -> RecommendationResult:
         row.latency_ms,
         row.input_tokens,
         row.output_tokens,
+        row.prompt_version,
+        row.policy_version,
+        row.created_at,
     )
 
 

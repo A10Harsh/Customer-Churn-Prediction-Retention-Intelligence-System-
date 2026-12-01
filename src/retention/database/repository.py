@@ -45,6 +45,17 @@ def upsert_customer(session: Session, external_id: str, predictors: dict) -> Cus
     return session.scalars(statement.execution_options(populate_existing=True)).one()
 
 
+def create_customer(session: Session, external_id: str, predictors: dict) -> Customer:
+    """Insert a customer without overwriting an existing external identifier."""
+    customer = Customer(
+        external_id=_identifier(external_id),
+        **model_values(validate_predictors(predictors)),
+    )
+    session.add(customer)
+    session.flush()
+    return customer
+
+
 def update_customer(
     session: Session, external_id: str, predictors: dict
 ) -> Customer | None:

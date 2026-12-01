@@ -1,0 +1,13 @@
+environment: development
+host: 127.0.0.1
+port: 8000
+api_prefix: /api/v1
+auth_required: false
+max_batch_size: 100
+default_page_size: 50
+max_page_size: 100
+max_offset: 10000
+request_timeout_seconds: 30
+max_request_bytes: 1000000
+allowed_origins:
+  - http://localhost:8501
