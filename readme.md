@@ -163,6 +163,13 @@ git diff --check
 ## REST API
 
 See [API installation, configuration, authentication, and endpoint examples](docs/api.md).
+
+## Streamlit dashboard
+
+The six-page dashboard consumes FastAPI only. See [dashboard setup, KPI definitions,
+and workflows](docs/dashboard.md). Start FastAPI, then run
+`streamlit run app/streamlit_app.py` from the repository root. Manual
+recommendation generation is disabled by default.
 Start the local service with `python -m retention.api`; API development does not
 require `GOOGLE_API_KEY`. Gemini calls are deferred for manual owner verification.
 

@@ -73,6 +73,7 @@ All business endpoints are under `/api/v1`.
 | `GET /health/live` | Process liveness. |
 | `GET /health/ready` | Frozen model and PostgreSQL readiness; optional GenAI configuration status. Returns `503` if model or DB is unavailable. |
 | `GET /api/v1/model/info` | Frozen model/version/fingerprints, threshold, and the approved aggregate model-card metrics. |
+| `GET /api/v1/dashboard/portfolio?limit=20&offset=0` | Read-only current portfolio aggregates and a bounded priority queue based on each customer's latest prediction. |
 | `POST /api/v1/customers` | Create a customer; duplicate external IDs return `409`. |
 | `GET /api/v1/customers?limit=50&offset=0` | Deterministically ordered customer page. |
 | `GET /api/v1/customers/{customer_id}` | Retrieve by the external customer identifier. |
