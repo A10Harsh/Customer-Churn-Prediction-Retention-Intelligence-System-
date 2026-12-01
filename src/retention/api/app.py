@@ -17,6 +17,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from retention.api.config import APISettings
 from retention.api.customers import router as customers_router
+from retention.api.dashboard import router as dashboard_router
 from retention.api.dependencies import require_api_key
 from retention.api.errors import APIError
 from retention.api.middleware import RequestContextMiddleware
@@ -150,6 +151,10 @@ def create_app(
             {
                 "name": "recommendations",
                 "description": "Optional recommendation generation and history.",
+            },
+            {
+                "name": "dashboard",
+                "description": "Read-only current portfolio analytics.",
             },
         ],
         openapi_url="/openapi.json",
@@ -295,6 +300,7 @@ def create_app(
 
     application.include_router(customers_router, prefix=api_settings.api_prefix)
     application.include_router(predictions_router, prefix=api_settings.api_prefix)
+    application.include_router(dashboard_router, prefix=api_settings.api_prefix)
     return application
 
 

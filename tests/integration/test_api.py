@@ -611,3 +611,51 @@ def test_missing_runtime_resources_return_safe_unavailable_responses(
     assert unavailable.json()["error_code"] == "DATABASE_UNAVAILABLE"
     assert api_client.get("/health/ready").status_code == 503
     application.state.session_factory = original_factory
+
+
+def test_dashboard_portfolio_uses_latest_prediction_per_customer(api_client):
+    baseline = api_client.get("/api/v1/dashboard/portfolio").json()
+    first = synthetic_customer(f"API-PORTFOLIO-A-{uuid4().hex}")
+    second = synthetic_customer(f"API-PORTFOLIO-B-{uuid4().hex}")
+    unscored = synthetic_customer(f"API-PORTFOLIO-C-{uuid4().hex}")
+    for customer in (first, second, unscored):
+        assert api_client.post("/api/v1/customers", json=customer).status_code == 201
+    one = api_client.post(
+        "/api/v1/predictions", json={"customer_id": first["external_id"]}
+    ).json()
+    repeated = api_client.post(
+        "/api/v1/predictions", json={"customer_id": first["external_id"]}
+    ).json()
+    two = api_client.post(
+        "/api/v1/predictions", json={"customer_id": second["external_id"]}
+    ).json()
+    assert one["churn_probability"] == repeated["churn_probability"]
+    response = api_client.get("/api/v1/dashboard/portfolio", params={"limit": 1})
+    assert response.status_code == 200, response.json()
+    report = response.json()
+    assert report["total_customers"] == baseline["total_customers"] + 3
+    assert report["scored_customers"] == baseline["scored_customers"] + 2
+    assert report["high_risk_customers"] == baseline["high_risk_customers"] + sum(
+        item["predicted_churn"] for item in (repeated, two)
+    )
+    weighted_total = (
+        (baseline["average_probability"] or 0) * baseline["scored_customers"]
+        + repeated["churn_probability"]
+        + two["churn_probability"]
+    )
+    assert report["average_probability"] == pytest.approx(
+        weighted_total / report["scored_customers"]
+    )
+    assert len(report["priority_customers"]) == 1
+    assert (
+        sum(group["customers"] for group in report["class_distribution"])
+        == report["scored_customers"]
+    )
+    assert (
+        sum(group["customers"] for group in report["contract_distribution"])
+        == report["scored_customers"]
+    )
+    assert (
+        api_client.get("/api/v1/dashboard/portfolio", params={"limit": 101}).status_code
+        == 422
+    )
