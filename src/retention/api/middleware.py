@@ -7,6 +7,7 @@ from uuid import uuid4
 
 from starlette.responses import JSONResponse
 
+from retention.monitoring.operational import record_request
 from retention.utils.logger import get_logger
 
 logger = get_logger(__name__)
@@ -114,6 +115,12 @@ class RequestContextMiddleware:
     @staticmethod
     def _log(scope, request_id: str, started: float, status_code: int) -> None:
         duration_ms = (time.perf_counter() - started) * 1000
+        record_request(
+            scope.get("path", ""),
+            status_code,
+            duration_ms,
+            method=scope.get("method", "GET"),
+        )
         logger.info(
             "request_id=%s method=%s status=%s duration_ms=%.3f",
             request_id,

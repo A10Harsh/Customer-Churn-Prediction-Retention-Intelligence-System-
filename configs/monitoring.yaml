@@ -1,0 +1,15 @@
+policy_version: "1"
+window_days: 30
+min_unique_customers: 100
+max_events: 100000
+numerical_drift_p_value: 0.05
+categorical_drift_p_value: 0.05
+feature_drift_warning_pct: 20
+feature_drift_critical_pct: 50
+psi_warning: 0.10
+psi_critical: 0.25
+latency_p95_warning_ms: 200
+latency_p95_critical_ms: 500
+http_5xx_warning_pct: 1
+http_5xx_critical_pct: 5
+report_dir: reports/generated/monitoring

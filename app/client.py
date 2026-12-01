@@ -172,3 +172,14 @@ class APIClient:
         return self._request(
             "POST", f"/api/v1/predictions/{self._id(prediction_id)}/recommendation"
         )
+
+    def monitoring_status(self):
+        return self._request("GET", "/api/v1/monitoring/status")
+
+    def monitoring_latest(self):
+        return self._request("GET", "/api/v1/monitoring/latest")
+
+    def monitoring_history(self, *, limit=20, offset=0):
+        return self._request(
+            "GET", "/api/v1/monitoring/history", params=self._page(limit, offset)
+        )

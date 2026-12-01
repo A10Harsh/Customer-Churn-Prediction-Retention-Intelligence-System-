@@ -147,7 +147,8 @@ def test_all_pages_render_when_backend_is_unavailable(monkeypatch):
         str(Path(__file__).resolve().parents[2] / "app" / "streamlit_app.py")
     ).run(timeout=30)
     pages = app.sidebar.radio[0].options
-    assert len(pages) == 6
+    assert len(pages) == 7
+    assert "Model Monitoring" in pages
     for page in pages:
         app.sidebar.radio[0].set_value(page).run(timeout=30)
         assert not app.exception

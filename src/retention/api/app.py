@@ -21,6 +21,7 @@ from retention.api.dashboard import router as dashboard_router
 from retention.api.dependencies import require_api_key
 from retention.api.errors import APIError
 from retention.api.middleware import RequestContextMiddleware
+from retention.api.monitoring import router as monitoring_router
 from retention.api.predictions import router as predictions_router
 from retention.api.schemas import ModelInfoResponse
 from retention.database.connection import (
@@ -151,6 +152,10 @@ def create_app(
             {
                 "name": "recommendations",
                 "description": "Optional recommendation generation and history.",
+            },
+            {
+                "name": "monitoring",
+                "description": "Read-only generated monitoring summaries.",
             },
             {
                 "name": "dashboard",
@@ -301,6 +306,7 @@ def create_app(
     application.include_router(customers_router, prefix=api_settings.api_prefix)
     application.include_router(predictions_router, prefix=api_settings.api_prefix)
     application.include_router(dashboard_router, prefix=api_settings.api_prefix)
+    application.include_router(monitoring_router, prefix=api_settings.api_prefix)
     return application
 
 
