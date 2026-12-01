@@ -43,6 +43,10 @@ dashboard = [
     "httpx>=0.27,<1",
 ]
 
+monitoring = [
+    "evidently>=0.7.23,<0.8",
+]
+
 analysis = [
     "matplotlib>=3.8,<4",
     "seaborn>=0.13,<1",

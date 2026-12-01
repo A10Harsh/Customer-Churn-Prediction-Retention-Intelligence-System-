@@ -15,6 +15,7 @@ from app.pages import (  # noqa: E402
     churn_prediction,
     customer_explorer,
     executive_overview,
+    model_monitoring,
     model_performance,
     retention_actions,
     risk_explainability,
@@ -59,6 +60,7 @@ PAGES = {
     "Risk Explainability": risk_explainability,
     "Retention Actions": retention_actions,
     "Model Performance": model_performance,
+    "Model Monitoring": model_monitoring,
 }
 
 with st.sidebar:
