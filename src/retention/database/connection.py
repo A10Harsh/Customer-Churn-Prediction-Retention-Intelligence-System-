@@ -39,7 +39,12 @@ def database_url(*, test: bool = False) -> str:
     return value
 
 
-def create_database_engine(url: str | None = None, *, test: bool = False) -> Engine:
+def create_database_engine(
+    url: str | None = None,
+    *,
+    test: bool = False,
+    check_connectivity: bool = True,
+) -> Engine:
     value = url if url is not None else database_url(test=test)
     try:
         parsed = make_url(value)
@@ -58,13 +63,14 @@ def create_database_engine(url: str | None = None, *, test: bool = False) -> Eng
     engine = create_engine(
         value, pool_pre_ping=True, pool_size=5, max_overflow=5, pool_recycle=1800
     )
-    try:
-        with engine.connect() as connection:
-            connection.execute(text("SELECT 1"))
-    except SQLAlchemyError as exc:
-        engine.dispose()
-        logger.error("Database connection failed")
-        raise ConnectionError("Database connection failed") from exc
+    if check_connectivity:
+        try:
+            with engine.connect() as connection:
+                connection.execute(text("SELECT 1"))
+        except SQLAlchemyError as exc:
+            engine.dispose()
+            logger.error("Database connection failed")
+            raise ConnectionError("Database connection failed") from exc
     return engine
 
 

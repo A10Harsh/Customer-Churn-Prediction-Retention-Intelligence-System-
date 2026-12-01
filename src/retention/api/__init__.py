@@ -1,0 +1,1 @@
+"""Production-oriented FastAPI integration."""
