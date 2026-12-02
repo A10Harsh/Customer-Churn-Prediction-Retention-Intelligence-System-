@@ -251,3 +251,41 @@ The recommendation service proposes policy-constrained actions from saved predic
 ## Model monitoring
 
 Phase 12 provides an offline monitoring CLI, authenticated read-only API summaries, and a Model Monitoring dashboard page. Run `PYTHONPATH=src .venv/bin/python -m retention.monitoring` after configuring PostgreSQL; see [docs/monitoring.md](docs/monitoring.md) for reference provenance, statistical methods, policies, and limitations. Synthetic checks: `--demo stable` and `--demo shifted`.
+
+## Local application startup
+
+Prerequisites: Python 3.11 dependencies installed in the existing `.venv`, a
+configured `.env` with `DATABASE_URL`, a running PostgreSQL database with the
+existing migrations applied, and the frozen model files present. Startup checks
+the model SHA256, database connection, and both ports. It does not install
+packages, migrate the database, or call Gemini.
+
+From any working directory, use these repository-relative commands:
+
+```bash
+bash scripts/run_app.sh
+```
+
+The command stays in the foreground. It starts FastAPI first, waits up to 90
+seconds for `/health/ready`, then starts Streamlit and waits for its health
+endpoint. By default the URLs are `http://127.0.0.1:8000` and
+`http://127.0.0.1:8501`. Press Ctrl+C to stop both, or run this in another
+terminal:
+
+```bash
+bash scripts/stop_app.sh
+```
+
+Set `API_PORT` and `STREAMLIT_PORT` to choose different ports; for example,
+`API_PORT=18000 STREAMLIT_PORT=18501 bash scripts/run_app.sh`. `API_HOST` uses
+the existing API configuration. `APP_STARTUP_TIMEOUT` sets each startup wait in
+seconds (1–300). Shell environment values take precedence over `.env`. The
+launcher sends the existing `API_KEY` to the local dashboard as
+`DASHBOARD_API_KEY` when the latter is unset; neither value is printed.
+
+Logs and PID records are in the Git-ignored `.runtime/` directory (`api.log` and
+`streamlit.log`). If startup fails, inspect those logs and check PostgreSQL,
+model artifacts, and port availability. An occupied port is reported and its
+owner is left running. `stop_app.sh` checks each recorded PID, start time, and
+command before stopping it; repeated calls and stale PID files are safe. The
+scripts manage only this local FastAPI/Streamlit pair and never stop PostgreSQL.

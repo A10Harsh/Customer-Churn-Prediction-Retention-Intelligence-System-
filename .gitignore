@@ -71,3 +71,7 @@ mlflow.db
 # Local PostgreSQL backups
 /database_dumps/
 *.pgdump
+
+# Local application launcher state and logs
+/.runtime/
+/.runtime.preflight.log
