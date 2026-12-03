@@ -1,0 +1,487 @@
+[
+  {
+    "rep": 1,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.1MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.23%"
+    },
+    "cgroup": {
+      "current_bytes": 215089152,
+      "peak_bytes": 220557312,
+      "server_rss_bytes": 308170752
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 1,
+    "stage": "single",
+    "latencies_ms": [
+      64.3
+    ],
+    "stats": {
+      "MemUsage": "198.9MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.38%"
+    },
+    "cgroup": {
+      "current_bytes": 217636864,
+      "peak_bytes": 223436800,
+      "server_rss_bytes": 312840192
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 1,
+    "stage": "batch100",
+    "latencies_ms": [
+      146.9
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.29%"
+    },
+    "cgroup": {
+      "current_bytes": 219078656,
+      "peak_bytes": 224952320,
+      "server_rss_bytes": 314138624
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 1,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      36.9
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.34%"
+    },
+    "cgroup": {
+      "current_bytes": 218533888,
+      "peak_bytes": 224952320,
+      "server_rss_bytes": 314646528
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 1,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      14.0,
+      11.4,
+      12.5,
+      10.7,
+      11.4,
+      10.9,
+      12.4,
+      10.9,
+      11.8,
+      10.4
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.29%"
+    },
+    "cgroup": {
+      "current_bytes": 219144192,
+      "peak_bytes": 225136640,
+      "server_rss_bytes": 314646528
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 2,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.3MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.29%"
+    },
+    "cgroup": {
+      "current_bytes": 214802432,
+      "peak_bytes": 220811264,
+      "server_rss_bytes": 308219904
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 2,
+    "stage": "single",
+    "latencies_ms": [
+      68.5
+    ],
+    "stats": {
+      "MemUsage": "198.9MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.42%"
+    },
+    "cgroup": {
+      "current_bytes": 217911296,
+      "peak_bytes": 223166464,
+      "server_rss_bytes": 312889344
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 2,
+    "stage": "batch100",
+    "latencies_ms": [
+      149.4
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.21%"
+    },
+    "cgroup": {
+      "current_bytes": 218615808,
+      "peak_bytes": 224563200,
+      "server_rss_bytes": 314187776
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 2,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      18.1
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.30%"
+    },
+    "cgroup": {
+      "current_bytes": 218423296,
+      "peak_bytes": 224673792,
+      "server_rss_bytes": 314695680
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 2,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      11.4,
+      9.7,
+      9.9,
+      9.6,
+      10.4,
+      10.9,
+      10.7,
+      9.5,
+      10.6,
+      10.6
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.18%"
+    },
+    "cgroup": {
+      "current_bytes": 219095040,
+      "peak_bytes": 224673792,
+      "server_rss_bytes": 314695680
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 3,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.1MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.34%"
+    },
+    "cgroup": {
+      "current_bytes": 214839296,
+      "peak_bytes": 220876800,
+      "server_rss_bytes": 308199424
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 3,
+    "stage": "single",
+    "latencies_ms": [
+      56.8
+    ],
+    "stats": {
+      "MemUsage": "198.9MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.26%"
+    },
+    "cgroup": {
+      "current_bytes": 217874432,
+      "peak_bytes": 223576064,
+      "server_rss_bytes": 312872960
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 3,
+    "stage": "batch100",
+    "latencies_ms": [
+      148.2
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.25%"
+    },
+    "cgroup": {
+      "current_bytes": 219340800,
+      "peak_bytes": 224878592,
+      "server_rss_bytes": 314175488
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 3,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      21.3
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.27%"
+    },
+    "cgroup": {
+      "current_bytes": 218816512,
+      "peak_bytes": 224878592,
+      "server_rss_bytes": 314683392
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 3,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      11.4,
+      11.2,
+      10.3,
+      10.8,
+      10.4,
+      9.6,
+      10.9,
+      10.7,
+      9.8,
+      9.4
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.21%"
+    },
+    "cgroup": {
+      "current_bytes": 218632192,
+      "peak_bytes": 224878592,
+      "server_rss_bytes": 314683392
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 4,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.1MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.23%"
+    },
+    "cgroup": {
+      "current_bytes": 215216128,
+      "peak_bytes": 220921856,
+      "server_rss_bytes": 308170752
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 4,
+    "stage": "single",
+    "latencies_ms": [
+      57.7
+    ],
+    "stats": {
+      "MemUsage": "198.9MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.36%"
+    },
+    "cgroup": {
+      "current_bytes": 217804800,
+      "peak_bytes": 223330304,
+      "server_rss_bytes": 312864768
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 4,
+    "stage": "batch100",
+    "latencies_ms": [
+      146.2
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.44%"
+    },
+    "cgroup": {
+      "current_bytes": 218877952,
+      "peak_bytes": 224624640,
+      "server_rss_bytes": 314159104
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 4,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      18.8
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.19%"
+    },
+    "cgroup": {
+      "current_bytes": 218906624,
+      "peak_bytes": 224624640,
+      "server_rss_bytes": 314667008
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 4,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      11.5,
+      10.8,
+      11.2,
+      9.5,
+      10.6,
+      10.3,
+      10.4,
+      9.4,
+      10.0,
+      11.4
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.30%"
+    },
+    "cgroup": {
+      "current_bytes": 219054080,
+      "peak_bytes": 225128448,
+      "server_rss_bytes": 314667008
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 5,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.4MiB / 7.653GiB",
+      "MemPerc": "2.51%",
+      "CPUPerc": "0.37%"
+    },
+    "cgroup": {
+      "current_bytes": 214470656,
+      "peak_bytes": 220516352,
+      "server_rss_bytes": 308125696
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 5,
+    "stage": "single",
+    "latencies_ms": [
+      73.4
+    ],
+    "stats": {
+      "MemUsage": "198.9MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.53%"
+    },
+    "cgroup": {
+      "current_bytes": 217391104,
+      "peak_bytes": 223346688,
+      "server_rss_bytes": 312803328
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 5,
+    "stage": "batch100",
+    "latencies_ms": [
+      156.7
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.52%"
+    },
+    "cgroup": {
+      "current_bytes": 218456064,
+      "peak_bytes": 224264192,
+      "server_rss_bytes": 314109952
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 5,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      20.4
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.35%"
+    },
+    "cgroup": {
+      "current_bytes": 218791936,
+      "peak_bytes": 224559104,
+      "server_rss_bytes": 314617856
+    },
+    "periodic_stats": []
+  },
+  {
+    "rep": 5,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      13.3,
+      11.4,
+      12.0,
+      10.1,
+      11.2,
+      11.2,
+      10.4,
+      11.5,
+      10.6,
+      11.0
+    ],
+    "stats": {
+      "MemUsage": "200MiB / 7.653GiB",
+      "MemPerc": "2.55%",
+      "CPUPerc": "0.27%"
+    },
+    "cgroup": {
+      "current_bytes": 219049984,
+      "peak_bytes": 224559104,
+      "server_rss_bytes": 314617856
+    },
+    "periodic_stats": []
+  }
+]

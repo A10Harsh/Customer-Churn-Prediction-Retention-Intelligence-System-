@@ -1,0 +1,154 @@
+{
+  "before_idle": {
+    "current_mib": {
+      "n": 5,
+      "median": 64.109375,
+      "min": 63.890625,
+      "max": 64.984375
+    },
+    "peak_mib": {
+      "n": 5,
+      "median": 68.90625,
+      "min": 68.53125,
+      "max": 69.5234375
+    },
+    "rss_mib": {
+      "n": 5,
+      "median": 63.9453125,
+      "min": 63.93359375,
+      "max": 63.94921875
+    },
+    "sampled_working_set_max_mib": {
+      "n": 5,
+      "median": 55.58,
+      "min": 55.18,
+      "max": 68.66
+    },
+    "sampled_cpu_max_pct": {
+      "n": 5,
+      "median": 94.84,
+      "min": 37.53,
+      "max": 141.34
+    },
+    "sample_interval_s": {
+      "n": 38,
+      "median": 0.4999668120290153,
+      "min": 0.49891374993603677,
+      "max": 0.5076810830505565
+    }
+  },
+  "before_page": {
+    "current_mib": {
+      "n": 5,
+      "median": 120.04296875,
+      "min": 118.12890625,
+      "max": 120.3046875
+    },
+    "peak_mib": {
+      "n": 5,
+      "median": 120.21875,
+      "min": 118.12890625,
+      "max": 120.54296875
+    },
+    "rss_mib": {
+      "n": 5,
+      "median": 171.2421875,
+      "min": 169.3984375,
+      "max": 171.4296875
+    },
+    "sampled_working_set_max_mib": {
+      "n": 5,
+      "median": 119.8,
+      "min": 117.6,
+      "max": 120.1
+    },
+    "sampled_cpu_max_pct": {
+      "n": 5,
+      "median": 160.76,
+      "min": 160.03,
+      "max": 161.07
+    },
+    "sample_interval_s": {
+      "n": 55,
+      "median": 0.49997329094912857,
+      "min": 0.49778733297716826,
+      "max": 0.5013577080098912
+    }
+  },
+  "candidate_idle": {
+    "current_mib": {
+      "n": 5,
+      "median": 63.90625,
+      "min": 63.89453125,
+      "max": 64.1484375
+    },
+    "peak_mib": {
+      "n": 5,
+      "median": 68.87890625,
+      "min": 68.66796875,
+      "max": 69.03515625
+    },
+    "rss_mib": {
+      "n": 5,
+      "median": 63.9453125,
+      "min": 63.93359375,
+      "max": 63.94921875
+    },
+    "sampled_working_set_max_mib": {
+      "n": 5,
+      "median": 55.33,
+      "min": 55.11,
+      "max": 58.7
+    },
+    "sampled_cpu_max_pct": {
+      "n": 5,
+      "median": 125.55,
+      "min": 51.87,
+      "max": 143.5
+    },
+    "sample_interval_s": {
+      "n": 39,
+      "median": 0.500018416903913,
+      "min": 0.4970827919896692,
+      "max": 0.5022598749492317
+    }
+  },
+  "candidate_page": {
+    "current_mib": {
+      "n": 5,
+      "median": 119.76953125,
+      "min": 118.07421875,
+      "max": 120.203125
+    },
+    "peak_mib": {
+      "n": 5,
+      "median": 120.1328125,
+      "min": 118.41796875,
+      "max": 120.4453125
+    },
+    "rss_mib": {
+      "n": 5,
+      "median": 171.1171875,
+      "min": 169.40625,
+      "max": 171.26171875
+    },
+    "sampled_working_set_max_mib": {
+      "n": 5,
+      "median": 119.5,
+      "min": 117.8,
+      "max": 119.9
+    },
+    "sampled_cpu_max_pct": {
+      "n": 5,
+      "median": 160.97,
+      "min": 158.0,
+      "max": 161.8
+    },
+    "sample_interval_s": {
+      "n": 54,
+      "median": 0.5000026869238354,
+      "min": 0.4961424170760438,
+      "max": 0.5042869579046965
+    }
+  }
+}

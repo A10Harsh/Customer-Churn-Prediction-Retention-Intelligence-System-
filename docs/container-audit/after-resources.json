@@ -1,0 +1,135 @@
+{
+  "summary": {
+    "idle": {
+      "dashboard": {
+        "samples": 18,
+        "max_mib": 57.6,
+        "max_cpu": 11.98
+      },
+      "api": {
+        "samples": 18,
+        "max_mib": 315.6,
+        "max_cpu": 13.15
+      },
+      "db": {
+        "samples": 18,
+        "max_mib": 31.0,
+        "max_cpu": 3.33
+      }
+    },
+    "single": {
+      "dashboard": {
+        "samples": 42,
+        "max_mib": 57.6,
+        "max_cpu": 13.7
+      },
+      "api": {
+        "samples": 42,
+        "max_mib": 318.2,
+        "max_cpu": 94.75
+      },
+      "db": {
+        "samples": 42,
+        "max_mib": 33.9,
+        "max_cpu": 8.97
+      }
+    },
+    "batch": {
+      "dashboard": {
+        "samples": 12,
+        "max_mib": 57.6,
+        "max_cpu": 0.19
+      },
+      "api": {
+        "samples": 12,
+        "max_mib": 318.3,
+        "max_cpu": 84.57
+      },
+      "db": {
+        "samples": 12,
+        "max_mib": 35.9,
+        "max_cpu": 14.46
+      }
+    },
+    "shap": {
+      "dashboard": {
+        "samples": 44,
+        "max_mib": 57.7,
+        "max_cpu": 13.49
+      },
+      "api": {
+        "samples": 44,
+        "max_mib": 320.8,
+        "max_cpu": 97.11
+      },
+      "db": {
+        "samples": 44,
+        "max_mib": 46.2,
+        "max_cpu": 16.02
+      }
+    },
+    "monitoring": {
+      "dashboard": {
+        "samples": 36,
+        "max_mib": 66.4,
+        "max_cpu": 11.16
+      },
+      "api": {
+        "samples": 36,
+        "max_mib": 332.2,
+        "max_cpu": 82.95
+      },
+      "db": {
+        "samples": 36,
+        "max_mib": 47.0,
+        "max_cpu": 5.03
+      },
+      "monitoring-run": {
+        "samples": 32,
+        "max_mib": 332.6,
+        "max_cpu": 160.8
+      }
+    },
+    "idle_after": {
+      "dashboard": {
+        "samples": 12,
+        "max_mib": 57.7,
+        "max_cpu": 13.45
+      },
+      "api": {
+        "samples": 12,
+        "max_mib": 325.4,
+        "max_cpu": 13.34
+      },
+      "db": {
+        "samples": 12,
+        "max_mib": 48.0,
+        "max_cpu": 2.37
+      }
+    }
+  },
+  "workloads": {
+    "single": {
+      "requests": 1000,
+      "median_ms": 9.7,
+      "seconds": 10.095000375062227
+    },
+    "batch": {
+      "requests": 80,
+      "batch_size": 25,
+      "seconds": 3.304093708982691
+    },
+    "shap": {
+      "requests": 1000,
+      "seconds": 10.75420883402694
+    },
+    "monitoring": {
+      "seconds": 9.185844833031297,
+      "result": {
+        "state": "HEALTHY",
+        "html_created": true,
+        "mlflow_run_created": true
+      }
+    }
+  }
+}

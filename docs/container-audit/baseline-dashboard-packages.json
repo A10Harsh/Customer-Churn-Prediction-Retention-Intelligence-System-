@@ -1,0 +1,177 @@
+{
+  "top40": [
+    {
+      "path": "plotly",
+      "disk_bytes": 196755456
+    },
+    {
+      "path": "pyarrow",
+      "disk_bytes": 162635776
+    },
+    {
+      "path": "pandas",
+      "disk_bytes": 84357120
+    },
+    {
+      "path": "numpy",
+      "disk_bytes": 43413504
+    },
+    {
+      "path": "streamlit",
+      "disk_bytes": 41185280
+    },
+    {
+      "path": "numpy.libs",
+      "disk_bytes": 30380032
+    },
+    {
+      "path": "pydeck",
+      "disk_bytes": 24100864
+    },
+    {
+      "path": "pip",
+      "disk_bytes": 17092608
+    },
+    {
+      "path": "pillow.libs",
+      "disk_bytes": 14131200
+    },
+    {
+      "path": "setuptools",
+      "disk_bytes": 11333632
+    },
+    {
+      "path": "altair",
+      "disk_bytes": 10223616
+    },
+    {
+      "path": "jupyterlab_plotly",
+      "disk_bytes": 9388032
+    },
+    {
+      "path": "PIL",
+      "disk_bytes": 9252864
+    },
+    {
+      "path": "narwhals",
+      "disk_bytes": 5840896
+    },
+    {
+      "path": "tzdata",
+      "disk_bytes": 2908160
+    },
+    {
+      "path": "pytz",
+      "disk_bytes": 2887680
+    },
+    {
+      "path": "plotly-5.24.1.dist-info",
+      "disk_bytes": 2875392
+    },
+    {
+      "path": "google",
+      "disk_bytes": 2752512
+    },
+    {
+      "path": "websockets",
+      "disk_bytes": 1830912
+    },
+    {
+      "path": "anyio",
+      "disk_bytes": 1589248
+    },
+    {
+      "path": "jinja2",
+      "disk_bytes": 1318912
+    },
+    {
+      "path": "charset_normalizer",
+      "disk_bytes": 1216512
+    },
+    {
+      "path": "jsonschema",
+      "disk_bytes": 1200128
+    },
+    {
+      "path": "urllib3",
+      "disk_bytes": 1155072
+    },
+    {
+      "path": "packaging",
+      "disk_bytes": 1122304
+    },
+    {
+      "path": "rpds",
+      "disk_bytes": 1093632
+    },
+    {
+      "path": "click",
+      "disk_bytes": 1064960
+    },
+    {
+      "path": "uvicorn",
+      "disk_bytes": 970752
+    },
+    {
+      "path": "dateutil",
+      "disk_bytes": 888832
+    },
+    {
+      "path": "starlette",
+      "disk_bytes": 868352
+    },
+    {
+      "path": "watchdog",
+      "disk_bytes": 811008
+    },
+    {
+      "path": "httpcore",
+      "disk_bytes": 790528
+    },
+    {
+      "path": "httpx",
+      "disk_bytes": 765952
+    },
+    {
+      "path": "_plotly_utils",
+      "disk_bytes": 679936
+    },
+    {
+      "path": "pkg_resources",
+      "disk_bytes": 602112
+    },
+    {
+      "path": "requests",
+      "disk_bytes": 585728
+    },
+    {
+      "path": "idna",
+      "disk_bytes": 569344
+    },
+    {
+      "path": "attr",
+      "disk_bytes": 524288
+    },
+    {
+      "path": "pandas-2.3.3.dist-info",
+      "disk_bytes": 421888
+    },
+    {
+      "path": "numpy-2.4.6.dist-info",
+      "disk_bytes": 405504
+    }
+  ],
+  "categories": {
+    "shared_objects_bytes": 235981164,
+    "bytecode_bytes": 135164032,
+    "tests_bytes": 61345148,
+    "docs_bytes": 11015,
+    "static_or_package_data_bytes": 58616478
+  },
+  "duplicates": [],
+  "gpu_packages": [],
+  "build_packages": [
+    "pip",
+    "setuptools"
+  ]
+}

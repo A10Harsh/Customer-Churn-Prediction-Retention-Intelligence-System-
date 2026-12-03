@@ -1,0 +1,8 @@
+{
+  "samples": 3000,
+  "exact_probability_matches": 3000,
+  "max_absolute_probability_difference": 0.0,
+  "identical_classes": true,
+  "tolerance": 1e-07,
+  "timings_reported": false
+}

@@ -114,17 +114,45 @@ def content(group, roots, pins):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--write", action="store_true")
+    parser.add_argument(
+        "--portable",
+        action="store_true",
+        help="Check locked manifest pins without platform-specific closure headers",
+    )
     args = parser.parse_args()
+    if args.write and args.portable:
+        parser.error("--write and --portable cannot be combined")
     pins = lock_pins()
     for group, roots in GROUPS.items():
         path = ROOT / "dvc" / f"deps-{group}.txt"
+        if args.portable:
+            if not path.exists():
+                raise SystemExit(f"Missing DVC dependency manifest: {path}")
+            actual = {}
+            for line in path.read_text().splitlines():
+                if not line or line.startswith("#"):
+                    continue
+                name, version = line.split("==", 1)
+                key = canonicalize_name(name)
+                if key in actual or pins.get(key) != version:
+                    raise SystemExit(f"Unpinned or duplicate DVC dependency: {line}")
+                actual[key] = version
+            for raw in roots:
+                if canonicalize_name(Requirement(raw).name) not in actual:
+                    raise SystemExit(f"Missing DVC root dependency: {raw}")
+            print(f"{group}: {len(actual)} portable pins match lock")
+            continue
         expected = content(group, roots, pins)
         if args.write:
             path.write_text(expected)
         elif not path.exists() or path.read_text() != expected:
             raise SystemExit(f"Stale DVC dependency manifest: {path}")
         print(f"{group}: {len(closure(roots, pins))} pinned packages")
-    print("DVC dependency manifests consistent with lock and installed metadata")
+    print(
+        "DVC dependency manifests have portable pins matching the lock"
+        if args.portable
+        else "DVC dependency manifests consistent with lock and installed metadata"
+    )
 
 
 if __name__ == "__main__":

@@ -14,7 +14,7 @@ from fastapi.testclient import TestClient
 
 from retention.api.monitoring import router
 from retention.database.inference import FROZEN_THRESHOLD, MODEL_NAME, MODEL_VERSION
-from retention.database.validation import COLUMNS
+from retention.database.validation import COLUMNS, NUMERIC
 from retention.monitoring.config import MonitoringConfig
 from retention.monitoring.current import collect_current
 from retention.monitoring.drift import calculate_drift
@@ -209,6 +209,46 @@ def test_cli_demo_generates_html_and_strict_json(tmp_path, monkeypatch, capsys):
     report = json.loads(Path(result["summary"]).read_text())
     assert report["feature_drift"]["drifted_feature_pct"] >= 20
     assert report["prediction"]["psi"] > 0.25
+
+
+def test_current_decimal_snapshots_support_large_evidently_report(tmp_path):
+    """JSON charge strings become Decimal during validation, then numeric arrays."""
+    reference, metadata = prepare_reference(tmp_path)
+    snapshots = reference.sample(n=2004, random_state=42).to_dict(orient="records")
+    rows = []
+    for index, values in enumerate(snapshots):
+        probability = values.pop("churn_probability")
+        values["MonthlyCharges"] = str(values["MonthlyCharges"])
+        values["TotalCharges"] = str(values["TotalCharges"])
+        rows.append(
+            SimpleNamespace(
+                customer_id=index,
+                model_name=MODEL_NAME,
+                model_version=MODEL_VERSION,
+                model_fingerprint=metadata["model_fingerprint"],
+                predictor_snapshot=values,
+                churn_probability=probability,
+                predicted_churn=int(probability >= FROZEN_THRESHOLD),
+                threshold=FROZEN_THRESHOLD,
+            )
+        )
+    session = SimpleNamespace(
+        scalar=lambda _: len(rows),
+        scalars=lambda _: SimpleNamespace(all=lambda: rows),
+    )
+    current, counts = collect_current(
+        session,
+        now=datetime.now(UTC),
+        window_days=30,
+        max_events=3000,
+        fingerprint=metadata["model_fingerprint"],
+    )
+    assert counts["unique_customers"] == 2004
+    assert counts["invalid_events"] == 0
+    assert all(pd.api.types.is_numeric_dtype(current[name]) for name in NUMERIC)
+    _, stats, snapshot = calculate_drift(reference, current, MonitoringConfig.load())
+    assert stats["eligible_features"] == 19
+    assert snapshot is not None
 
 
 def test_monitoring_api_reads_only_real_sanitized_reports(tmp_path, monkeypatch):

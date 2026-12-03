@@ -1,0 +1,738 @@
+{
+  "api": {
+    "architecture": "arm64",
+    "inspect_size_bytes": 219215243,
+    "layers": [
+      "sha256:100031c9cce7b091dd637c1afa21331c3448979cc0953828264b5868ec3f225e",
+      "sha256:f8111a85e9bc52eccb91547cd3cf52c0a5f8d398311461d3663cf9a021933468",
+      "sha256:3c703117864a349f06e74757d557fa4dd952fee2e46e565127cf6a4214308a70",
+      "sha256:a89b04f273af3a609264537416c063b1ae400031c6e6aa22e5160d1f127ebe1e",
+      "sha256:85d4a4356de54893edc6fd268fbeb9657859443159793eb318ea148fcfcfb971",
+      "sha256:97d5036caba9fb0fa6c0b7751fb6a39d8eac9e10cb1a4875e67a269ee51b774f",
+      "sha256:ef5674046e64c35e97431f79a0c41187234ada4986635dae806381b5feafef9a",
+      "sha256:a45577a084c165c989c3bf8be8b23ea9afcd6c9bc1b6cff748bb8b3e9a083140",
+      "sha256:8557bcc5fa4be320a74080e6ce821a7e0e2d9494c1499da2864b8955362d6bb7",
+      "sha256:36ff8f73bd1e63fe826d9dc3520a3ebe1e36c00e3bab592bee392ba8d6c98440",
+      "sha256:fdd4f7ecbc6d870e50451d25da3482ee16f3e07c3ec4f72f61dfa978c586c1cf",
+      "sha256:39bd54b3ddcad30ca6cc0d019dd3743dc9911067b028418f3859aecf39017304",
+      "sha256:3d0d2239f589b708e95bde4a8a2c7b866368dd96f753d900f78bf017b0bd74c0"
+    ],
+    "history": [
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "CMD [\"uvicorn\" \"retention.api.app:create_app\" \"--factory\" \"--host\" \"0.0.0.0\" \"--port\" \"8000\"]",
+        "CreatedSince": "21 hours ago",
+        "ID": "sha256:b5bf8d5fb84572caa8e1ac87f84ae1f1ff746ca17f17a15ffc7d08ace49cb343",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "EXPOSE 8000/tcp",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser scripts/container_migrate.py scripts/container_runtime_check.py ./scripts/ # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "20.5kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser configs ./configs # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "32.8kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser migrations ./migrations # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "36.9kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser alembic.ini params.yaml ./ # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "16.4kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser src ./src # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "737kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:22:19+05:30",
+        "CreatedBy": "COPY /opt/venv /opt/venv # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "625MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.title=Customer Retention Intelligence API",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "USER appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "ENV PYTHONPATH=/app/src",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "RUN |3 VCS_REF=local SOURCE_REPOSITORY=local/customer-retention-intelligence VERSION=0.1.0 /bin/sh -c apt-get update && apt-get install --no-install-recommends -y libgomp1 &&     rm -rf /var/lib/apt/lists/* &&     mkdir -p /app/artifacts/final_model /app/data/processed /app/reports/generated/monitoring /app/mlruns &&     chown -R appuser:appuser /app # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "885kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "USER root",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "USER appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "WORKDIR /app",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "8.19kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV VIRTUAL_ENV=/opt/venv PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin HOME=/home/appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "RUN |3 VCS_REF=local SOURCE_REPOSITORY=local/customer-retention-intelligence VERSION=0.1.0 /bin/sh -c python -m pip uninstall -y setuptools wheel &&     groupadd --gid 10001 appuser && useradd --uid 10001 --gid 10001 --create-home appuser # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "94.2kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_DISABLE_PIP_VERSION_CHECK=1 DO_NOT_TRACK=true ITERATIVE_DO_NOT_TRACK=1 MLFLOW_DISABLE_TELEMETRY=true",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.source=https://github.com/local/customer-retention-intelligence org.opencontainers.image.revision=local org.opencontainers.image.version=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VERSION=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG SOURCE_REPOSITORY=local/customer-retention-intelligence",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VCS_REF=local",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "CMD [\"python3\"]",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  for src in idle3 pip3 pydoc3 python3 python3-config; do   dst=\"$(echo \"$src\" | tr -d 3)\";   [ -s \"/usr/local/bin/$src\" ];   [ ! -e \"/usr/local/bin/$dst\" ];   ln -svT \"$src\" \"/usr/local/bin/$dst\";  done # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "16.4kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;   savedAptMark=\"$(apt-mark showmanual)\";  apt-get update;  apt-get install -y --no-install-recommends   dpkg-dev   gcc   gnupg   libbluetooth-dev   libbz2-dev   libc6-dev   libdb-dev   libffi-dev   libgdbm-dev   liblzma-dev   libncursesw5-dev   libreadline-dev   libsqlite3-dev   libssl-dev   make   tk-dev   uuid-dev   wget   xz-utils   zlib1g-dev  ;   wget -O python.tar.xz \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz\";  echo \"$PYTHON_SHA256 *python.tar.xz\" | sha256sum -c -;  wget -O python.tar.xz.asc \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc\";  GNUPGHOME=\"$(mktemp -d)\"; export GNUPGHOME;  gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys \"$GPG_KEY\";  gpg --batch --verify python.tar.xz.asc python.tar.xz;  gpgconf --kill all;  rm -rf \"$GNUPGHOME\" python.tar.xz.asc;  mkdir -p /usr/src/python;  tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz;  rm python.tar.xz;   cd /usr/src/python;  gnuArch=\"$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)\";  ./configure   --build=\"$gnuArch\"   --enable-loadable-sqlite-extensions   --enable-optimizations   --enable-option-checking=fatal   --enable-shared   $(test \"${gnuArch%%-*}\" != 'riscv64' && echo '--with-lto')   --with-ensurepip  ;  nproc=\"$(nproc)\";  EXTRA_CFLAGS=\"$(dpkg-buildflags --get CFLAGS)\";  LDFLAGS=\"$(dpkg-buildflags --get LDFLAGS)\";  LDFLAGS=\"${LDFLAGS:-} -Wl,--strip-all\";  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-}\"  ;  rm python;  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\\$\\$ORIGIN/../lib'\"   python  ;  make install;   cd /;  rm -rf /usr/src/python;   find /usr/local -depth   \\(    \\( -type d -a \\( -name test -o -name tests -o -name idle_test \\) \\)    -o \\( -type f -a \\( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \\) \\)   \\) -exec rm -rf '{}' +  ;   ldconfig;   apt-mark auto '.*' > /dev/null;  apt-mark manual $savedAptMark;  find /usr/local -type f -executable -not \\( -name '*tkinter*' \\) -exec ldd '{}' ';'   | awk '/=>/ { so = $(NF-1); if (index(so, \"/usr/local/\") == 1) { next }; gsub(\"^/(usr/)?\", \"\", so); printf \"*%s\\n\", so }'   | sort -u   | xargs -rt dpkg-query --search   | awk 'sub(\":$\", \"\", $1) { print $1 }'   | sort -u   | xargs -r apt-mark manual  ;  apt-get purge -y --auto-remove -o APT::AutoRemove::RecommendsImportant=false;  rm -rf /var/lib/apt/lists/*;   export PYTHONDONTWRITEBYTECODE=1;  python3 --version;   pip3 install   --disable-pip-version-check   --no-cache-dir   --no-compile   'setuptools==79.0.1'   'wheel<0.46'  ;  pip3 --version # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "55.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_VERSION=3.11.14",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   ca-certificates   netbase   tzdata  ;  rm -rf /var/lib/apt/lists/* # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "10.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV LANG=C.UTF-8",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "debuerreotype 0.17",
+        "CreatedAt": "2026-02-23T05:30:00+05:30",
+        "CreatedBy": "# debian.sh --arch 'arm64' out/ 'bookworm' '@1771804800'",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "108MB"
+      }
+    ]
+  },
+  "dashboard": {
+    "architecture": "arm64",
+    "inspect_size_bytes": 174412851,
+    "layers": [
+      "sha256:100031c9cce7b091dd637c1afa21331c3448979cc0953828264b5868ec3f225e",
+      "sha256:f8111a85e9bc52eccb91547cd3cf52c0a5f8d398311461d3663cf9a021933468",
+      "sha256:3c703117864a349f06e74757d557fa4dd952fee2e46e565127cf6a4214308a70",
+      "sha256:a89b04f273af3a609264537416c063b1ae400031c6e6aa22e5160d1f127ebe1e",
+      "sha256:85d4a4356de54893edc6fd268fbeb9657859443159793eb318ea148fcfcfb971",
+      "sha256:97d5036caba9fb0fa6c0b7751fb6a39d8eac9e10cb1a4875e67a269ee51b774f",
+      "sha256:82262e0af19448aaedda8c312252ed12b5a528f133634ffd4613501c4a499231",
+      "sha256:7b990b48f6f2e1cb16714629b626b7c6001f19b22fa49202f5272a0199679f03"
+    ],
+    "history": [
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:19:45+05:30",
+        "CreatedBy": "CMD [\"streamlit\" \"run\" \"app/streamlit_app.py\" \"--server.address\" \"0.0.0.0\" \"--server.port\" \"8501\" \"--server.headless\" \"true\"]",
+        "CreatedSince": "21 hours ago",
+        "ID": "sha256:ae9776734889e8878cd303c5c2999e14eb7c4edcb4ba7f2c611657ee223d7e6b",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:19:45+05:30",
+        "CreatedBy": "EXPOSE 8501/tcp",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:19:45+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser app ./app # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "81.9kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T12:19:45+05:30",
+        "CreatedBy": "COPY /opt/venv /opt/venv # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "519MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.title=Customer Retention Intelligence Dashboard",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "USER appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "WORKDIR /app",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "8.19kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV VIRTUAL_ENV=/opt/venv PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin HOME=/home/appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "RUN |3 VCS_REF=local SOURCE_REPOSITORY=local/customer-retention-intelligence VERSION=0.1.0 /bin/sh -c python -m pip uninstall -y setuptools wheel &&     groupadd --gid 10001 appuser && useradd --uid 10001 --gid 10001 --create-home appuser # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "94.2kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_DISABLE_PIP_VERSION_CHECK=1 DO_NOT_TRACK=true ITERATIVE_DO_NOT_TRACK=1 MLFLOW_DISABLE_TELEMETRY=true",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.source=https://github.com/local/customer-retention-intelligence org.opencontainers.image.revision=local org.opencontainers.image.version=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VERSION=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG SOURCE_REPOSITORY=local/customer-retention-intelligence",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VCS_REF=local",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "CMD [\"python3\"]",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  for src in idle3 pip3 pydoc3 python3 python3-config; do   dst=\"$(echo \"$src\" | tr -d 3)\";   [ -s \"/usr/local/bin/$src\" ];   [ ! -e \"/usr/local/bin/$dst\" ];   ln -svT \"$src\" \"/usr/local/bin/$dst\";  done # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "16.4kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;   savedAptMark=\"$(apt-mark showmanual)\";  apt-get update;  apt-get install -y --no-install-recommends   dpkg-dev   gcc   gnupg   libbluetooth-dev   libbz2-dev   libc6-dev   libdb-dev   libffi-dev   libgdbm-dev   liblzma-dev   libncursesw5-dev   libreadline-dev   libsqlite3-dev   libssl-dev   make   tk-dev   uuid-dev   wget   xz-utils   zlib1g-dev  ;   wget -O python.tar.xz \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz\";  echo \"$PYTHON_SHA256 *python.tar.xz\" | sha256sum -c -;  wget -O python.tar.xz.asc \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc\";  GNUPGHOME=\"$(mktemp -d)\"; export GNUPGHOME;  gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys \"$GPG_KEY\";  gpg --batch --verify python.tar.xz.asc python.tar.xz;  gpgconf --kill all;  rm -rf \"$GNUPGHOME\" python.tar.xz.asc;  mkdir -p /usr/src/python;  tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz;  rm python.tar.xz;   cd /usr/src/python;  gnuArch=\"$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)\";  ./configure   --build=\"$gnuArch\"   --enable-loadable-sqlite-extensions   --enable-optimizations   --enable-option-checking=fatal   --enable-shared   $(test \"${gnuArch%%-*}\" != 'riscv64' && echo '--with-lto')   --with-ensurepip  ;  nproc=\"$(nproc)\";  EXTRA_CFLAGS=\"$(dpkg-buildflags --get CFLAGS)\";  LDFLAGS=\"$(dpkg-buildflags --get LDFLAGS)\";  LDFLAGS=\"${LDFLAGS:-} -Wl,--strip-all\";  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-}\"  ;  rm python;  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\\$\\$ORIGIN/../lib'\"   python  ;  make install;   cd /;  rm -rf /usr/src/python;   find /usr/local -depth   \\(    \\( -type d -a \\( -name test -o -name tests -o -name idle_test \\) \\)    -o \\( -type f -a \\( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \\) \\)   \\) -exec rm -rf '{}' +  ;   ldconfig;   apt-mark auto '.*' > /dev/null;  apt-mark manual $savedAptMark;  find /usr/local -type f -executable -not \\( -name '*tkinter*' \\) -exec ldd '{}' ';'   | awk '/=>/ { so = $(NF-1); if (index(so, \"/usr/local/\") == 1) { next }; gsub(\"^/(usr/)?\", \"\", so); printf \"*%s\\n\", so }'   | sort -u   | xargs -rt dpkg-query --search   | awk 'sub(\":$\", \"\", $1) { print $1 }'   | sort -u   | xargs -r apt-mark manual  ;  apt-get purge -y --auto-remove -o APT::AutoRemove::RecommendsImportant=false;  rm -rf /var/lib/apt/lists/*;   export PYTHONDONTWRITEBYTECODE=1;  python3 --version;   pip3 install   --disable-pip-version-check   --no-cache-dir   --no-compile   'setuptools==79.0.1'   'wheel<0.46'  ;  pip3 --version # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "55.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_VERSION=3.11.14",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   ca-certificates   netbase   tzdata  ;  rm -rf /var/lib/apt/lists/* # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "10.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV LANG=C.UTF-8",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "debuerreotype 0.17",
+        "CreatedAt": "2026-02-23T05:30:00+05:30",
+        "CreatedBy": "# debian.sh --arch 'arm64' out/ 'bookworm' '@1771804800'",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "108MB"
+      }
+    ]
+  },
+  "monitoring": {
+    "architecture": "arm64",
+    "inspect_size_bytes": 253457750,
+    "layers": [
+      "sha256:100031c9cce7b091dd637c1afa21331c3448979cc0953828264b5868ec3f225e",
+      "sha256:f8111a85e9bc52eccb91547cd3cf52c0a5f8d398311461d3663cf9a021933468",
+      "sha256:3c703117864a349f06e74757d557fa4dd952fee2e46e565127cf6a4214308a70",
+      "sha256:a89b04f273af3a609264537416c063b1ae400031c6e6aa22e5160d1f127ebe1e",
+      "sha256:85d4a4356de54893edc6fd268fbeb9657859443159793eb318ea148fcfcfb971",
+      "sha256:97d5036caba9fb0fa6c0b7751fb6a39d8eac9e10cb1a4875e67a269ee51b774f",
+      "sha256:ef5674046e64c35e97431f79a0c41187234ada4986635dae806381b5feafef9a",
+      "sha256:02461290917de95d6e935890d73ad771f9843ad833fa83fab50ccf668165602b",
+      "sha256:50ca872bdf5764d0a0015374e0f4c80f8d17e00aa773c4dd43e45f5785fbfae1",
+      "sha256:e4c93055ebe35cb37dd98d4d79eb8c9348bd839eb18c493a153d8a21238e7071",
+      "sha256:1463ad558c659d7719380fec2f0352a4814c6fc770238c3e38846e95465aa365"
+    ],
+    "history": [
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T15:48:16+05:30",
+        "CreatedBy": "CMD [\"python\" \"-m\" \"retention.monitoring\"]",
+        "CreatedSince": "17 hours ago",
+        "ID": "sha256:c3b2f61bb31d8719cae0eab9a18eeca8dda5af4dd2f82dc0fba51d24b2c3b355",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T15:48:16+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser configs ./configs # buildkit",
+        "CreatedSince": "17 hours ago",
+        "ID": "<missing>",
+        "Size": "32.8kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T15:48:16+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser params.yaml ./ # buildkit",
+        "CreatedSince": "17 hours ago",
+        "ID": "<missing>",
+        "Size": "12.3kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T15:48:16+05:30",
+        "CreatedBy": "COPY --chown=appuser:appuser src ./src # buildkit",
+        "CreatedSince": "17 hours ago",
+        "ID": "<missing>",
+        "Size": "737kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T15:48:15+05:30",
+        "CreatedBy": "COPY /opt/venv /opt/venv # buildkit",
+        "CreatedSince": "17 hours ago",
+        "ID": "<missing>",
+        "Size": "849MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.title=Customer Retention Intelligence Monitoring",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "USER appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "ENV PYTHONPATH=/app/src",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:46:02+05:30",
+        "CreatedBy": "RUN |3 VCS_REF=local SOURCE_REPOSITORY=local/customer-retention-intelligence VERSION=0.1.0 /bin/sh -c apt-get update && apt-get install --no-install-recommends -y libgomp1 &&     rm -rf /var/lib/apt/lists/* &&     mkdir -p /app/artifacts/final_model /app/data/processed /app/reports/generated/monitoring /app/mlruns &&     chown -R appuser:appuser /app # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "885kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "USER root",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "USER appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "WORKDIR /app",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "8.19kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV VIRTUAL_ENV=/opt/venv PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin HOME=/home/appuser",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "RUN |3 VCS_REF=local SOURCE_REPOSITORY=local/customer-retention-intelligence VERSION=0.1.0 /bin/sh -c python -m pip uninstall -y setuptools wheel &&     groupadd --gid 10001 appuser && useradd --uid 10001 --gid 10001 --create-home appuser # buildkit",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "94.2kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_DISABLE_PIP_VERSION_CHECK=1 DO_NOT_TRACK=true ITERATIVE_DO_NOT_TRACK=1 MLFLOW_DISABLE_TELEMETRY=true",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "LABEL org.opencontainers.image.source=https://github.com/local/customer-retention-intelligence org.opencontainers.image.revision=local org.opencontainers.image.version=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VERSION=0.1.0",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG SOURCE_REPOSITORY=local/customer-retention-intelligence",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-12-02T11:45:53+05:30",
+        "CreatedBy": "ARG VCS_REF=local",
+        "CreatedSince": "21 hours ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "CMD [\"python3\"]",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  for src in idle3 pip3 pydoc3 python3 python3-config; do   dst=\"$(echo \"$src\" | tr -d 3)\";   [ -s \"/usr/local/bin/$src\" ];   [ ! -e \"/usr/local/bin/$dst\" ];   ln -svT \"$src\" \"/usr/local/bin/$dst\";  done # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "16.4kB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:29:59+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;   savedAptMark=\"$(apt-mark showmanual)\";  apt-get update;  apt-get install -y --no-install-recommends   dpkg-dev   gcc   gnupg   libbluetooth-dev   libbz2-dev   libc6-dev   libdb-dev   libffi-dev   libgdbm-dev   liblzma-dev   libncursesw5-dev   libreadline-dev   libsqlite3-dev   libssl-dev   make   tk-dev   uuid-dev   wget   xz-utils   zlib1g-dev  ;   wget -O python.tar.xz \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz\";  echo \"$PYTHON_SHA256 *python.tar.xz\" | sha256sum -c -;  wget -O python.tar.xz.asc \"https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.xz.asc\";  GNUPGHOME=\"$(mktemp -d)\"; export GNUPGHOME;  gpg --batch --keyserver hkps://keys.openpgp.org --recv-keys \"$GPG_KEY\";  gpg --batch --verify python.tar.xz.asc python.tar.xz;  gpgconf --kill all;  rm -rf \"$GNUPGHOME\" python.tar.xz.asc;  mkdir -p /usr/src/python;  tar --extract --directory /usr/src/python --strip-components=1 --file python.tar.xz;  rm python.tar.xz;   cd /usr/src/python;  gnuArch=\"$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)\";  ./configure   --build=\"$gnuArch\"   --enable-loadable-sqlite-extensions   --enable-optimizations   --enable-option-checking=fatal   --enable-shared   $(test \"${gnuArch%%-*}\" != 'riscv64' && echo '--with-lto')   --with-ensurepip  ;  nproc=\"$(nproc)\";  EXTRA_CFLAGS=\"$(dpkg-buildflags --get CFLAGS)\";  LDFLAGS=\"$(dpkg-buildflags --get LDFLAGS)\";  LDFLAGS=\"${LDFLAGS:-} -Wl,--strip-all\";  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-}\"  ;  rm python;  make -j \"$nproc\"   \"EXTRA_CFLAGS=${EXTRA_CFLAGS:-}\"   \"LDFLAGS=${LDFLAGS:-} -Wl,-rpath='\\$\\$ORIGIN/../lib'\"   python  ;  make install;   cd /;  rm -rf /usr/src/python;   find /usr/local -depth   \\(    \\( -type d -a \\( -name test -o -name tests -o -name idle_test \\) \\)    -o \\( -type f -a \\( -name '*.pyc' -o -name '*.pyo' -o -name 'libpython*.a' \\) \\)   \\) -exec rm -rf '{}' +  ;   ldconfig;   apt-mark auto '.*' > /dev/null;  apt-mark manual $savedAptMark;  find /usr/local -type f -executable -not \\( -name '*tkinter*' \\) -exec ldd '{}' ';'   | awk '/=>/ { so = $(NF-1); if (index(so, \"/usr/local/\") == 1) { next }; gsub(\"^/(usr/)?\", \"\", so); printf \"*%s\\n\", so }'   | sort -u   | xargs -rt dpkg-query --search   | awk 'sub(\":$\", \"\", $1) { print $1 }'   | sort -u   | xargs -r apt-mark manual  ;  apt-get purge -y --auto-remove -o APT::AutoRemove::RecommendsImportant=false;  rm -rf /var/lib/apt/lists/*;   export PYTHONDONTWRITEBYTECODE=1;  python3 --version;   pip3 install   --disable-pip-version-check   --no-cache-dir   --no-compile   'setuptools==79.0.1'   'wheel<0.46'  ;  pip3 --version # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "55.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_SHA256=8d3ed8ec5c88c1c95f5e558612a725450d2452813ddad5e58fdb1a53b1209b78",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PYTHON_VERSION=3.11.14",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "RUN /bin/sh -c set -eux;  apt-get update;  apt-get install -y --no-install-recommends   ca-certificates   netbase   tzdata  ;  rm -rf /var/lib/apt/lists/* # buildkit",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "10.4MB"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV LANG=C.UTF-8",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "buildkit.dockerfile.v0",
+        "CreatedAt": "2026-02-25T01:18:39+05:30",
+        "CreatedBy": "ENV PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "0B"
+      },
+      {
+        "Comment": "debuerreotype 0.17",
+        "CreatedAt": "2026-02-23T05:30:00+05:30",
+        "CreatedBy": "# debian.sh --arch 'arm64' out/ 'bookworm' '@1771804800'",
+        "CreatedSince": "9 months ago",
+        "ID": "<missing>",
+        "Size": "108MB"
+      }
+    ]
+  }
+}

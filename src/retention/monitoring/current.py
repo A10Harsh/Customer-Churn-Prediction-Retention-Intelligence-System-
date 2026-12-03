@@ -9,7 +9,7 @@ from sqlalchemy import func, select
 
 from retention.database.inference import FROZEN_THRESHOLD, MODEL_NAME, MODEL_VERSION
 from retention.database.models import Prediction
-from retention.database.validation import COLUMNS, validate_predictors
+from retention.database.validation import COLUMNS, NUMERIC, validate_predictors
 
 
 def collect_current(
@@ -80,6 +80,10 @@ def collect_current(
     frame = pd.DataFrame(
         valid, columns=[*COLUMNS, "churn_probability", "predicted_churn"]
     )
+    # Validation preserves monetary precision as Decimal for database writes.
+    # Evidently/NumPy require numeric arrays, not object arrays of Decimal values.
+    for name in NUMERIC:
+        frame[name] = pd.to_numeric(frame[name], errors="raise")
     return frame, {
         "window_start": start.isoformat(),
         "window_end": end.isoformat(),

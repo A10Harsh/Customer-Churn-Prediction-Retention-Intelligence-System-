@@ -1,0 +1,332 @@
+{
+  "top40": [
+    {
+      "path": "pyarrow",
+      "disk_bytes": 157794304
+    },
+    {
+      "path": "plotly",
+      "disk_bytes": 99237888
+    },
+    {
+      "path": "pandas",
+      "disk_bytes": 49221632
+    },
+    {
+      "path": "streamlit",
+      "disk_bytes": 34291712
+    },
+    {
+      "path": "numpy.libs",
+      "disk_bytes": 30380032
+    },
+    {
+      "path": "numpy",
+      "disk_bytes": 28143616
+    },
+    {
+      "path": "pydeck",
+      "disk_bytes": 23891968
+    },
+    {
+      "path": "pillow.libs",
+      "disk_bytes": 14131200
+    },
+    {
+      "path": "jupyterlab_plotly",
+      "disk_bytes": 9379840
+    },
+    {
+      "path": "PIL",
+      "disk_bytes": 7528448
+    },
+    {
+      "path": "altair",
+      "disk_bytes": 6057984
+    },
+    {
+      "path": "pytz",
+      "disk_bytes": 2793472
+    },
+    {
+      "path": "tzdata",
+      "disk_bytes": 2727936
+    },
+    {
+      "path": "narwhals",
+      "disk_bytes": 2457600
+    },
+    {
+      "path": "plotly-5.24.1.dist-info",
+      "disk_bytes": 1671168
+    },
+    {
+      "path": "google",
+      "disk_bytes": 1556480
+    },
+    {
+      "path": "rpds",
+      "disk_bytes": 1085440
+    },
+    {
+      "path": "websockets",
+      "disk_bytes": 983040
+    },
+    {
+      "path": "charset_normalizer",
+      "disk_bytes": 978944
+    },
+    {
+      "path": "anyio",
+      "disk_bytes": 643072
+    },
+    {
+      "path": "jsonschema",
+      "disk_bytes": 569344
+    },
+    {
+      "path": "urllib3",
+      "disk_bytes": 548864
+    },
+    {
+      "path": "jinja2",
+      "disk_bytes": 548864
+    },
+    {
+      "path": "packaging",
+      "disk_bytes": 532480
+    },
+    {
+      "path": "dateutil",
+      "disk_bytes": 499712
+    },
+    {
+      "path": "click",
+      "disk_bytes": 483328
+    },
+    {
+      "path": "uvicorn",
+      "disk_bytes": 413696
+    },
+    {
+      "path": "numpy-2.4.6.dist-info",
+      "disk_bytes": 372736
+    },
+    {
+      "path": "idna",
+      "disk_bytes": 360448
+    },
+    {
+      "path": "watchdog",
+      "disk_bytes": 356352
+    },
+    {
+      "path": "starlette",
+      "disk_bytes": 356352
+    },
+    {
+      "path": "httpcore",
+      "disk_bytes": 348160
+    },
+    {
+      "path": "httpx",
+      "disk_bytes": 344064
+    },
+    {
+      "path": "pandas-2.3.3.dist-info",
+      "disk_bytes": 327680
+    },
+    {
+      "path": "_plotly_utils",
+      "disk_bytes": 311296
+    },
+    {
+      "path": "markupsafe",
+      "disk_bytes": 270336
+    },
+    {
+      "path": "requests",
+      "disk_bytes": 270336
+    },
+    {
+      "path": "attr",
+      "disk_bytes": 270336
+    },
+    {
+      "path": "certifi",
+      "disk_bytes": 262144
+    },
+    {
+      "path": "pyarrow-26.0.1.dist-info",
+      "disk_bytes": 208896
+    }
+  ],
+  "distributions": [
+    [
+      "Jinja2",
+      "3.1.6"
+    ],
+    [
+      "MarkupSafe",
+      "3.0.4"
+    ],
+    [
+      "altair",
+      "6.3.0"
+    ],
+    [
+      "anyio",
+      "4.16.0"
+    ],
+    [
+      "attrs",
+      "26.1.0"
+    ],
+    [
+      "certifi",
+      "2026.10.23"
+    ],
+    [
+      "charset-normalizer",
+      "3.5.2"
+    ],
+    [
+      "click",
+      "8.5.1"
+    ],
+    [
+      "h11",
+      "0.16.0"
+    ],
+    [
+      "httpcore",
+      "1.0.9"
+    ],
+    [
+      "httpx",
+      "0.28.1"
+    ],
+    [
+      "idna",
+      "3.20"
+    ],
+    [
+      "itsdangerous",
+      "2.2.0"
+    ],
+    [
+      "jsonschema",
+      "4.26.0"
+    ],
+    [
+      "jsonschema-specifications",
+      "2025.9.1"
+    ],
+    [
+      "narwhals",
+      "2.28.0"
+    ],
+    [
+      "numpy",
+      "2.4.6"
+    ],
+    [
+      "packaging",
+      "26.3"
+    ],
+    [
+      "pandas",
+      "2.3.3"
+    ],
+    [
+      "pillow",
+      "13.0.0"
+    ],
+    [
+      "plotly",
+      "5.24.1"
+    ],
+    [
+      "protobuf",
+      "7.36.2"
+    ],
+    [
+      "pyarrow",
+      "26.0.1"
+    ],
+    [
+      "pydeck",
+      "0.9.3"
+    ],
+    [
+      "python-dateutil",
+      "2.9.0.post0"
+    ],
+    [
+      "python-dotenv",
+      "1.2.4"
+    ],
+    [
+      "python-multipart",
+      "0.0.34"
+    ],
+    [
+      "pytz",
+      "2026.6"
+    ],
+    [
+      "referencing",
+      "0.37.0"
+    ],
+    [
+      "requests",
+      "2.34.2"
+    ],
+    [
+      "rpds-py",
+      "2026.9.1"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "starlette",
+      "1.10.0"
+    ],
+    [
+      "streamlit",
+      "1.67.0"
+    ],
+    [
+      "tenacity",
+      "9.1.4"
+    ],
+    [
+      "typing_extensions",
+      "4.16.0"
+    ],
+    [
+      "tzdata",
+      "2026.6"
+    ],
+    [
+      "urllib3",
+      "2.8.0"
+    ],
+    [
+      "uvicorn",
+      "0.54.0"
+    ],
+    [
+      "watchdog",
+      "7.1.0"
+    ],
+    [
+      "websockets",
+      "16.1.1"
+    ]
+  ],
+  "gpu_packages": [],
+  "uid": 10001
+}

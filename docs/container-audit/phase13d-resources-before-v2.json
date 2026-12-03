@@ -1,0 +1,3477 @@
+[
+  {
+    "rep": 1,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.2MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.17%"
+    },
+    "cgroup": {
+      "current_bytes": 214802432,
+      "peak_bytes": 220729344,
+      "server_rss_bytes": 308121600
+    },
+    "periodic_stats": [
+      {
+        "stage": "idle",
+        "monotonic": 744229.451166,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744229.951128416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744230.450057458,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.22%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744230.950212041,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.22%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744231.450751458,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.33%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744231.950397083,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.33%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744232.450849666,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.34%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744232.950465541,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.34%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744233.450795708,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744233.94970675,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744234.450787041,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.58%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744234.950765583,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.58%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "stage": "single",
+    "latencies_ms": [
+      62.1,
+      11.8,
+      11.0,
+      9.5,
+      10.0,
+      21.4,
+      14.4,
+      10.6,
+      9.1,
+      9.7,
+      9.7,
+      9.1,
+      8.9,
+      9.2,
+      10.0,
+      8.9,
+      10.3,
+      9.8,
+      8.7,
+      9.1
+    ],
+    "stats": {
+      "MemUsage": "199.3MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.20%"
+    },
+    "cgroup": {
+      "current_bytes": 218320896,
+      "peak_bytes": 220729344,
+      "server_rss_bytes": 312877056
+    },
+    "periodic_stats": [
+      {
+        "stage": "single",
+        "monotonic": 744235.450456625,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.17%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744235.95078925,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.17%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744236.450053583,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "29.71%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.55%",
+          "MemUsage": "200MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744236.950830208,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "29.71%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.55%",
+          "MemUsage": "200MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744237.450773166,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "0.28%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744237.94991175,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "0.28%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "stage": "batch100",
+    "latencies_ms": [
+      146.0,
+      133.7,
+      134.3,
+      143.2,
+      147.0
+    ],
+    "stats": {
+      "MemUsage": "200.7MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.36%"
+    },
+    "cgroup": {
+      "current_bytes": 219549696,
+      "peak_bytes": 225820672,
+      "server_rss_bytes": 314499072
+    },
+    "periodic_stats": [
+      {
+        "stage": "batch100",
+        "monotonic": 744238.450522166,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "0.20%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744238.950131,
+        "data": {
+          "BlockIO": "303kB / 86kB",
+          "CPUPerc": "0.20%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744239.450686833,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "77.64%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744239.950408041,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "77.64%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744240.450517458,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.22%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744240.950605791,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.22%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744241.450665833,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.34%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.7MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744241.950657458,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.34%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.7MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      18.3
+    ],
+    "stats": {
+      "MemUsage": "201.2MiB / 7.653GiB",
+      "MemPerc": "2.57%",
+      "CPUPerc": "6.46%"
+    },
+    "cgroup": {
+      "current_bytes": 220233728,
+      "peak_bytes": 225820672,
+      "server_rss_bytes": 315011072
+    },
+    "periodic_stats": [
+      {
+        "stage": "cold_shap",
+        "monotonic": 744242.450811666,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.36%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.7MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744242.95059325,
+        "data": {
+          "BlockIO": "315kB / 106kB",
+          "CPUPerc": "0.36%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.7MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744243.450332791,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "8.75%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744243.950245,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "8.75%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744244.450155208,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "8.28%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.69%",
+          "MemUsage": "211.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "26"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744244.950762125,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "8.28%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.69%",
+          "MemUsage": "211.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "26"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 1,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      11.5,
+      11.0,
+      10.8,
+      10.9,
+      11.0,
+      10.5,
+      10.0,
+      9.4,
+      9.8,
+      9.4
+    ],
+    "stats": {
+      "MemUsage": "201.2MiB / 7.653GiB",
+      "MemPerc": "2.57%",
+      "CPUPerc": "0.43%"
+    },
+    "cgroup": {
+      "current_bytes": 220090368,
+      "peak_bytes": 225820672,
+      "server_rss_bytes": 315015168
+    },
+    "periodic_stats": [
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744245.450250541,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "6.46%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744245.95067425,
+        "data": {
+          "BlockIO": "741kB / 111kB",
+          "CPUPerc": "6.46%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744246.45035825,
+        "data": {
+          "BlockIO": "741kB / 209kB",
+          "CPUPerc": "23.37%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744246.951052,
+        "data": {
+          "BlockIO": "741kB / 209kB",
+          "CPUPerc": "23.37%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744247.450869041,
+        "data": {
+          "BlockIO": "741kB / 209kB",
+          "CPUPerc": "0.27%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744247.950872833,
+        "data": {
+          "BlockIO": "741kB / 209kB",
+          "CPUPerc": "0.27%",
+          "Container": "ac923fc0e400adfb87f35fad27b3227adf9c24c1fa59c6599d6ba7e532e4d896",
+          "ID": "ac923fc0e400",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.2MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.21%"
+    },
+    "cgroup": {
+      "current_bytes": 214888448,
+      "peak_bytes": 220479488,
+      "server_rss_bytes": 308195328
+    },
+    "periodic_stats": [
+      {
+        "stage": "idle",
+        "monotonic": 744255.027191416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744255.527112333,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744256.027577416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.20%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744256.527605291,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.20%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744257.027580958,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.24%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744257.527713166,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.24%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744258.02770375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744258.527408875,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744259.027885375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744259.526788125,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744260.027589416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744260.527304416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "stage": "single",
+    "latencies_ms": [
+      62.0,
+      12.0,
+      10.5,
+      11.3,
+      10.6,
+      9.0,
+      8.9,
+      10.0,
+      10.0,
+      10.3,
+      9.7,
+      9.9,
+      8.9,
+      8.8,
+      10.1,
+      9.1,
+      8.9,
+      10.5,
+      9.6,
+      9.8
+    ],
+    "stats": {
+      "MemUsage": "199.1MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.36%"
+    },
+    "cgroup": {
+      "current_bytes": 217464832,
+      "peak_bytes": 220479488,
+      "server_rss_bytes": 312922112
+    },
+    "periodic_stats": [
+      {
+        "stage": "single",
+        "monotonic": 744261.027342416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.21%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744261.526824666,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.21%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744262.027284375,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "29.65%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744262.527396166,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "29.65%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744263.0274585,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "0.23%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744263.527594875,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "0.23%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "stage": "batch100",
+    "latencies_ms": [
+      153.2,
+      138.7,
+      134.7,
+      141.0,
+      149.6
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.39%"
+    },
+    "cgroup": {
+      "current_bytes": 219299840,
+      "peak_bytes": 225177600,
+      "server_rss_bytes": 314540032
+    },
+    "periodic_stats": [
+      {
+        "stage": "batch100",
+        "monotonic": 744264.027086333,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "0.36%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744264.526803958,
+        "data": {
+          "BlockIO": "0B / 81.9kB",
+          "CPUPerc": "0.36%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "123kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744265.027272583,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "76.88%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744265.527310958,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "76.88%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744266.027814208,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.18%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744266.527679875,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.18%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744267.027604875,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.33%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744267.527567583,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.33%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      17.7
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "10.56%"
+    },
+    "cgroup": {
+      "current_bytes": 219033600,
+      "peak_bytes": 225177600,
+      "server_rss_bytes": 315047936
+    },
+    "periodic_stats": [
+      {
+        "stage": "cold_shap",
+        "monotonic": 744268.027762833,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.39%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744268.527397458,
+        "data": {
+          "BlockIO": "0B / 123kB",
+          "CPUPerc": "0.39%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.09MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744269.026852875,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "8.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744269.526552083,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "8.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744270.027461333,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "5.61%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.67%",
+          "MemUsage": "209.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "26"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744270.52751275,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "5.61%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.67%",
+          "MemUsage": "209.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "26"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 2,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      20.3,
+      26.6,
+      38.5,
+      35.5,
+      12.3,
+      12.7,
+      12.6,
+      12.2,
+      15.7,
+      11.3
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.31%"
+    },
+    "cgroup": {
+      "current_bytes": 218820608,
+      "peak_bytes": 225177600,
+      "server_rss_bytes": 315052032
+    },
+    "periodic_stats": [
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744271.027418875,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "10.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744271.52749625,
+        "data": {
+          "BlockIO": "0B / 131kB",
+          "CPUPerc": "10.56%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.12MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744272.027153708,
+        "data": {
+          "BlockIO": "0B / 332kB",
+          "CPUPerc": "45.24%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744272.5273335,
+        "data": {
+          "BlockIO": "0B / 332kB",
+          "CPUPerc": "45.24%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744273.027759041,
+        "data": {
+          "BlockIO": "0B / 332kB",
+          "CPUPerc": "0.29%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744273.526789625,
+        "data": {
+          "BlockIO": "0B / 332kB",
+          "CPUPerc": "0.29%",
+          "Container": "f771f17fbeef1db424a5f48ab8ca02df344ff9f8ea993bf0964b35e1348d8448",
+          "ID": "f771f17fbeef",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.51MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 3,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.2MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.31%"
+    },
+    "cgroup": {
+      "current_bytes": 214740992,
+      "peak_bytes": 220631040,
+      "server_rss_bytes": 308137984
+    },
+    "periodic_stats": [
+      {
+        "stage": "idle",
+        "monotonic": 744280.745751833,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744281.244550875,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744281.7450845,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.32%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744282.244450041,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.32%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744282.744931333,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.39%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744283.244831375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.39%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744283.745033208,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744284.245032958,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744284.745083333,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.43%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744285.244279916,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.43%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744285.745100625,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.22%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744286.245132291,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "14.22%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 3,
+    "stage": "single",
+    "latencies_ms": [
+      62.4,
+      12.5,
+      10.8,
+      10.5,
+      11.4,
+      9.8,
+      10.2,
+      11.1,
+      9.6,
+      9.2,
+      9.8,
+      9.9,
+      11.7,
+      9.5,
+      10.2,
+      10.5,
+      11.1,
+      9.5,
+      10.1,
+      9.9
+    ],
+    "stats": {
+      "MemUsage": "199MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.45%"
+    },
+    "cgroup": {
+      "current_bytes": 217722880,
+      "peak_bytes": 220631040,
+      "server_rss_bytes": 312889344
+    },
+    "periodic_stats": [
+      {
+        "stage": "single",
+        "monotonic": 744286.744835416,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.31%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744287.24516425,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.31%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.93kB / 2.64kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744287.744685458,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "28.42%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.55%",
+          "MemUsage": "199.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744288.245134541,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "28.42%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.55%",
+          "MemUsage": "199.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744288.745046375,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.54%",
+          "MemUsage": "199MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744289.244934375,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.54%",
+          "MemUsage": "199MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 3,
+    "stage": "batch100",
+    "latencies_ms": [
+      152.4,
+      145.1,
+      157.6,
+      149.9,
+      144.6
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.29%"
+    },
+    "cgroup": {
+      "current_bytes": 219348992,
+      "peak_bytes": 225636352,
+      "server_rss_bytes": 314511360
+    },
+    "periodic_stats": [
+      {
+        "stage": "batch100",
+        "monotonic": 744289.744891166,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "0.45%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.54%",
+          "MemUsage": "199MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744290.244522083,
+        "data": {
+          "BlockIO": "0B / 135kB",
+          "CPUPerc": "0.45%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.54%",
+          "MemUsage": "199MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744290.744655458,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "79.01%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744291.244859208,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "79.01%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744291.745164333,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744292.244868958,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744292.745189708,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744293.244884958,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 3,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      23.0
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.24%"
+    },
+    "cgroup": {
+      "current_bytes": 219836416,
+      "peak_bytes": 225636352,
+      "server_rss_bytes": 315019264
+    },
+    "periodic_stats": [
+      {
+        "stage": "cold_shap",
+        "monotonic": 744293.745101708,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744294.245066791,
+        "data": {
+          "BlockIO": "0B / 197kB",
+          "CPUPerc": "0.29%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744294.745324583,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "9.02%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744295.244664666,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "9.02%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744295.744856625,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "15.00%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "201MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744296.244914416,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "15.00%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "201MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 3,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      12.6,
+      10.3,
+      9.7,
+      11.0,
+      10.3,
+      10.8,
+      10.4,
+      9.7,
+      10.8,
+      10.8
+    ],
+    "stats": {
+      "MemUsage": "200.5MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.50%"
+    },
+    "cgroup": {
+      "current_bytes": 219045888,
+      "peak_bytes": 225636352,
+      "server_rss_bytes": 315019264
+    },
+    "periodic_stats": [
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744296.744817208,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "0.24%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744297.245094791,
+        "data": {
+          "BlockIO": "0B / 209kB",
+          "CPUPerc": "0.24%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744297.743902833,
+        "data": {
+          "BlockIO": "0B / 508kB",
+          "CPUPerc": "23.80%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.6MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744298.245448,
+        "data": {
+          "BlockIO": "0B / 508kB",
+          "CPUPerc": "23.80%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.6MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744298.745158083,
+        "data": {
+          "BlockIO": "0B / 508kB",
+          "CPUPerc": "0.27%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744299.245061791,
+        "data": {
+          "BlockIO": "0B / 508kB",
+          "CPUPerc": "0.27%",
+          "Container": "a4d1d7435465ec6e6f432c98ec7afc2e47d8fe2d51704c20a92a81c92c9d02c1",
+          "ID": "a4d1d7435465",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 4,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "198MiB / 7.653GiB",
+      "MemPerc": "2.53%",
+      "CPUPerc": "0.27%"
+    },
+    "cgroup": {
+      "current_bytes": 216547328,
+      "peak_bytes": 222715904,
+      "server_rss_bytes": 310038528
+    },
+    "periodic_stats": [
+      {
+        "stage": "idle",
+        "monotonic": 744306.506179625,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744307.005904958,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744307.506370833,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.24%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744308.005270291,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.24%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744308.506391833,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.28%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744309.005968833,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.28%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744309.505989625,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.37%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744310.005644583,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.37%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744310.50588725,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744311.004700375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.35%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744311.508987791,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "13.97%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744312.005720791,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "13.97%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 4,
+    "stage": "single",
+    "latencies_ms": [
+      71.2,
+      13.2,
+      11.1,
+      13.7,
+      14.9,
+      11.8,
+      12.2,
+      11.9,
+      10.3,
+      8.8,
+      9.8,
+      9.0,
+      10.0,
+      15.5,
+      13.2,
+      9.6,
+      15.3,
+      11.3,
+      10.9,
+      10.7
+    ],
+    "stats": {
+      "MemUsage": "200.8MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.44%"
+    },
+    "cgroup": {
+      "current_bytes": 219074560,
+      "peak_bytes": 222715904,
+      "server_rss_bytes": 314789888
+    },
+    "periodic_stats": [
+      {
+        "stage": "single",
+        "monotonic": 744312.505559208,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.27%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744313.005663041,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.27%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.53%",
+          "MemUsage": "198MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744313.505529416,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "33.23%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744314.005994083,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "33.23%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.57%",
+          "MemUsage": "201.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744314.505887916,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "0.45%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.9MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744315.005829791,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "0.45%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.9MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 4,
+    "stage": "batch100",
+    "latencies_ms": [
+      158.5,
+      159.8,
+      139.5,
+      160.0,
+      139.5
+    ],
+    "stats": {
+      "MemUsage": "202.2MiB / 7.653GiB",
+      "MemPerc": "2.58%",
+      "CPUPerc": "0.32%"
+    },
+    "cgroup": {
+      "current_bytes": 220807168,
+      "peak_bytes": 226754560,
+      "server_rss_bytes": 316375040
+    },
+    "periodic_stats": [
+      {
+        "stage": "batch100",
+        "monotonic": 744315.505385833,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "0.44%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744316.005162541,
+        "data": {
+          "BlockIO": "0B / 164kB",
+          "CPUPerc": "0.44%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744316.50558175,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "80.60%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744317.005717791,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "80.60%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744317.506082791,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.28%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744318.005083666,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.28%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744318.507713791,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.23%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744319.006024458,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.23%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 4,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      20.9
+    ],
+    "stats": {
+      "MemUsage": "202.5MiB / 7.653GiB",
+      "MemPerc": "2.58%",
+      "CPUPerc": "0.24%"
+    },
+    "cgroup": {
+      "current_bytes": 221077504,
+      "peak_bytes": 226820096,
+      "server_rss_bytes": 316882944
+    },
+    "periodic_stats": [
+      {
+        "stage": "cold_shap",
+        "monotonic": 744319.505809375,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.32%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744320.006047041,
+        "data": {
+          "BlockIO": "0B / 246kB",
+          "CPUPerc": "0.32%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.11MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744320.504825583,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "7.96%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.59%",
+          "MemUsage": "202.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744321.004962458,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "7.96%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.59%",
+          "MemUsage": "202.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744321.505574833,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "12.85%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744322.005758875,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "12.85%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 4,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      12.9,
+      10.2,
+      11.1,
+      11.5,
+      11.1,
+      10.7,
+      10.1,
+      9.4,
+      9.7,
+      9.6
+    ],
+    "stats": {
+      "MemUsage": "202.2MiB / 7.653GiB",
+      "MemPerc": "2.58%",
+      "CPUPerc": "0.31%"
+    },
+    "cgroup": {
+      "current_bytes": 220852224,
+      "peak_bytes": 226820096,
+      "server_rss_bytes": 316882944
+    },
+    "periodic_stats": [
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744322.505676875,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "0.24%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744323.005993916,
+        "data": {
+          "BlockIO": "0B / 262kB",
+          "CPUPerc": "0.24%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744323.505473583,
+        "data": {
+          "BlockIO": "0B / 659kB",
+          "CPUPerc": "23.44%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744324.006119791,
+        "data": {
+          "BlockIO": "0B / 659kB",
+          "CPUPerc": "23.44%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.5MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744324.505969791,
+        "data": {
+          "BlockIO": "0B / 659kB",
+          "CPUPerc": "0.26%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744325.00536625,
+        "data": {
+          "BlockIO": "0B / 659kB",
+          "CPUPerc": "0.26%",
+          "Container": "fee14e66ecb438f7927cd56d8eb1954e81201885c41f0e06c0c4fcfd8428332d",
+          "ID": "fee14e66ecb4",
+          "MemPerc": "2.58%",
+          "MemUsage": "202.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 5,
+    "stage": "idle",
+    "latencies_ms": [],
+    "stats": {
+      "MemUsage": "196.1MiB / 7.653GiB",
+      "MemPerc": "2.50%",
+      "CPUPerc": "0.36%"
+    },
+    "cgroup": {
+      "current_bytes": 214810624,
+      "peak_bytes": 220176384,
+      "server_rss_bytes": 307949568
+    },
+    "periodic_stats": [
+      {
+        "stage": "idle",
+        "monotonic": 744332.202090666,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744332.701807,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.00%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744333.201094,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.31%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744333.700928208,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.31%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744334.201814125,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.37%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744334.701946583,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.37%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744335.201878041,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.29%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744335.70158875,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.29%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744336.201748375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744336.701026958,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.23%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.55kB / 2.2kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744337.201180791,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "12.24%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "idle",
+        "monotonic": 744337.701652375,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "12.24%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 5,
+    "stage": "single",
+    "latencies_ms": [
+      57.2,
+      12.8,
+      11.1,
+      9.6,
+      10.8,
+      10.0,
+      9.4,
+      9.9,
+      10.4,
+      9.4,
+      9.0,
+      9.9,
+      9.0,
+      9.0,
+      8.8,
+      15.4,
+      10.1,
+      10.4,
+      8.8,
+      9.1
+    ],
+    "stats": {
+      "MemUsage": "198.8MiB / 7.653GiB",
+      "MemPerc": "2.54%",
+      "CPUPerc": "0.31%"
+    },
+    "cgroup": {
+      "current_bytes": 217542656,
+      "peak_bytes": 220176384,
+      "server_rss_bytes": 312705024
+    },
+    "periodic_stats": [
+      {
+        "stage": "single",
+        "monotonic": 744338.201739833,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.36%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744338.702153333,
+        "data": {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.36%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.50%",
+          "MemUsage": "196.1MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "3.97kB / 2.69kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744339.203405541,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "28.55%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744339.702016416,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "28.55%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "199.2MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744340.201975041,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "0.25%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "198.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "single",
+        "monotonic": 744340.704016083,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "0.25%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "198.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 5,
+    "stage": "batch100",
+    "latencies_ms": [
+      153.3,
+      137.8,
+      143.6,
+      146.8,
+      138.9
+    ],
+    "stats": {
+      "MemUsage": "200.3MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.26%"
+    },
+    "cgroup": {
+      "current_bytes": 219058176,
+      "peak_bytes": 224714752,
+      "server_rss_bytes": 314322944
+    },
+    "periodic_stats": [
+      {
+        "stage": "batch100",
+        "monotonic": 744341.201777916,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "0.31%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "198.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744341.7012775,
+        "data": {
+          "BlockIO": "0B / 225kB",
+          "CPUPerc": "0.31%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.54%",
+          "MemUsage": "198.8MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "124kB / 144kB",
+          "PIDs": "24"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744342.200664291,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "76.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744342.701646083,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "76.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744343.201905,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.38%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744343.701945375,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.38%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744344.202006041,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.34%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "batch100",
+        "monotonic": 744344.701758,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.34%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 5,
+    "stage": "cold_shap",
+    "latencies_ms": [
+      20.7
+    ],
+    "stats": {
+      "MemUsage": "200.4MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.22%"
+    },
+    "cgroup": {
+      "current_bytes": 218849280,
+      "peak_bytes": 224714752,
+      "server_rss_bytes": 314830848
+    },
+    "periodic_stats": [
+      {
+        "stage": "cold_shap",
+        "monotonic": 744345.201988375,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744345.701716541,
+        "data": {
+          "BlockIO": "0B / 328kB",
+          "CPUPerc": "0.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.11MB / 1.1MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744346.201595958,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "8.92%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744346.701141125,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "8.92%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744347.201795125,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "12.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "cold_shap",
+        "monotonic": 744347.701966666,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "12.26%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  },
+  {
+    "rep": 5,
+    "stage": "warm_shap10",
+    "latencies_ms": [
+      11.8,
+      10.0,
+      11.9,
+      10.3,
+      10.7,
+      10.1,
+      9.8,
+      10.7,
+      10.3,
+      9.6
+    ],
+    "stats": {
+      "MemUsage": "200.3MiB / 7.653GiB",
+      "MemPerc": "2.56%",
+      "CPUPerc": "0.30%"
+    },
+    "cgroup": {
+      "current_bytes": 219144192,
+      "peak_bytes": 224714752,
+      "server_rss_bytes": 314830848
+    },
+    "periodic_stats": [
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744348.200703041,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "0.22%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744348.702076958,
+        "data": {
+          "BlockIO": "0B / 348kB",
+          "CPUPerc": "0.22%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.12MB / 1.14MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744349.201553583,
+        "data": {
+          "BlockIO": "0B / 840kB",
+          "CPUPerc": "23.97%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744349.701991916,
+        "data": {
+          "BlockIO": "0B / 840kB",
+          "CPUPerc": "23.97%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.4MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744350.201841583,
+        "data": {
+          "BlockIO": "0B / 840kB",
+          "CPUPerc": "0.25%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      },
+      {
+        "stage": "warm_shap10",
+        "monotonic": 744350.700937208,
+        "data": {
+          "BlockIO": "0B / 840kB",
+          "CPUPerc": "0.25%",
+          "Container": "24f8f397e57d90d25e899e756a83fd5064393729c7c73b3dbcef23ab03e2d3d0",
+          "ID": "24f8f397e57d",
+          "MemPerc": "2.56%",
+          "MemUsage": "200.3MiB / 7.653GiB",
+          "Name": "retention-phase13d-resource-api-1",
+          "NetIO": "2.2MB / 1.53MB",
+          "PIDs": "25"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "top40": [
+    {
+      "path": "pyarrow",
+      "disk_bytes": 157794304
+    },
+    {
+      "path": "plotly",
+      "disk_bytes": 99237888
+    },
+    {
+      "path": "scipy",
+      "disk_bytes": 95662080
+    },
+    {
+      "path": "pandas",
+      "disk_bytes": 49221632
+    },
+    {
+      "path": "statsmodels",
+      "disk_bytes": 47611904
+    },
+    {
+      "path": "sklearn",
+      "disk_bytes": 42442752
+    },
+    {
+      "path": "numpy.libs",
+      "disk_bytes": 30380032
+    },
+    {
+      "path": "evidently",
+      "disk_bytes": 28950528
+    },
+    {
+      "path": "numpy",
+      "disk_bytes": 28143616
+    },
+    {
+      "path": "scipy.libs",
+      "disk_bytes": 28016640
+    },
+    {
+      "path": "mlflow",
+      "disk_bytes": 21688320
+    },
+    {
+      "path": "sqlalchemy",
+      "disk_bytes": 19845120
+    },
+    {
+      "path": "xgboost",
+      "disk_bytes": 15532032
+    },
+    {
+      "path": "cryptography",
+      "disk_bytes": 14516224
+    },
+    {
+      "path": "uvloop",
+      "disk_bytes": 14450688
+    },
+    {
+      "path": "faker",
+      "disk_bytes": 14016512
+    },
+    {
+      "path": "psycopg_binary.libs",
+      "disk_bytes": 11964416
+    },
+    {
+      "path": "jupyterlab_plotly",
+      "disk_bytes": 9379840
+    },
+    {
+      "path": "databricks",
+      "disk_bytes": 8605696
+    },
+    {
+      "path": "nltk",
+      "disk_bytes": 7106560
+    },
+    {
+      "path": "pygments",
+      "disk_bytes": 5263360
+    },
+    {
+      "path": "pydantic_core",
+      "disk_bytes": 4796416
+    },
+    {
+      "path": "regex",
+      "disk_bytes": 3166208
+    },
+    {
+      "path": "litestar",
+      "disk_bytes": 3112960
+    },
+    {
+      "path": "pandera",
+      "disk_bytes": 2990080
+    },
+    {
+      "path": "yaml",
+      "disk_bytes": 2945024
+    },
+    {
+      "path": "pytz",
+      "disk_bytes": 2793472
+    },
+    {
+      "path": "tzdata",
+      "disk_bytes": 2727936
+    },
+    {
+      "path": "google",
+      "disk_bytes": 2699264
+    },
+    {
+      "path": "opentelemetry",
+      "disk_bytes": 2539520
+    },
+    {
+      "path": "narwhals",
+      "disk_bytes": 2457600
+    },
+    {
+      "path": "pydantic",
+      "disk_bytes": 2109440
+    },
+    {
+      "path": "multidict",
+      "disk_bytes": 2048000
+    },
+    {
+      "path": "httptools",
+      "disk_bytes": 1941504
+    },
+    {
+      "path": "plotly-5.24.1.dist-info",
+      "disk_bytes": 1671168
+    },
+    {
+      "path": "psycopg_binary",
+      "disk_bytes": 1540096
+    },
+    {
+      "path": "rich",
+      "disk_bytes": 1441792
+    },
+    {
+      "path": "alembic",
+      "disk_bytes": 1392640
+    },
+    {
+      "path": "joblib",
+      "disk_bytes": 1314816
+    },
+    {
+      "path": "watchfiles",
+      "disk_bytes": 1249280
+    }
+  ],
+  "categories": {
+    "shared_objects_bytes": 422851442,
+    "tests_bytes": 64548426,
+    "docs_bytes": 5414,
+    "static_or_package_data_bytes": 21472722
+  },
+  "duplicates": [],
+  "gpu_packages": [],
+  "build_packages": []
+}

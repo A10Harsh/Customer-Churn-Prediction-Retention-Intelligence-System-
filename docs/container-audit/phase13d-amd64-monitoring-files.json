@@ -1,0 +1,1310 @@
+{
+  "mdurl-0.1.2.dist-info": {
+    "logical_bytes": 4946,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "798302099458c9d34b08591c1ef14527bfc5620d2e6dc3e33eb755493d1d8545"
+  },
+  "gitdb-4.0.12.dist-info": {
+    "logical_bytes": 5823,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "433c4d69ac42060c1a4a8788c738fab260383e8c7a1dca60ebccf18d78d72d4f"
+  },
+  "watchdog-7.1.0.dist-info": {
+    "logical_bytes": 80284,
+    "native_library_bytes": 0,
+    "files": 9,
+    "content_sha256": "24861bf51f64358cb34661b5d6d31ee8d1912a7c16bace1323462bc5229eb868"
+  },
+  "alembic-1.20.1.dist-info": {
+    "logical_bytes": 17869,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "25a46ccaacf64a1403d108d822de91735f1bb20317b33178dc330ae1aabbfbae"
+  },
+  "filelock": {
+    "logical_bytes": 603525,
+    "native_library_bytes": 0,
+    "files": 24,
+    "content_sha256": "673daff3d9e78a0d257200c4418789bb0400f1ca9c547a170b713d5b262a2de6"
+  },
+  "annotated_doc-0.0.6.dist-info": {
+    "logical_bytes": 8478,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "9ba9ae0253bef33a80855e6ba0d5435a57c2e0b1aad0ff6c179d74048f7b4c29"
+  },
+  "fastapi-0.150.0.dist-info": {
+    "logical_bytes": 33887,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "83a839ede2039fe37584b433ce2129130267dd986c20ca550371f919d5f99ce8"
+  },
+  "websockets-16.1.1.dist-info": {
+    "logical_bytes": 13609,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "7067970024046ab5b304e0db55a476efa28bf623dcc05146e0d96871b6fd9697"
+  },
+  "watchfiles": {
+    "logical_bytes": 1209282,
+    "native_library_bytes": 1160728,
+    "files": 10,
+    "content_sha256": "36e3a70525061906649e806f709a45dc7b58cfd88f1198bf55bfc3958a2fec13"
+  },
+  "nltk-3.10.4.dist-info": {
+    "logical_bytes": 60104,
+    "native_library_bytes": 0,
+    "files": 9,
+    "content_sha256": "1813afe962445bce27d556e073d1c2e002fafbb6375f6ce1fad19a030624fb35"
+  },
+  "typer": {
+    "logical_bytes": 450218,
+    "native_library_bytes": 0,
+    "files": 38,
+    "content_sha256": "372ecb13d770e8374c45d19696e9c76e49d1bb1eaabdded11da38a62de6ee805"
+  },
+  "plotly-5.24.1.dist-info": {
+    "logical_bytes": 1649406,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "2d20d0a4104e01ccfd35ddec0478e91275e89d460bf2bd300df42c2c8592da29"
+  },
+  "pytz": {
+    "logical_bytes": 926506,
+    "native_library_bytes": 0,
+    "files": 610,
+    "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+  },
+  "scikit_learn-1.9.1.dist-info": {
+    "logical_bytes": 118025,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "661c79298664651eccc4fb8da8f3cf31eca4b4e4bbc157491cf51b0ed09cfc74"
+  },
+  "mdurl": {
+    "logical_bytes": 18463,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "8859e5f19dc05e6feaf8d1b588cf28e444fd17b9d43088b7d07c0202840310ae"
+  },
+  "click": {
+    "logical_bytes": 444075,
+    "native_library_bytes": 0,
+    "files": 18,
+    "content_sha256": "2c5e3b3d7cdc3fed7ea260317208a26c7d7565e134b43e6bf20ab37ecaa8530d"
+  },
+  "python_dotenv-1.2.4.dist-info": {
+    "logical_bytes": 33145,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "fb9073ad4f46816127c753f0aaa767822cc0b2a50fea1abb32d9fb117af97db4"
+  },
+  "markupsafe-3.0.4.dist-info": {
+    "logical_bytes": 5385,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "bdc58ecdef77d80f0941b7d4aa38745405fae5f8071ffce65fa14dbc09126af0"
+  },
+  "gitdb": {
+    "logical_bytes": 175347,
+    "native_library_bytes": 0,
+    "files": 25,
+    "content_sha256": "3c6016e713751b174c0f8697d767db659a80bcf4f480e589635ddc3240b3b9d5"
+  },
+  "msgspec": {
+    "logical_bytes": 521475,
+    "native_library_bytes": 426592,
+    "files": 18,
+    "content_sha256": "48eec55d10488c82fb401095ece4e17bfb99db2f2a0b919eafaccfd18b844b0d"
+  },
+  "starlette-1.10.0.dist-info": {
+    "logical_bytes": 11690,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "4a9002e643f83f4c18d7e29c0aec26a8510e1eb6e9efbcc6182ff37ec35567a3"
+  },
+  "sqlparse": {
+    "logical_bytes": 146489,
+    "native_library_bytes": 0,
+    "files": 22,
+    "content_sha256": "69e6cda793888771e260faa8bcfea5bbaf874240f75a852a9fff6e1470a082ae"
+  },
+  "msgspec-0.22.0.dist-info": {
+    "logical_bytes": 9581,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "9957cbfe0961a0eef381166286c22a54729a69b54cc0b7dd04b938dcd42fbc23"
+  },
+  "smmap-5.0.3.dist-info": {
+    "logical_bytes": 7536,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "65215d5deedc54dde40907459fa6e4569d3d9a44dd5a8afe176deb865b680e67"
+  },
+  "tenacity": {
+    "logical_bytes": 72331,
+    "native_library_bytes": 0,
+    "files": 13,
+    "content_sha256": "72b22e6247dac4f662296c1990f07fee47c575391a45680265ce42eb588b3938"
+  },
+  "cryptography": {
+    "logical_bytes": 14922935,
+    "native_library_bytes": 14434376,
+    "files": 112,
+    "content_sha256": "847852b2eddadced34eb126db620e42e0a3467e5879776a52290b6fd57a1d3c6"
+  },
+  "pydantic-2.14.3.dist-info": {
+    "logical_bytes": 152371,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "fff00d46ba99472161b78b7808092741bc27b07f495f2998cfb7b05ffeb5039d"
+  },
+  "markdown_it_py-4.3.0.dist-info": {
+    "logical_bytes": 17055,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "8a49fbdaaed25a383529f0ca072507d8d83e198f3147dafeb69ae8dd1aa005f0"
+  },
+  "uvloop-0.23.0.dist-info": {
+    "logical_bytes": 23010,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "9d78ae3de8161acc9ac74169af1dffe536ef28b9d41a3d616d8d39119d005ac4"
+  },
+  "wrapt-2.5.2.dist-info": {
+    "logical_bytes": 10870,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "c0901e4ebe774cfb9b6833b7b816d9ee570b15892736201e37d4f1b131872520"
+  },
+  "urllib3-2.8.0.dist-info": {
+    "logical_bytes": 12154,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "143db69050782ac66fcd1168ad147efe713c81d62fa90fd7ff4967e62a8eb0b4"
+  },
+  "deprecation-2.1.0.dist-info": {
+    "logical_bytes": 16665,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "f8b43e20c82c718e521e3ebc828dd982535ce5a803ef1961d384d1b46439192d"
+  },
+  "python_multipart": {
+    "logical_bytes": 92934,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "c4257f599559a7e7bdd0945ffd92ead07fff62d75e6f64b1351d8b0c06d1a12e"
+  },
+  "dynaconf-3.3.5.dist-info": {
+    "logical_bytes": 34035,
+    "native_library_bytes": 0,
+    "files": 15,
+    "content_sha256": "a128d6834967bf34f5a800826fe7aaf364269588c7098bb2526a21d3aa1f27af"
+  },
+  "tqdm-4.70.1.dist-info": {
+    "logical_bytes": 62601,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "d6069fc753a184d70ddbe850b5c0fb927e9efd38944984acae7d7439adf70075"
+  },
+  "markupsafe": {
+    "logical_bytes": 61868,
+    "native_library_bytes": 43936,
+    "files": 6,
+    "content_sha256": "ddb9fd9b8025f23ba0a7e3318338bb8069ddcd9a4739c2a1f2b9e00409277062"
+  },
+  "litestar_htmx": {
+    "logical_bytes": 20235,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "5b2352d363774a0c673e0843722acfe8e4330cc363f8f0ee136f7e39fd194409"
+  },
+  "pygments-2.21.0.dist-info": {
+    "logical_bytes": 44480,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "de93ecf57699b24a90eeb4cac6d9f87a111a98a1a9eb699c4478037c7d822b27"
+  },
+  "_plotly_utils": {
+    "logical_bytes": 265636,
+    "native_library_bytes": 0,
+    "files": 19,
+    "content_sha256": "8aeb32dbb60d0895df6b9f41ac820ad01b468011b06eb5530573c0bb48401c3c"
+  },
+  "uvicorn-0.54.0.dist-info": {
+    "logical_bytes": 12803,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "7f626abca559c6e917b27f1400db5a84ef41491be94e87f41e9fc1101874a78d"
+  },
+  "formulaic": {
+    "logical_bytes": 379339,
+    "native_library_bytes": 0,
+    "files": 58,
+    "content_sha256": "4682611823c2c67d279443545f0e45da069713698eb0787229f0b19669c61062"
+  },
+  "defusedxml-0.7.1.dist-info": {
+    "logical_bytes": 36430,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "e1f324e3d006dbb9c7176460f90979230347b061b9f6827af189a50897119d0b"
+  },
+  "_yaml": {
+    "logical_bytes": 1402,
+    "native_library_bytes": 0,
+    "files": 1,
+    "content_sha256": "bad3f10d7fb175e6672e2290c9e90b4305f5ea2f190ec8033736b66224ad0f48"
+  },
+  "opentelemetry_proto-1.45.2.dist-info": {
+    "logical_bytes": 18505,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "12214a692db8cb34ab5ca18cba1eefd44165335beaca039db791752563354d04"
+  },
+  "typing_inspect-0.9.0.dist-info": {
+    "logical_bytes": 3263,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "1952ab12480d6fbbb61b2f86e66cc5a3293e021ce75b1c277d46d69cdef32f15"
+  },
+  "pydantic_core": {
+    "logical_bytes": 5248546,
+    "native_library_bytes": 5016912,
+    "files": 6,
+    "content_sha256": "dbeb2157354596478c275024c37b7eee4e38d8cea1210aef7bf7fdbba8ea5a26"
+  },
+  "psycopg-3.3.9.dist-info": {
+    "logical_bytes": 19462,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "ee8676ed2264f64e03329a0216da96d95199fa7a9f8f9cee485c0b9f8bc61c49"
+  },
+  "xgboost": {
+    "logical_bytes": 17947329,
+    "native_library_bytes": 17135761,
+    "files": 54,
+    "content_sha256": "ffec0ca7fc583dc9e9a910c30968026ffba6c2a7a3057bd25a0c4295d7eaf1d1"
+  },
+  "opentelemetry_semantic_conventions-0.66b2.dist-info": {
+    "logical_bytes": 29494,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "e1b37aa3308950e1f8613d7882d1736a758fb9d78b0ea45b827fabde4d8a0624"
+  },
+  "anyio-4.16.0.dist-info": {
+    "logical_bytes": 10344,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "6db7b352fdce604061592b8bbbebe18e4d2d330e260f27321eaade03daf3e2a9"
+  },
+  "formulaic-1.2.2.dist-info": {
+    "logical_bytes": 13781,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "2ed6ada603ad830edcb5898b9538c0e9156c13bf2a383ec93b40f8c23f5e337d"
+  },
+  "_plotly_future_": {
+    "logical_bytes": 1832,
+    "native_library_bytes": 0,
+    "files": 10,
+    "content_sha256": "b1c0eb20eb00bfd0ba79744df57001688d5bd63d709eb473d3c1ca890b0095c9"
+  },
+  "defusedxml": {
+    "logical_bytes": 32332,
+    "native_library_bytes": 0,
+    "files": 11,
+    "content_sha256": "e400bb2cb9587971bdb29709072ed6e6a369303f0876a763206d1986d7980204"
+  },
+  "h11-0.16.0.dist-info": {
+    "logical_bytes": 10917,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "0570bc6b718563ebe9d0732ce7f054b5cc3a0bcd2092c0e63deb6d0e15c835a0"
+  },
+  "narwhals": {
+    "logical_bytes": 2048903,
+    "native_library_bytes": 0,
+    "files": 164,
+    "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+  },
+  "mako-1.4.3.dist-info": {
+    "logical_bytes": 7812,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "dedbf6467422ccc976c82c0ca818ffd3fe9811a3059ca617b27392f9aa35f9a2"
+  },
+  "pydantic": {
+    "logical_bytes": 1834873,
+    "native_library_bytes": 0,
+    "files": 108,
+    "content_sha256": "2b06b6e71ca7ce90d36b82d98b0bbcc4d8df004318bca05efc3ec06f65e306d6"
+  },
+  "faker": {
+    "logical_bytes": 9054462,
+    "native_library_bytes": 0,
+    "files": 753,
+    "content_sha256": "fcab430b1bc37119ebfd83a0c8da464b803e3514e8278f53b7960c79bb660918"
+  },
+  "numpy": {
+    "logical_bytes": 28669526,
+    "native_library_bytes": 15787275,
+    "files": 1018,
+    "content_sha256": "f5672dde7b8613be19bbb661e0f95ff948d81c3c5aeaa779b86d0c5df3b21b04"
+  },
+  "scikit_learn.libs": {
+    "logical_bytes": 253289,
+    "native_library_bytes": 253289,
+    "files": 1,
+    "content_sha256": "44f77d804ceeb32fbd9648b6ecd308378973ac667c898c910982f77ee48950bd"
+  },
+  "scipy": {
+    "logical_bytes": 83181902,
+    "native_library_bytes": 52170125,
+    "files": 1416,
+    "content_sha256": "746bda1efacd827f2ed1f61ba74504b8c5380e104cbf9ab58b0aeb0983db72e2"
+  },
+  "interface_meta": {
+    "logical_bytes": 31066,
+    "native_library_bytes": 0,
+    "files": 11,
+    "content_sha256": "0407f4cf7462857c45408e70a297ddfe20e75dd5938d086e20a6f596204ee7d6"
+  },
+  "patsy-1.0.3.dist-info": {
+    "logical_bytes": 10939,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "a8f16e4af3161d486399aafaef393d6e95752f2869db3e8dd3094c000e6a2a68"
+  },
+  "protobuf-7.36.2.dist-info": {
+    "logical_bytes": 8301,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "553b2d4d4d4e23c535a2b3f3991065605f442b74a9383c529f8e26bfcd9edab2"
+  },
+  "ujson-stubs": {
+    "logical_bytes": 1606,
+    "native_library_bytes": 0,
+    "files": 1,
+    "content_sha256": "5caaf1658dd2d583273545067c62872685c9422e353aa4dfe9d5162e7f406d68"
+  },
+  "shellingham": {
+    "logical_bytes": 13090,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "b612544da72c9a890361726e0ae00392f1b64f37b66084a3d465debc658c48cc"
+  },
+  "uuid6-2025.0.1.dist-info": {
+    "logical_bytes": 11956,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "3eef66550bf8a972c85ff3e00332b4859289b95ab987dd82fea3362eb2aebfcc"
+  },
+  "certifi-2026.10.23.dist-info": {
+    "logical_bytes": 4673,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "05c049dd8094b20f05cfc536fe612b08788c040080953074e13801b84b58c502"
+  },
+  "multidict-7.2.1.dist-info": {
+    "logical_bytes": 19019,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "4ddff425b674c59fdf667e92ffc4cb0b7892e89b3a08baed80dff88b6341ea1a"
+  },
+  "evidently": {
+    "logical_bytes": 27089877,
+    "native_library_bytes": 0,
+    "files": 620,
+    "content_sha256": "9afc2f501e11c24de2241a3afc8d67fffb6d4f3585f5caa26ceb88efa634c854"
+  },
+  "httpx-0.28.1.dist-info": {
+    "logical_bytes": 11102,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "2dff6c616ab31015cdc0a9cc4f61fbfa42e425fc9e30a99b9d8d3596eaf8ff40"
+  },
+  "polyfactory-3.5.0.dist-info": {
+    "logical_bytes": 32700,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "ae5d22f0320bb1b80b56ade2863045fb601b97cf13d2ef7f7bc84843576ee984"
+  },
+  "uuid6": {
+    "logical_bytes": 5971,
+    "native_library_bytes": 0,
+    "files": 2,
+    "content_sha256": "fdcb02ec43de5fb31434779f84d4b5429e864636c4587a887acceb3ae3323b70"
+  },
+  "pandas": {
+    "logical_bytes": 43316441,
+    "native_library_bytes": 22639648,
+    "files": 1508,
+    "content_sha256": "765d91b4d2a3fc6e0435de5f66ff59ab2965c5c027d41b45e373a95cf9bf84b5"
+  },
+  "dynaconf": {
+    "logical_bytes": 832263,
+    "native_library_bytes": 0,
+    "files": 116,
+    "content_sha256": "c1a4f842ca3473f696092b610643e871d734db8b34eb56ab4ebe70cbc99be939"
+  },
+  "pyarrow": {
+    "logical_bytes": 171119964,
+    "native_library_bytes": 160767688,
+    "files": 747,
+    "content_sha256": "91230100237d9cdc998b8a002ddb614ce1e8560b0b13a5eaa0b332755f99eceb"
+  },
+  "appdirs-1.4.4.dist-info": {
+    "logical_bytes": 10752,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "b0c840f6e9e203c9fd40e6f3184c3629c20b9a636c69c9bfd27d4cdc3b7dbf71"
+  },
+  "interface_meta-2.0.1.dist-info": {
+    "logical_bytes": 8907,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "5512b65cfb8de03bf59e8f9407cdf5544aa360dc6f97c4b4a4000abf3ffabeb4"
+  },
+  "pyasn1-0.6.5.dist-info": {
+    "logical_bytes": 13025,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "73fb288eba193951d59ac944cb22e2b6cb06bec302e4c19320edde94858bced7"
+  },
+  "psycopg_binary-3.3.9.dist-info": {
+    "logical_bytes": 15627,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "d3f44cbba04ab9858e439012afd8ad38f751634b995ed7b4225fb9005d34b6bf"
+  },
+  "patsy": {
+    "logical_bytes": 740998,
+    "native_library_bytes": 0,
+    "files": 30,
+    "content_sha256": "43fa00754ebf525978b119bea342b4ba501a0898cba7bb783122aeb6f089a493"
+  },
+  "multipart": {
+    "logical_bytes": 1597,
+    "native_library_bytes": 0,
+    "files": 4,
+    "content_sha256": "e94fe58db8dbacc17efc5963bb16dd5b50defe0086a403ef9f8206774c80902f"
+  },
+  "typing_inspection": {
+    "logical_bytes": 50751,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "ffe46825461c0e93bb6a0e4a778263ce2a0d841fd8276054e1734228d2292f78"
+  },
+  "cffi": {
+    "logical_bytes": 379948,
+    "native_library_bytes": 0,
+    "files": 24,
+    "content_sha256": "34747efa0fe02da22dd51b8f411766eb411be241d29533d5b97acbb0e7a201b5"
+  },
+  "cloudpickle": {
+    "logical_bytes": 59505,
+    "native_library_bytes": 0,
+    "files": 3,
+    "content_sha256": "3c22538d915acf9869511e94c3abe20cd6ccdc21b48e0330d60a27af6558cb3c"
+  },
+  "numpy-2.4.6.dist-info": {
+    "logical_bytes": 197355,
+    "native_library_bytes": 0,
+    "files": 23,
+    "content_sha256": "bad0fbf234334a08ccbcf8ac2772a1cd9ba5085f905461753f983e8f2672a673"
+  },
+  "rich": {
+    "logical_bytes": 1218165,
+    "native_library_bytes": 0,
+    "files": 101,
+    "content_sha256": "4ffbb9a8d23a10a7764689c8a2e56389efc38f7025ca01ff78ccd21dfe0a49ea"
+  },
+  "google_auth-2.62.2.dist-info": {
+    "logical_bytes": 24998,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "0c16a844e39d05dccfe182053dcf3d5ed8268b75dcaade701080653b9ae3fa10"
+  },
+  "polyfactory": {
+    "logical_bytes": 198911,
+    "native_library_bytes": 0,
+    "files": 39,
+    "content_sha256": "1061ca4efe25303b4dada713dff3b6d972dfd0b64c8c327ec21be56c15616fd7"
+  },
+  "vendor_licenses": {
+    "logical_bytes": 11466,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "0f8d3348ec32ff88e8d3890b5b1f11d2dbdf55e553b97f1326e99b159fd60afb"
+  },
+  "markdown_it": {
+    "logical_bytes": 241897,
+    "native_library_bytes": 0,
+    "files": 68,
+    "content_sha256": "c22d3402672e129a87197c4939b12642bfd1ef334cd02b64b931457198548408"
+  },
+  "scipy.libs": {
+    "logical_bytes": 30877053,
+    "native_library_bytes": 30877053,
+    "files": 5,
+    "content_sha256": "97b612fda1f461148c17e168a6cec309eb6852abe5490869c79ba44ba2fdf4ed"
+  },
+  "joblib": {
+    "logical_bytes": 899691,
+    "native_library_bytes": 0,
+    "files": 136,
+    "content_sha256": "ce3c4ebaa88eea493596026449982bb2b55a4bad6414446c8502255efdc5cad5"
+  },
+  "wrapt": {
+    "logical_bytes": 923179,
+    "native_library_bytes": 579656,
+    "files": 16,
+    "content_sha256": "dee30cb555401cddecb019426cf650e926e86752e1bcd6b96867974611fb653e"
+  },
+  "regex-2026.11.15.dist-info": {
+    "logical_bytes": 53226,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "167cb92384a3bcc20f68ee69524b7f6d683a2387804466a48c84850199bb94f5"
+  },
+  "python_dateutil-2.9.0.post0.dist-info": {
+    "logical_bytes": 13574,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "420be95a41186b2e54e034d861bd82feb3b011021339cd2d3ca845ea1f7b10a9"
+  },
+  "httptools-0.9.0.dist-info": {
+    "logical_bytes": 9033,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "6f10fa052ed196b3467fe8500bd23af2cf7ab3d03513b5750ff566bae0211ba3"
+  },
+  "psycopg_binary.libs": {
+    "logical_bytes": 9602990,
+    "native_library_bytes": 9602990,
+    "files": 14,
+    "content_sha256": "d666ef460d07e37c2ff971cd2c5d86d4b0d7243958f2f0fe51750fb297607f58"
+  },
+  "zipp": {
+    "logical_bytes": 18682,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "119ffc4e3af36abb36ceb8458598fd3796e627d96f6d549f1ac556b388c10a44"
+  },
+  "narwhals-2.28.0.dist-info": {
+    "logical_bytes": 31010,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "00187b3a6b525c1f1ad1bca6cf89276716a4ba7b804fcbd34fac5070c9526db4"
+  },
+  "psycopg": {
+    "logical_bytes": 737318,
+    "native_library_bytes": 0,
+    "files": 85,
+    "content_sha256": "57bee375f8deac6623ffcda2e00e2bcc907923c18989cf5a36d1a9d0f9c6185e"
+  },
+  "pycparser": {
+    "logical_bytes": 249723,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "58efb63715d848d2c738119e7fe9efb72bc6f4345605964aabf5d947a27e9839"
+  },
+  "urllib3": {
+    "logical_bytes": 438441,
+    "native_library_bytes": 0,
+    "files": 38,
+    "content_sha256": "098940ea4af2e54d55315d098588481d69f58c03786e7bbe8b056e24a39dce49"
+  },
+  "tenacity-9.1.4.dist-info": {
+    "logical_bytes": 14134,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "f0c15c80adbbbabd2ccdd2f28dffb31b174553523dfc513dd848ea0339e5effa"
+  },
+  "cachetools": {
+    "logical_bytes": 73406,
+    "native_library_bytes": 0,
+    "files": 10,
+    "content_sha256": "c6f907e49ca7949a10a1ba95954456083ebbd43fac5892be334cccd0aa422825"
+  },
+  "httpcore-1.0.9.dist-info": {
+    "logical_bytes": 26210,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "20e93d2e24039993cc17cc9bd0d49ac8a0717d55b2eb9cf6a25013fc30501ada"
+  },
+  "certifi": {
+    "logical_bytes": 240061,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "e512bc0b3365d2803ca116d76dd02adfc7a43486fcdd6055cd9390d487c80a34"
+  },
+  "fsspec-2026.9.0.dist-info": {
+    "logical_bytes": 17495,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "42b26891fdaa8c536ed2e2c2a8a63b063dc4d8ea08b927eb61c9cc52fd38befd"
+  },
+  "zipp-4.1.2.dist-info": {
+    "logical_bytes": 5816,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "15821f6293ded176f6f0e887c52a8da088f7e181f1edda1be9989089517fe0d8"
+  },
+  "sklearn": {
+    "logical_bytes": 31083437,
+    "native_library_bytes": 15432682,
+    "files": 1002,
+    "content_sha256": "9380790c3613cc4ce91902beee9978b48565cb629aa60bc3ca53455c4956e9f6"
+  },
+  "pandera": {
+    "logical_bytes": 2194203,
+    "native_library_bytes": 0,
+    "files": 284,
+    "content_sha256": "cac96bb03b898bc418e44d5dbd3a662f1c81f39a49415fa067e740400d58493c"
+  },
+  "multidict": {
+    "logical_bytes": 1730934,
+    "native_library_bytes": 1642712,
+    "files": 10,
+    "content_sha256": "28c3b29f08b9489b530e2a65f66573f4dffb8882866e18e85ff6bdfccdadc6a5"
+  },
+  "filelock-4.2.11.dist-info": {
+    "logical_bytes": 498791,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "9514d39411df925cade9219a8b5dd9055f4c27650697f14a09942a41b5549d86"
+  },
+  "typing_extensions-4.16.0.dist-info": {
+    "logical_bytes": 17863,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "a8fa2cea5af25f5fc10e2e1c944603ed8f3fdd9944280ef4dcb341bd18cd28b7"
+  },
+  "sniffio": {
+    "logical_bytes": 5325,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "e4bded8056b4a0cef4c1d94522905e5f2b78ed5eb39b17bdcc71db568cf0d799"
+  },
+  "opentelemetry_sdk-1.45.2.dist-info": {
+    "logical_bytes": 22380,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "58761fc24ae1ce0d8cbd2cfedc09cc05994f597d623eefcc08b5e67d31f50d63"
+  },
+  "pyyaml-6.0.3.dist-info": {
+    "logical_bytes": 5654,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "8e053fdf4b150e1fdab5deb8fad91e83b29e5583b00b2d7290449dbdf90f3c24"
+  },
+  "plotly": {
+    "logical_bytes": 41823573,
+    "native_library_bytes": 0,
+    "files": 15253,
+    "content_sha256": "f7399f39f0f159c1626144d2c6fd95dbd8046ce7d00aa2c97eb7f752afa995dc"
+  },
+  "opentelemetry_api-1.45.2.dist-info": {
+    "logical_bytes": 17852,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "3e7ecd1ddd2fd04e70285ef0c0e864aa95cf164d214bc48094b08b4789253822"
+  },
+  "pyasn1_modules": {
+    "logical_bytes": 718521,
+    "native_library_bytes": 0,
+    "files": 132,
+    "content_sha256": "70413c4a6a8115a8e685fb03a02a548f92f2540771be5546499b06b920088d77"
+  },
+  "websockets": {
+    "logical_bytes": 663350,
+    "native_library_bytes": 37664,
+    "files": 52,
+    "content_sha256": "94a00dda1263c667a70f51b2b625712503ff2f7e1dab6f5ce5dd7c8294840252"
+  },
+  "cachetools-7.3.2.dist-info": {
+    "logical_bytes": 7992,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "69431b028802c5670353ac83d3ec591641ccd3580475153a83236ed68f17bace"
+  },
+  "statsmodels-0.15.0.dist-info": {
+    "logical_bytes": 182045,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "dbd7925c595c6b304f18138f311768bb82da950e6540baff99aee252a3522675"
+  },
+  "mypy_extensions-1.2.0.dist-info": {
+    "logical_bytes": 2932,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "32a11e94fbfcbb2e1ac2ba44634437a2865a7bd8dd8497e1ad7b9d9153e011c2"
+  },
+  "pandera-0.36.0.dist-info": {
+    "logical_bytes": 40115,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "ff88c41efe2a4507fdfff40c3b8fc23694edc9c81c8e48b4579fa03b6d8a75c8"
+  },
+  "wrapt-stubs": {
+    "logical_bytes": 30249,
+    "native_library_bytes": 0,
+    "files": 1,
+    "content_sha256": "f8de6ca03356001e7dbc9278579c93cc962f3ddbf1e685d563aedfd63833d527"
+  },
+  "packaging": {
+    "logical_bytes": 481499,
+    "native_library_bytes": 0,
+    "files": 23,
+    "content_sha256": "a84e78bed5a0cc193a85b07e94995117f5f34111a9a0806f4b8ab81efd588e42"
+  },
+  "regex": {
+    "logical_bytes": 2984350,
+    "native_library_bytes": 2575216,
+    "files": 5,
+    "content_sha256": "2685bb26362bce512334fa1cf2a26dc9e989b77ca36e5ee731a63e2acbed8707"
+  },
+  "annotated_types-0.8.0.dist-info": {
+    "logical_bytes": 16871,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "c4681a9c1d3a6602222aa1eddd8eda63df67a2494830f29e388f71350b0f4103"
+  },
+  "typeguard": {
+    "logical_bytes": 132621,
+    "native_library_bytes": 0,
+    "files": 13,
+    "content_sha256": "153180606b1d4caf13de1fb5c1c946dacedbbcc02ae4420ee1ae828e55f98fc8"
+  },
+  "rich_click-1.9.9.dist-info": {
+    "logical_bytes": 11345,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "187d58d99361a2eb00ecbdd71a7a23a144d6fd7392883778be32c7150f69fe63"
+  },
+  "rich-15.0.0.dist-info": {
+    "logical_bytes": 27846,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "da0dc43b75bf4b9684e357be0320e4425aa6e01100dca243d5bc978522be1988"
+  },
+  "litestar": {
+    "logical_bytes": 1943127,
+    "native_library_bytes": 0,
+    "files": 382,
+    "content_sha256": "a0cf70a90d38e5d6c9b8d5559911537f986ad711044b197c8e9679706d01a875"
+  },
+  "dotenv": {
+    "logical_bytes": 33035,
+    "native_library_bytes": 0,
+    "files": 9,
+    "content_sha256": "4e9cd2c953e3bc85bb8562b86cd9a4f7919a26e33b428902a8f3e91a979bd4f6"
+  },
+  "annotated_types": {
+    "logical_bytes": 19583,
+    "native_library_bytes": 0,
+    "files": 3,
+    "content_sha256": "75889266916076974f7ac14aefce479442c44d66a610b27f7baad317960cd7d9"
+  },
+  "iterative_telemetry": {
+    "logical_bytes": 13077,
+    "native_library_bytes": 0,
+    "files": 1,
+    "content_sha256": "7cf5bce6566ef9de12e9d1ce26e611a9ced576c3d43d4a01107f14bf1c7f83cf"
+  },
+  "idna-3.20.dist-info": {
+    "logical_bytes": 10214,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "bcb1d5d82b1f2eb7c9aadaf159d152828aca29d63ce57ab0a66efc0584027c94"
+  },
+  "typeguard-4.6.0.dist-info": {
+    "logical_bytes": 6613,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "511ad7c6147b94158ae45452ae3c4a75557d27c94ff29f8bf149b402bf73ceac"
+  },
+  "sqlalchemy-2.1.9.dist-info": {
+    "logical_bytes": 36796,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "eb893280932eb12c98c898aab9e3c1ebc65bebf37a4e569bc8e5760a397f97e3"
+  },
+  "sqlparse-0.6.1.dist-info": {
+    "logical_bytes": 14743,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "9f24290994cea706afc5e397f8542ffec5c396c8fc361c288dc8bd87da6d9273"
+  },
+  "psycopg_binary": {
+    "logical_bytes": 1195006,
+    "native_library_bytes": 1191090,
+    "files": 6,
+    "content_sha256": "f8963c908c03cf046569a987ad89443692becf923375a6224a3a4d0593e5a431"
+  },
+  "databricks": {
+    "logical_bytes": 8319098,
+    "native_library_bytes": 0,
+    "files": 103,
+    "content_sha256": "5db78d6e452499550498c8b6d7ee739a911d10c0dc01b7e571ce8686424e0eb7"
+  },
+  "pycparser-3.12.dist-info": {
+    "logical_bytes": 12493,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "94d88ee2acde14e3ff74e9a50258dd6aa1aca4e619660a433e96144b820320d3"
+  },
+  "jupyterlab_plotly": {
+    "logical_bytes": 9324460,
+    "native_library_bytes": 0,
+    "files": 16,
+    "content_sha256": "1ea7d950d5d227617ccb42d016a76397b56499778876eca3567be3bc4b508626"
+  },
+  "pytz-2026.6.dist-info": {
+    "logical_bytes": 76859,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "5d945dd386e194e99b1083182ac2761dcb04ea67169600084902387953101477"
+  },
+  "fastapi": {
+    "logical_bytes": 836226,
+    "native_library_bytes": 0,
+    "files": 60,
+    "content_sha256": "3fc2fdeded3638d9f487b9badd2828a87fb2972fd2a929644f07a6b90d03be32"
+  },
+  "packaging-26.3.dist-info": {
+    "logical_bytes": 17802,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "7ee18327105953136d1e9dbfc83b12ee007745d8ec9bdd0d3e44952011f55413"
+  },
+  "rich_click": {
+    "logical_bytes": 307996,
+    "native_library_bytes": 0,
+    "files": 24,
+    "content_sha256": "ea7017ef8dc614ee369ca5972ca5a2828ca424151a9a4f5f1272ffd542c5a1eb"
+  },
+  "git": {
+    "logical_bytes": 765106,
+    "native_library_bytes": 0,
+    "files": 38,
+    "content_sha256": "ba1c06b1659e05ba495edc678aa95390e5b2922fa966868b3145ad6957a4613e"
+  },
+  "pydantic_core-2.50.4.dist-info": {
+    "logical_bytes": 131707,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "3a23c351d52815678abcb8e887273bba5d0a496a0a0c16d3c5c683673ec8898d"
+  },
+  "pygments": {
+    "logical_bytes": 4577209,
+    "native_library_bytes": 0,
+    "files": 343,
+    "content_sha256": "cd1e993c1fc28062bd3133a8da7c841e59ca8023555e761ec7f65e4139c9b5a4"
+  },
+  "tzdata": {
+    "logical_bytes": 514283,
+    "native_library_bytes": 0,
+    "files": 627,
+    "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+  },
+  "mako": {
+    "logical_bytes": 272933,
+    "native_library_bytes": 0,
+    "files": 33,
+    "content_sha256": "9c5a3f734c7367cacee0540c70fcda23a2874473c79ae42516aca242d148a0a6"
+  },
+  "dateutil": {
+    "logical_bytes": 428136,
+    "native_library_bytes": 0,
+    "files": 19,
+    "content_sha256": "9cba8a5b981831be0718f5b08b0dedd50f0cb86c353aa95c435c4d90eb10d8ab"
+  },
+  "httpcore": {
+    "logical_bytes": 261935,
+    "native_library_bytes": 0,
+    "files": 32,
+    "content_sha256": "32febec9003c98e9f7646134cef8d2b2b81c66b2069e56734974b1fbf8c798ed"
+  },
+  "opentelemetry": {
+    "logical_bytes": 1641260,
+    "native_library_bytes": 0,
+    "files": 275,
+    "content_sha256": "ce7db275d30cf096ceffebce8d963dc3d8749881cb900e914997fe59ae667801"
+  },
+  "shellingham-1.5.4.dist-info": {
+    "logical_bytes": 5498,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "2622c9f277930d66da754a5e1a4efc1c01a326b171acb1bf06f35c6ab11c8af6"
+  },
+  "httpx": {
+    "logical_bytes": 284396,
+    "native_library_bytes": 0,
+    "files": 24,
+    "content_sha256": "7db56cac4db94df94ac11487f7c9db36a9bc4e3c4aa1318dea0768bfb2b17a8c"
+  },
+  "tzdata-2026.6.dist-info": {
+    "logical_bytes": 68880,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "d6075ea23d5ed4735a5d77f658734889512bce63bca0500551c866a9913fdd0f"
+  },
+  "pyasn1": {
+    "logical_bytes": 371936,
+    "native_library_bytes": 0,
+    "files": 32,
+    "content_sha256": "dd6389c7adfbcee1891f64ed44c82c20a902f9f5129920553761c8a213c69807"
+  },
+  "annotated_doc": {
+    "logical_bytes": 1127,
+    "native_library_bytes": 0,
+    "files": 3,
+    "content_sha256": "055c56935fd1dd43b5e6d49b4f4561b4050748fb18315b076a8f86f2be1364e1"
+  },
+  "gitpython-3.2.1.dist-info": {
+    "logical_bytes": 20785,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "cea1555b834cd3f8cca08bba173d2e0705476fb84e67e6dac70fc61b53b27069"
+  },
+  "nltk": {
+    "logical_bytes": 6190641,
+    "native_library_bytes": 0,
+    "files": 374,
+    "content_sha256": "880b756a60b71d12741ca9c9aaf8209bc6a4ea72e68e969842302cf2f3d0a205"
+  },
+  "joblib-1.6.0.dist-info": {
+    "logical_bytes": 22443,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "a0e145fb5f8536efc0305b40360cd938df188fba2a24e3d7445c9ebed2bc34b4"
+  },
+  "typing_inspection-0.4.5.dist-info": {
+    "logical_bytes": 4626,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "ea3a84140163dc3355f3123892f5e1c4edd9d1448d631340531bb7780e277755"
+  },
+  "watchdog": {
+    "logical_bytes": 277392,
+    "native_library_bytes": 0,
+    "files": 28,
+    "content_sha256": "3b5154f10576e62aff5d271267d02da08c1d4177a7508e2be19491e1d8639f84"
+  },
+  "scipy-1.17.1.dist-info": {
+    "logical_bytes": 246633,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "3c68005badc77ea05d6b9dd810fdbfe4669a0bd45324caa7c452b0f9cbe7cac2"
+  },
+  "pyarrow-26.0.1.dist-info": {
+    "logical_bytes": 188614,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "8d00de2780bfb5edc1b46374f9e8684b63f7f40dda7d94a5ad6b593e2a71de38"
+  },
+  "fsspec": {
+    "logical_bytes": 793243,
+    "native_library_bytes": 0,
+    "files": 58,
+    "content_sha256": "ebd1ce278eec18661c9ab3e54d3937a6f3d7f3e1e653d51f1057266d3f1867eb"
+  },
+  "litestar-2.25.0.dist-info": {
+    "logical_bytes": 63431,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "b645ad6f384c7d84ac8381a421aefd3d5c91679962a2b7fa28edba06473d8872"
+  },
+  "mlflow": {
+    "logical_bytes": 17513071,
+    "native_library_bytes": 0,
+    "files": 1420,
+    "content_sha256": "7d63f17d062f24d3feccc588fcdd8b94316aafd25aecbfd7a7b9e4c814d2fc18"
+  },
+  "google": {
+    "logical_bytes": 2319790,
+    "native_library_bytes": 421992,
+    "files": 139,
+    "content_sha256": "4c7fb6bf60e600e3a80a57c7e7432b1fa679ac145287eec573c7e033c514d955"
+  },
+  "pyasn1_modules-0.4.2.dist-info": {
+    "logical_bytes": 16509,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "e6caaa77c99dd8e315e86bb76af979a8cc16a30cc4d9920681bdfcdd8075593e"
+  },
+  "smmap": {
+    "logical_bytes": 61995,
+    "native_library_bytes": 0,
+    "files": 10,
+    "content_sha256": "0857b3f4f74e007da2834abf21d393a8a1da013c8eea17c9018f36f98083e460"
+  },
+  "click-8.5.1.dist-info": {
+    "logical_bytes": 5877,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "6441657e5e3758530b92fd461f8ce1644e5e8224a151ae724c04b80cff842ec7"
+  },
+  "h11": {
+    "logical_bytes": 93124,
+    "native_library_bytes": 0,
+    "files": 12,
+    "content_sha256": "af131397d8375fc1b63a841d238dfbf4742b40ad3835dee7e8c6866644fea999"
+  },
+  "numpy.libs": {
+    "logical_bytes": 28493675,
+    "native_library_bytes": 28493675,
+    "files": 3,
+    "content_sha256": "98603f0857515a175b0dbe5efd3e930e921ffe1f99d207f229af87aadcd79de9"
+  },
+  "distro-1.9.0.dist-info": {
+    "logical_bytes": 19203,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "09c7f04d7c7b3313927de6dbad3c83c5ae0370241c4f9d9ae5b94d670e1b630b"
+  },
+  "alembic": {
+    "logical_bytes": 1078337,
+    "native_library_bytes": 0,
+    "files": 97,
+    "content_sha256": "3da0757502b7d5ad6b2cb8080f7d23a15e2640b7a509d8a549addac21423e54a"
+  },
+  "watchfiles-1.3.0.dist-info": {
+    "logical_bytes": 39811,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "58334752ae13803667ef0faddfec713fcb77b2d1bc02013c8eba4699bf0fedb3"
+  },
+  "sniffio-1.3.1.dist-info": {
+    "logical_bytes": 17701,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "99d844199f6bcee9454b83390a96fb0e1e1dcbaff902ae66b2653803eb4d30f8"
+  },
+  "lazy_importer": {
+    "logical_bytes": 14419,
+    "native_library_bytes": 0,
+    "files": 4,
+    "content_sha256": "518bd28c85fef4695c39c23c98cc2d9ee50736015907fafd6bc0b66ec5386702"
+  },
+  "xgboost_cpu-3.2.0.dist-info": {
+    "logical_bytes": 9125,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "72743f12720ef9e71880d70a147fe6b9b227450731fe3683cdea5b724eb79528"
+  },
+  "requests-2.34.2.dist-info": {
+    "logical_bytes": 17233,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "08cc9cf857d6f146e733aaa342816e1a0e3c1e38c95de14ebc77e2d08e6303bb"
+  },
+  "iterative_telemetry-0.0.10.dist-info": {
+    "logical_bytes": 16185,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "bb7f446a2cb04d4be1d848bc4d6f560715847e10cf723eb370c25046e3d56f38"
+  },
+  "cryptography-50.0.2.dist-info": {
+    "logical_bytes": 76793,
+    "native_library_bytes": 0,
+    "files": 9,
+    "content_sha256": "19929110296d49c587f2828325d80e79bf612a7622d4fba0f7d195093dec49b0"
+  },
+  "importlib_metadata-10.2.0.dist-info": {
+    "logical_bytes": 17080,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "bbcf84721d3b5272df47bb6b219269c5794c37e7aaacb6906b22fd8d980d47c8"
+  },
+  "tqdm": {
+    "logical_bytes": 171081,
+    "native_library_bytes": 0,
+    "files": 33,
+    "content_sha256": "37cbb75aae4da38b2449590a9c6c15937130fb044844ba8e771a1f4cf793d9ad"
+  },
+  "mlflow_skinny-3.18.0.dist-info": {
+    "logical_bytes": 203624,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "32793198c4e555993d9dd6468a34c6f416fad4e4f58bfb38e381ebab59a75cc4"
+  },
+  "databricks_sdk-0.167.0.dist-info": {
+    "logical_bytes": 67602,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "2621feed7eafd5628cc37ed979ef1d76d4f3c34b331db286f730bf29a873523d"
+  },
+  "sqlalchemy": {
+    "logical_bytes": 17999526,
+    "native_library_bytes": 9339792,
+    "files": 270,
+    "content_sha256": "1382889267309d0bd8601575fd93051806010a3153a166a17c51bea2f0f75990"
+  },
+  "cloudpickle-3.1.2.dist-info": {
+    "logical_bytes": 9587,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "a10ef82ff14cd030ea06305afea5336bf675bec6f21d9fbff9dad9e44a78d1d9"
+  },
+  "multipart-2.0.1.dist-info": {
+    "logical_bytes": 6138,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "f3e821c6de268c50e9452a41a6242350960570128ee52ad6278631a0279cc271"
+  },
+  "lazy_importer-0.1.0.dist-info": {
+    "logical_bytes": 19493,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "afe3453ddc7317cba0a889441792cf49ae66fd9189ace0f2fb690a4133f015a1"
+  },
+  "xgboost_cpu.libs": {
+    "logical_bytes": 253289,
+    "native_library_bytes": 253289,
+    "files": 1,
+    "content_sha256": "44f77d804ceeb32fbd9648b6ecd308378973ac667c898c910982f77ee48950bd"
+  },
+  "evidently-0.7.23.dist-info": {
+    "logical_bytes": 91776,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "1ad6e1403732ad3b6af3ac1527696bf3bdceb343bc329b9fef7ca4f1e6b00182"
+  },
+  "ujson-6.1.0.dist-info": {
+    "logical_bytes": 16773,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "90f1230a1789e38221e81dcea40633a5550b33fdbc486701252bc2d3b627c34a"
+  },
+  "requests": {
+    "logical_bytes": 217284,
+    "native_library_bytes": 0,
+    "files": 20,
+    "content_sha256": "996d967b530d956c85438c2896f5b9bda6bdef1aab21a92a9db680dd9b21ea01"
+  },
+  "charset_normalizer-3.5.2.dist-info": {
+    "logical_bytes": 49838,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "b89a4cadc8a3ba5170b4077db661e753508c8566a2703230c414123f76f19390"
+  },
+  "litestar_htmx-0.5.0.dist-info": {
+    "logical_bytes": 4216,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "b87716593d4711d1d0aced14370aa8f81c05d01848314cfea1f2e22329202d6c"
+  },
+  "importlib_metadata": {
+    "logical_bytes": 75982,
+    "native_library_bytes": 0,
+    "files": 17,
+    "content_sha256": "d8a069f66a4f17d9752576130c727a0427a275bd289da3512b84fee47ae8a57e"
+  },
+  "starlette": {
+    "logical_bytes": 264127,
+    "native_library_bytes": 0,
+    "files": 37,
+    "content_sha256": "a96a4f463d478e543458e06fc7b882c1e9aaaad725886c6905fa3ec3910ac2d5"
+  },
+  "typer-0.29.1.dist-info": {
+    "logical_bytes": 21356,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "92cf04ed704946fcf521100d14ebc6773e10d4c4757d66d360493bf2d06b2a89"
+  },
+  "pandas-2.3.3.dist-info": {
+    "logical_bytes": 301339,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "b40351995109072f9d2cf6ff177c92d922e2cba0dd3a048c24e8aca8db93a949"
+  },
+  "httptools": {
+    "logical_bytes": 1640725,
+    "native_library_bytes": 1609880,
+    "files": 15,
+    "content_sha256": "cf6ee6cb6b30cca1d649b7a81002d5c1d5bfd78e063a638b4358d097cb5d7d22"
+  },
+  "charset_normalizer": {
+    "logical_bytes": 732794,
+    "native_library_bytes": 540760,
+    "files": 15,
+    "content_sha256": "928c880c585a0f9bf8f5292208ed48c0817b52db92a618a68b798f8a2435399e"
+  },
+  "anyio": {
+    "logical_bytes": 542835,
+    "native_library_bytes": 0,
+    "files": 47,
+    "content_sha256": "dc911201cbdf9cbc98763010d7d9773878a344be940c1f5285aff89021bd188e"
+  },
+  "faker-40.54.0.dist-info": {
+    "logical_bytes": 91913,
+    "native_library_bytes": 0,
+    "files": 8,
+    "content_sha256": "04e262da369f7ae4116266e5f405fd39f8562e638fc28b7ff0a4775f7bd59d42"
+  },
+  "cffi-2.1.1.dist-info": {
+    "logical_bytes": 6536,
+    "native_library_bytes": 0,
+    "files": 7,
+    "content_sha256": "40cfcd59618cf74e787d45915d5f1bf214605bf14cd75d94bfa6f8c1b9cadea1"
+  },
+  "yaml": {
+    "logical_bytes": 2867682,
+    "native_library_bytes": 2650176,
+    "files": 18,
+    "content_sha256": "b737b3a5634aa625ab5cc65a56027ed1f234071298e549f3f63bf0cdeb68427c"
+  },
+  "six-1.17.0.dist-info": {
+    "logical_bytes": 3367,
+    "native_library_bytes": 0,
+    "files": 6,
+    "content_sha256": "6f6bf5e45a1007eb48c33b3bf9f03b40d7b164dcc96dfdba88305f0cf6611b5a"
+  },
+  "statsmodels": {
+    "logical_bytes": 41675097,
+    "native_library_bytes": 9822408,
+    "files": 1565,
+    "content_sha256": "5ac233d8ef88ffaeb19cd6a054afc3a499c4ca9f914dd377395b7ef51b7a66e1"
+  },
+  "idna": {
+    "logical_bytes": 332039,
+    "native_library_bytes": 0,
+    "files": 11,
+    "content_sha256": "59b285cab0f59f64e05ebf1eacd1cc5032a27a282e504f6087ac90d36480b206"
+  },
+  "python_multipart-0.0.34.dist-info": {
+    "logical_bytes": 18938,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "05b766eb54ea0c0a3de9ff01351227954a60b42beb502c855402bfa80a2e9bcb"
+  },
+  "threadpoolctl-3.8.0.dist-info": {
+    "logical_bytes": 31575,
+    "native_library_bytes": 0,
+    "files": 5,
+    "content_sha256": "47c56b6eb02c877185a9af594772ff479c47ad6366ca0b750424ccb4fad05bfb"
+  },
+  "distro": {
+    "logical_bytes": 50475,
+    "native_library_bytes": 0,
+    "files": 4,
+    "content_sha256": "89de8d83331caf933d1ee06192dbf32d7fb487599be62ba5cd913b79a3c5785b"
+  },
+  "uvloop": {
+    "logical_bytes": 14020971,
+    "native_library_bytes": 13602120,
+    "files": 57,
+    "content_sha256": "852735305b812869a9c084585d8c710690d14458bef401ab376573da0b0a0bc0"
+  },
+  "uvicorn": {
+    "logical_bytes": 281597,
+    "native_library_bytes": 0,
+    "files": 46,
+    "content_sha256": "f1ee2ee40c3af86e3bd8f7926f7eb3c8b81d05c7e9600f825da9cd700a1f1544"
+  }
+}

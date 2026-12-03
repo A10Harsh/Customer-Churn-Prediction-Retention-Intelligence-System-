@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "host_os": "macOS 27.2 (26B123)",
+  "host_cpu": "Apple M2",
+  "native_architecture": "linux/arm64",
+  "docker_client": "29.2.1",
+  "docker_server": "29.2.1",
+  "docker_os": "Docker Desktop",
+  "kernel": "6.12.72-linuxkit",
+  "vm_cpus": 8,
+  "vm_memory_bytes": 8217341952,
+  "page_cache_controlled": false,
+  "amd64_performance_measurements": false
+}

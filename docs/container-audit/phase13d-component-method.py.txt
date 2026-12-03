@@ -1,0 +1,19 @@
+import time,json,hashlib,pathlib
+measure={}
+t=time.perf_counter()
+import retention.api.app
+measure['api_import_s']=time.perf_counter()-t
+t=time.perf_counter()
+from retention.database.inference import frozen_predictor
+p=frozen_predictor()
+measure['model_load_s']=time.perf_counter()-t
+t=time.perf_counter()
+from retention.explainability.service import frozen_explanation_service
+s=frozen_explanation_service()
+measure['shap_service_s']=time.perf_counter()-t
+t=time.perf_counter()
+r=json.loads(pathlib.Path('artifacts/final_model/readiness.json').read_text())
+assert hashlib.sha256(pathlib.Path('artifacts/final_model/predictor.joblib').read_bytes()).hexdigest()==r['model_sha256']
+assert p.metadata['configuration_sha256']==r['configuration_sha256']
+measure['provenance_s']=time.perf_counter()-t
+print(json.dumps(measure))

@@ -1,0 +1,1 @@
+{"api_ready": true, "dashboard_http": 200, "authentication_rejected": true, "prediction_id_created": true, "batch_predictions": 2, "shap_retrieved": true, "monitoring_state": "INSUFFICIENT_DATA", "single_prediction_latency_ms": 52.1}

@@ -1,0 +1,124 @@
+name: Container images
+
+"on":
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Build and smoke test artifact-free images
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: [self-hosted, linux, x64, retention-artifacts]
+    env:
+      COMPOSE_DB_ADMIN_PASSWORD: ${{ secrets.COMPOSE_DB_ADMIN_PASSWORD }}
+      COMPOSE_DB_APP_PASSWORD: ${{ secrets.COMPOSE_DB_APP_PASSWORD }}
+      COMPOSE_API_KEY: ${{ secrets.COMPOSE_API_KEY }}
+      GIT_COMMIT: ${{ github.sha }}
+      SOURCE_REPOSITORY: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.11.14"
+      - name: Require trusted model and development reference
+        env:
+          TRUSTED_MODEL_DIR: ${{ vars.TRUSTED_MODEL_DIR }}
+          TRUSTED_DEVELOPMENT_PARQUET: ${{ vars.TRUSTED_DEVELOPMENT_PARQUET }}
+        run: |
+          test -n "$COMPOSE_DB_ADMIN_PASSWORD" && test -n "$COMPOSE_DB_APP_PASSWORD" && test -n "$COMPOSE_API_KEY"
+          test -f "$TRUSTED_MODEL_DIR/predictor.joblib" && test -f "$TRUSTED_MODEL_DIR/readiness.json" && test -f "$TRUSTED_DEVELOPMENT_PARQUET" || {
+            echo 'Trusted model or development reference is unavailable'; exit 1;
+          }
+          mkdir -p artifacts/final_model data/processed
+          cp "$TRUSTED_MODEL_DIR/predictor.joblib" artifacts/final_model/
+          cp "$TRUSTED_MODEL_DIR/readiness.json" artifacts/final_model/
+          cp "$TRUSTED_DEVELOPMENT_PARQUET" data/processed/development.parquet
+          python scripts/verify_ci_artifacts.py
+      - name: Build and verify images
+        run: |
+          docker compose --profile monitoring build
+          for image in api dashboard monitoring; do
+            docker run --pull=never --rm --entrypoint /usr/local/bin/pip "customer-retention-${image}:local" --python /opt/venv check
+          done
+          docker run --rm --entrypoint sh customer-retention-api:local -c 'test ! -f /app/artifacts/final_model/predictor.joblib && test ! -f /app/data/processed/development.parquet && test "$(id -u)" != 0'
+          docker run --rm --entrypoint sh customer-retention-dashboard:local -c 'test ! -d /app/artifacts && test "$(id -u)" != 0'
+      - name: Start isolated Compose project and smoke test
+        env:
+          COMPOSE_PROJECT_NAME: cri-ci-${{ github.run_id }}-${{ github.run_attempt }}
+          API_HOST_PORT: '18080'
+          DASHBOARD_HOST_PORT: '18501'
+          API_BASE: http://127.0.0.1:18080
+          DASHBOARD_BASE: http://127.0.0.1:18501
+        run: |
+          trap 'docker compose --profile monitoring down --volumes --remove-orphans' EXIT
+          docker compose up -d --wait --wait-timeout 240
+          python scripts/container_smoke.py --bulk-customers 2001
+          docker compose exec -T api python scripts/container_runtime_check.py
+          docker compose --profile monitoring run --rm --no-deps monitoring > monitoring-result.log
+          python -c 'import json; result=json.loads(open("monitoring-result.log").read().splitlines()[-1]); assert result["mlflow_run_id"] and result["html"]'
+          EXPECT_MONITORING_REPORT=1 EXPECTED_MONITORED_CUSTOMERS=2004 python scripts/container_smoke.py
+          docker compose exec -T api python scripts/container_runtime_check.py
+
+  publish:
+    name: Publish artifact-free images to GHCR
+    needs: smoke
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: docker/setup-buildx-action@b5ca514318bd6ebac0fb2aedd5d36ec1b5c232a2 # v3.10.0
+      - uses: docker/login-action@74a5d142397b4f367a81961eba4e8cd7edddf772 # v3.4.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@471d1dc4e07e5cdedd4c2171150001c434f0b7a4 # v6.15.0
+        with:
+          context: .
+          file: docker/Dockerfile
+          target: api
+          platforms: linux/amd64
+          push: true
+          build-args: |
+            VCS_REF=${{ github.sha }}
+            SOURCE_REPOSITORY=${{ github.repository }}
+            VERSION=${{ github.ref_name }}
+          tags: |
+            ghcr.io/${{ github.repository_owner }}/customer-retention-api:sha-${{ github.sha }}
+            ${{ startsWith(github.ref, 'refs/tags/v') && format('ghcr.io/{0}/customer-retention-api:{1}', github.repository_owner, github.ref_name) || '' }}
+      - uses: docker/build-push-action@471d1dc4e07e5cdedd4c2171150001c434f0b7a4 # v6.15.0
+        with:
+          context: .
+          file: docker/Dockerfile
+          target: dashboard
+          platforms: linux/amd64
+          push: true
+          build-args: |
+            VCS_REF=${{ github.sha }}
+            SOURCE_REPOSITORY=${{ github.repository }}
+            VERSION=${{ github.ref_name }}
+          tags: |
+            ghcr.io/${{ github.repository_owner }}/customer-retention-dashboard:sha-${{ github.sha }}
+            ${{ startsWith(github.ref, 'refs/tags/v') && format('ghcr.io/{0}/customer-retention-dashboard:{1}', github.repository_owner, github.ref_name) || '' }}
+      - uses: docker/build-push-action@471d1dc4e07e5cdedd4c2171150001c434f0b7a4 # v6.15.0
+        with:
+          context: .
+          file: docker/Dockerfile
+          target: monitoring
+          platforms: linux/amd64
+          push: true
+          build-args: |
+            VCS_REF=${{ github.sha }}
+            SOURCE_REPOSITORY=${{ github.repository }}
+            VERSION=${{ github.ref_name }}
+          tags: |
+            ghcr.io/${{ github.repository_owner }}/customer-retention-monitoring:sha-${{ github.sha }}
+            ${{ startsWith(github.ref, 'refs/tags/v') && format('ghcr.io/{0}/customer-retention-monitoring:{1}', github.repository_owner, github.ref_name) || '' }}

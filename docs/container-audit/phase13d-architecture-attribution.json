@@ -1,0 +1,1966 @@
+{
+  "api": [
+    {
+      "directory": "_kernel_lib.cpython-311-aarch64-linux-gnu.so",
+      "native": {
+        "sha256": "04eff32e2e4f05e0768e0456ce94ef125fad1c2d1a439c7350c7feb6c0025398",
+        "bytes": 1738368,
+        "owners": [
+          "shap"
+        ]
+      },
+      "amd64": {
+        "sha256": "31fec17805ee4914ab7d51387b3b1d32bc9abac8cf817b3bc890fb94970a6eac",
+        "bytes": 1629600,
+        "owners": [
+          "shap"
+        ]
+      },
+      "attribution": "SHAP native extension: architecture-specific ABI filename and compiled binary"
+    },
+    {
+      "directory": "_kernel_lib.cpython-311-x86_64-linux-gnu.so",
+      "native": {
+        "sha256": "04eff32e2e4f05e0768e0456ce94ef125fad1c2d1a439c7350c7feb6c0025398",
+        "bytes": 1738368,
+        "owners": [
+          "shap"
+        ]
+      },
+      "amd64": {
+        "sha256": "31fec17805ee4914ab7d51387b3b1d32bc9abac8cf817b3bc890fb94970a6eac",
+        "bytes": 1629600,
+        "owners": [
+          "shap"
+        ]
+      },
+      "attribution": "SHAP native extension: architecture-specific ABI filename and compiled binary"
+    },
+    {
+      "directory": "alembic",
+      "native": {
+        "logical_bytes": 1078337,
+        "native_library_bytes": 0,
+        "files": 97,
+        "content_sha256": "3da0757502b7d5ad6b2cb8080f7d23a15e2640b7a509d8a549addac21423e54a"
+      },
+      "amd64": {
+        "logical_bytes": 1078337,
+        "native_library_bytes": 0,
+        "files": 97,
+        "content_sha256": "3da0757502b7d5ad6b2cb8080f7d23a15e2640b7a509d8a549addac21423e54a"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "anyio",
+      "native": {
+        "logical_bytes": 542835,
+        "native_library_bytes": 0,
+        "files": 47,
+        "content_sha256": "dc911201cbdf9cbc98763010d7d9773878a344be940c1f5285aff89021bd188e"
+      },
+      "amd64": {
+        "logical_bytes": 542835,
+        "native_library_bytes": 0,
+        "files": 47,
+        "content_sha256": "dc911201cbdf9cbc98763010d7d9773878a344be940c1f5285aff89021bd188e"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "charset_normalizer",
+      "native": {
+        "logical_bytes": 943986,
+        "native_library_bytes": 751952,
+        "files": 15,
+        "content_sha256": "7e1faed5aba28c12309b44e255886569d821715e8422ef8a99a4d3c59456abc9"
+      },
+      "amd64": {
+        "logical_bytes": 732794,
+        "native_library_bytes": 540760,
+        "files": 15,
+        "content_sha256": "928c880c585a0f9bf8f5292208ed48c0817b52db92a618a68b798f8a2435399e"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "cryptography",
+      "native": {
+        "logical_bytes": 14140975,
+        "native_library_bytes": 13652416,
+        "files": 112,
+        "content_sha256": "cff070c90433994de1fd209cedee487de64e119fbcab424ad4c88fd3b7565fd8"
+      },
+      "amd64": {
+        "logical_bytes": 14922935,
+        "native_library_bytes": 14434376,
+        "files": 112,
+        "content_sha256": "847852b2eddadced34eb126db620e42e0a3467e5879776a52290b6fd57a1d3c6"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "dateutil",
+      "native": {
+        "logical_bytes": 428136,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "9cba8a5b981831be0718f5b08b0dedd50f0cb86c353aa95c435c4d90eb10d8ab"
+      },
+      "amd64": {
+        "logical_bytes": 428136,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "9cba8a5b981831be0718f5b08b0dedd50f0cb86c353aa95c435c4d90eb10d8ab"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "fastapi",
+      "native": {
+        "logical_bytes": 836226,
+        "native_library_bytes": 0,
+        "files": 60,
+        "content_sha256": "3fc2fdeded3638d9f487b9badd2828a87fb2972fd2a929644f07a6b90d03be32"
+      },
+      "amd64": {
+        "logical_bytes": 836226,
+        "native_library_bytes": 0,
+        "files": 60,
+        "content_sha256": "3fc2fdeded3638d9f487b9badd2828a87fb2972fd2a929644f07a6b90d03be32"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "google",
+      "native": {
+        "logical_bytes": 7673965,
+        "native_library_bytes": 0,
+        "files": 756,
+        "content_sha256": "2f6428ed7e0829c87f3afce23283af02cb04ce9106c4909bdf0bc1582b9e0798"
+      },
+      "amd64": {
+        "logical_bytes": 7673965,
+        "native_library_bytes": 0,
+        "files": 756,
+        "content_sha256": "2f6428ed7e0829c87f3afce23283af02cb04ce9106c4909bdf0bc1582b9e0798"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "joblib",
+      "native": {
+        "logical_bytes": 899691,
+        "native_library_bytes": 0,
+        "files": 136,
+        "content_sha256": "ce3c4ebaa88eea493596026449982bb2b55a4bad6414446c8502255efdc5cad5"
+      },
+      "amd64": {
+        "logical_bytes": 899691,
+        "native_library_bytes": 0,
+        "files": 136,
+        "content_sha256": "ce3c4ebaa88eea493596026449982bb2b55a4bad6414446c8502255efdc5cad5"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "langchain_core",
+      "native": {
+        "logical_bytes": 2485379,
+        "native_library_bytes": 0,
+        "files": 189,
+        "content_sha256": "b6356aa0a25ec72756db839069c856bf2e8836b822a1f3bd600dff1644deaabf"
+      },
+      "amd64": {
+        "logical_bytes": 2485379,
+        "native_library_bytes": 0,
+        "files": 189,
+        "content_sha256": "b6356aa0a25ec72756db839069c856bf2e8836b822a1f3bd600dff1644deaabf"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "langsmith",
+      "native": {
+        "logical_bytes": 4278295,
+        "native_library_bytes": 0,
+        "files": 475,
+        "content_sha256": "459a392522d6ff1c9fa2fecd95024ec9841d77db8e3175b4c0c3abbb5c6b81ac"
+      },
+      "amd64": {
+        "logical_bytes": 4278295,
+        "native_library_bytes": 0,
+        "files": 475,
+        "content_sha256": "459a392522d6ff1c9fa2fecd95024ec9841d77db8e3175b4c0c3abbb5c6b81ac"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "llvmlite",
+      "native": {
+        "logical_bytes": 175939459,
+        "native_library_bytes": 175379432,
+        "files": 39,
+        "content_sha256": "5e3e88dca9497a67ecbd7923b584e227e226915f80e9f5cd1ea1a2b1a893c18b"
+      },
+      "amd64": {
+        "logical_bytes": 179309395,
+        "native_library_bytes": 178749368,
+        "files": 39,
+        "content_sha256": "cfe5726d330774fd11531b3f7f8edc05c0ccc902867eeb3a53a5d658c6da00f0"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "narwhals",
+      "native": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "amd64": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "numba",
+      "native": {
+        "logical_bytes": 16790361,
+        "native_library_bytes": 5489297,
+        "files": 814,
+        "content_sha256": "9176cfe1dc3463df50ddfbb715a884c3ded4c7da4cb5165a890a071543392736"
+      },
+      "amd64": {
+        "logical_bytes": 15465066,
+        "native_library_bytes": 4164002,
+        "files": 815,
+        "content_sha256": "7fce12f632d6158c368bf07b20b3b8e44ac56ce271f9ddd7dff5cfb7908e6a85"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "numpy",
+      "native": {
+        "logical_bytes": 25204104,
+        "native_library_bytes": 12331547,
+        "files": 1018,
+        "content_sha256": "0c6666f01ae7ec01950cc3516bfad177b77704f44b7c6f9c3f76b44e6e774b02"
+      },
+      "amd64": {
+        "logical_bytes": 28669526,
+        "native_library_bytes": 15787275,
+        "files": 1018,
+        "content_sha256": "f5672dde7b8613be19bbb661e0f95ff948d81c3c5aeaa779b86d0c5df3b21b04"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "numpy.libs",
+      "native": {
+        "logical_bytes": 30371298,
+        "native_library_bytes": 30371298,
+        "files": 2,
+        "content_sha256": "39663fc7d7ec4fb1c20e4b6d9804971ecfa94e12bbe5723cf220c85c1f6fba1c"
+      },
+      "amd64": {
+        "logical_bytes": 28493675,
+        "native_library_bytes": 28493675,
+        "files": 3,
+        "content_sha256": "98603f0857515a175b0dbe5efd3e930e921ffe1f99d207f229af87aadcd79de9"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "packaging",
+      "native": {
+        "logical_bytes": 481499,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "a84e78bed5a0cc193a85b07e94995117f5f34111a9a0806f4b8ab81efd588e42"
+      },
+      "amd64": {
+        "logical_bytes": 481499,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "a84e78bed5a0cc193a85b07e94995117f5f34111a9a0806f4b8ab81efd588e42"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pandas",
+      "native": {
+        "logical_bytes": 45397585,
+        "native_library_bytes": 24720792,
+        "files": 1508,
+        "content_sha256": "6611d457daa0e0143035b3eb7c2f5a5550d98e981ba072edb0384d43115de72a"
+      },
+      "amd64": {
+        "logical_bytes": 43316441,
+        "native_library_bytes": 22639648,
+        "files": 1508,
+        "content_sha256": "765d91b4d2a3fc6e0435de5f66ff59ab2965c5c027d41b45e373a95cf9bf84b5"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pandera",
+      "native": {
+        "logical_bytes": 2194203,
+        "native_library_bytes": 0,
+        "files": 284,
+        "content_sha256": "cac96bb03b898bc418e44d5dbd3a662f1c81f39a49415fa067e740400d58493c"
+      },
+      "amd64": {
+        "logical_bytes": 2194203,
+        "native_library_bytes": 0,
+        "files": 284,
+        "content_sha256": "cac96bb03b898bc418e44d5dbd3a662f1c81f39a49415fa067e740400d58493c"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "psycopg",
+      "native": {
+        "logical_bytes": 737318,
+        "native_library_bytes": 0,
+        "files": 85,
+        "content_sha256": "57bee375f8deac6623ffcda2e00e2bcc907923c18989cf5a36d1a9d0f9c6185e"
+      },
+      "amd64": {
+        "logical_bytes": 737318,
+        "native_library_bytes": 0,
+        "files": 85,
+        "content_sha256": "57bee375f8deac6623ffcda2e00e2bcc907923c18989cf5a36d1a9d0f9c6185e"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "psycopg_binary",
+      "native": {
+        "logical_bytes": 1522606,
+        "native_library_bytes": 1518690,
+        "files": 6,
+        "content_sha256": "dd69552835ae272c11a150138804b0659d595c8a6bdbbdae396d01a9e1700f90"
+      },
+      "amd64": {
+        "logical_bytes": 1195006,
+        "native_library_bytes": 1191090,
+        "files": 6,
+        "content_sha256": "f8963c908c03cf046569a987ad89443692becf923375a6224a3a4d0593e5a431"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "psycopg_binary.libs",
+      "native": {
+        "logical_bytes": 11930614,
+        "native_library_bytes": 11930614,
+        "files": 14,
+        "content_sha256": "5dfb09d1c3ee604598c3d8b761226b4664d7d2a6e7c63361e262ed5e89612bcd"
+      },
+      "amd64": {
+        "logical_bytes": 9602990,
+        "native_library_bytes": 9602990,
+        "files": 14,
+        "content_sha256": "d666ef460d07e37c2ff971cd2c5d86d4b0d7243958f2f0fe51750fb297607f58"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pyasn1",
+      "native": {
+        "logical_bytes": 371936,
+        "native_library_bytes": 0,
+        "files": 32,
+        "content_sha256": "dd6389c7adfbcee1891f64ed44c82c20a902f9f5129920553761c8a213c69807"
+      },
+      "amd64": {
+        "logical_bytes": 371936,
+        "native_library_bytes": 0,
+        "files": 32,
+        "content_sha256": "dd6389c7adfbcee1891f64ed44c82c20a902f9f5129920553761c8a213c69807"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pyasn1_modules",
+      "native": {
+        "logical_bytes": 718521,
+        "native_library_bytes": 0,
+        "files": 132,
+        "content_sha256": "70413c4a6a8115a8e685fb03a02a548f92f2540771be5546499b06b920088d77"
+      },
+      "amd64": {
+        "logical_bytes": 718521,
+        "native_library_bytes": 0,
+        "files": 132,
+        "content_sha256": "70413c4a6a8115a8e685fb03a02a548f92f2540771be5546499b06b920088d77"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pydantic",
+      "native": {
+        "logical_bytes": 1834873,
+        "native_library_bytes": 0,
+        "files": 108,
+        "content_sha256": "2b06b6e71ca7ce90d36b82d98b0bbcc4d8df004318bca05efc3ec06f65e306d6"
+      },
+      "amd64": {
+        "logical_bytes": 1834873,
+        "native_library_bytes": 0,
+        "files": 108,
+        "content_sha256": "2b06b6e71ca7ce90d36b82d98b0bbcc4d8df004318bca05efc3ec06f65e306d6"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pydantic_core",
+      "native": {
+        "logical_bytes": 4780378,
+        "native_library_bytes": 4548744,
+        "files": 6,
+        "content_sha256": "49d7ec750cc74b5c2a6a91276cdb2ce55acee123c28d2ad94acca83edd6e06fd"
+      },
+      "amd64": {
+        "logical_bytes": 5248546,
+        "native_library_bytes": 5016912,
+        "files": 6,
+        "content_sha256": "dbeb2157354596478c275024c37b7eee4e38d8cea1210aef7bf7fdbba8ea5a26"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pytz",
+      "native": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "amd64": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "scipy",
+      "native": {
+        "logical_bytes": 106137642,
+        "native_library_bytes": 60878613,
+        "files": 2016,
+        "content_sha256": "851d4562e493ddafbdeb5e3ed074d599966647b90e885707a057a6dd94715d99"
+      },
+      "amd64": {
+        "logical_bytes": 97429140,
+        "native_library_bytes": 52170125,
+        "files": 2016,
+        "content_sha256": "859787ef4e69c666a5629ce1657f16cef2506e89e18668bbdc276f59bdfc3984"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "scipy.libs",
+      "native": {
+        "logical_bytes": 28003507,
+        "native_library_bytes": 28003507,
+        "files": 3,
+        "content_sha256": "68a7021998e77b04fa95558d4c86cf08bd35b05b432986c244b4399a8f725ef6"
+      },
+      "amd64": {
+        "logical_bytes": 30877053,
+        "native_library_bytes": 30877053,
+        "files": 5,
+        "content_sha256": "97b612fda1f461148c17e168a6cec309eb6852abe5490869c79ba44ba2fdf4ed"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "shap",
+      "native": {
+        "logical_bytes": 2231891,
+        "native_library_bytes": 504240,
+        "files": 106,
+        "content_sha256": "045f3e545d4d7a43ffaf46b75eaa791e771fffa614bca6899eeae3e321f0c9e7"
+      },
+      "amd64": {
+        "logical_bytes": 2089963,
+        "native_library_bytes": 362312,
+        "files": 106,
+        "content_sha256": "f6ca92b5b6267ebfef2cb3e12cb35878c4193bff3857e558accf7c187c8e5afb"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "sklearn",
+      "native": {
+        "logical_bytes": 39799677,
+        "native_library_bytes": 24148922,
+        "files": 1002,
+        "content_sha256": "402f5c6fd580392a7006f26a1ae2f037dff1b835abc8ae292ff80642fef6ce61"
+      },
+      "amd64": {
+        "logical_bytes": 31083437,
+        "native_library_bytes": 15432682,
+        "files": 1002,
+        "content_sha256": "9380790c3613cc4ce91902beee9978b48565cb629aa60bc3ca53455c4956e9f6"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "sqlalchemy",
+      "native": {
+        "logical_bytes": 19178230,
+        "native_library_bytes": 10518496,
+        "files": 270,
+        "content_sha256": "8c7157cd1f2f718c8c2249a1a2c57b53c9a38b9db9237c4c3980ccf79ce8077a"
+      },
+      "amd64": {
+        "logical_bytes": 17999526,
+        "native_library_bytes": 9339792,
+        "files": 270,
+        "content_sha256": "1382889267309d0bd8601575fd93051806010a3153a166a17c51bea2f0f75990"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "tzdata",
+      "native": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "amd64": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "urllib3",
+      "native": {
+        "logical_bytes": 438441,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "098940ea4af2e54d55315d098588481d69f58c03786e7bbe8b056e24a39dce49"
+      },
+      "amd64": {
+        "logical_bytes": 438441,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "098940ea4af2e54d55315d098588481d69f58c03786e7bbe8b056e24a39dce49"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "uuid_utils",
+      "native": {
+        "logical_bytes": 826752,
+        "native_library_bytes": 813224,
+        "files": 6,
+        "content_sha256": "43ba588232aba593a9783814cacee7af8c8de6b86460525c562023a5da0ed990"
+      },
+      "amd64": {
+        "logical_bytes": 826480,
+        "native_library_bytes": 812952,
+        "files": 6,
+        "content_sha256": "6e8dc12d10bb8344c8e50cb4c5a3a9251d06be2e81dec8b4c765a546a2a4fd71"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "websockets",
+      "native": {
+        "logical_bytes": 849126,
+        "native_library_bytes": 223440,
+        "files": 52,
+        "content_sha256": "c72e3ac63b4e49fc651a4881e3a375ae4d3cc335ea7181e5166c37df5eecd79c"
+      },
+      "amd64": {
+        "logical_bytes": 663350,
+        "native_library_bytes": 37664,
+        "files": 52,
+        "content_sha256": "94a00dda1263c667a70f51b2b625712503ff2f7e1dab6f5ce5dd7c8294840252"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "xgboost",
+      "native": {
+        "logical_bytes": 15392033,
+        "native_library_bytes": 14580465,
+        "files": 54,
+        "content_sha256": "68c434a6de0c4562b7fb82d187b218f117d136b469e9611277c9f7d84a92d28e"
+      },
+      "amd64": {
+        "logical_bytes": 17947329,
+        "native_library_bytes": 17135761,
+        "files": 54,
+        "content_sha256": "ffec0ca7fc583dc9e9a910c30968026ffba6c2a7a3057bd25a0c4295d7eaf1d1"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "xxhash",
+      "native": {
+        "logical_bytes": 1239874,
+        "native_library_bytes": 1236280,
+        "files": 5,
+        "content_sha256": "9cc8ee09e086b0a91d21cd3d5787f59a13757a833cf3695c2e8ded7cb8377bfc"
+      },
+      "amd64": {
+        "logical_bytes": 2109466,
+        "native_library_bytes": 2105872,
+        "files": 5,
+        "content_sha256": "c9e024861de95dee7be84749fdb26e470b6904b7cb7a6f7394359786aad82a18"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "yaml",
+      "native": {
+        "logical_bytes": 2902490,
+        "native_library_bytes": 2684984,
+        "files": 18,
+        "content_sha256": "f9710a7b5ff3f7d071164784567ee83b6e5be081b696eb99d2f435a413321b7e"
+      },
+      "amd64": {
+        "logical_bytes": 2867682,
+        "native_library_bytes": 2650176,
+        "files": 18,
+        "content_sha256": "b737b3a5634aa625ab5cc65a56027ed1f234071298e549f3f63bf0cdeb68427c"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "zstandard",
+      "native": {
+        "logical_bytes": 21970907,
+        "native_library_bytes": 21797072,
+        "files": 6,
+        "content_sha256": "219d7b56d575bdc4a576555f249ec6f071f5081fc506e972c8a85685a8734e3c"
+      },
+      "amd64": {
+        "logical_bytes": 23923243,
+        "native_library_bytes": 23749408,
+        "files": 6,
+        "content_sha256": "02c1d2c3742dd6b831a6cd8be14145a5317d106a01d983c3b9b32a803ed3f15d"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    }
+  ],
+  "dashboard": [
+    {
+      "directory": "PIL",
+      "native": {
+        "logical_bytes": 7284537,
+        "native_library_bytes": 6100437,
+        "files": 114,
+        "content_sha256": "53b57c7e283f8e345da4d5a5cad00bf98deb2a08b9b4ca3d825e72c89b11ddcc"
+      },
+      "amd64": {
+        "logical_bytes": 5584953,
+        "native_library_bytes": 4400853,
+        "files": 114,
+        "content_sha256": "79dac67346323f92786b79772a47507cc28e0bc6a4baef648bf6737d28d35bf5"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "_plotly_utils",
+      "native": {
+        "logical_bytes": 265636,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "8aeb32dbb60d0895df6b9f41ac820ad01b468011b06eb5530573c0bb48401c3c"
+      },
+      "amd64": {
+        "logical_bytes": 265636,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "8aeb32dbb60d0895df6b9f41ac820ad01b468011b06eb5530573c0bb48401c3c"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "altair",
+      "native": {
+        "logical_bytes": 5890160,
+        "native_library_bytes": 0,
+        "files": 63,
+        "content_sha256": "74bc1ed201f504308b6987f6be2093acc79a30e1fe3674d64076ea799a1b322b"
+      },
+      "amd64": {
+        "logical_bytes": 5890160,
+        "native_library_bytes": 0,
+        "files": 63,
+        "content_sha256": "74bc1ed201f504308b6987f6be2093acc79a30e1fe3674d64076ea799a1b322b"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "anyio",
+      "native": {
+        "logical_bytes": 542835,
+        "native_library_bytes": 0,
+        "files": 47,
+        "content_sha256": "dc911201cbdf9cbc98763010d7d9773878a344be940c1f5285aff89021bd188e"
+      },
+      "amd64": {
+        "logical_bytes": 542835,
+        "native_library_bytes": 0,
+        "files": 47,
+        "content_sha256": "dc911201cbdf9cbc98763010d7d9773878a344be940c1f5285aff89021bd188e"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "attr",
+      "native": {
+        "logical_bytes": 210198,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "9eba0079d127b0d343209ed18d1d31730fe4999cb1d4d6b1200cadd9bd4764b6"
+      },
+      "amd64": {
+        "logical_bytes": 210198,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "9eba0079d127b0d343209ed18d1d31730fe4999cb1d4d6b1200cadd9bd4764b6"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "certifi",
+      "native": {
+        "logical_bytes": 240061,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "e512bc0b3365d2803ca116d76dd02adfc7a43486fcdd6055cd9390d487c80a34"
+      },
+      "amd64": {
+        "logical_bytes": 240061,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "e512bc0b3365d2803ca116d76dd02adfc7a43486fcdd6055cd9390d487c80a34"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "charset_normalizer",
+      "native": {
+        "logical_bytes": 943986,
+        "native_library_bytes": 751952,
+        "files": 15,
+        "content_sha256": "7e1faed5aba28c12309b44e255886569d821715e8422ef8a99a4d3c59456abc9"
+      },
+      "amd64": {
+        "logical_bytes": 732794,
+        "native_library_bytes": 540760,
+        "files": 15,
+        "content_sha256": "928c880c585a0f9bf8f5292208ed48c0817b52db92a618a68b798f8a2435399e"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "click",
+      "native": {
+        "logical_bytes": 444075,
+        "native_library_bytes": 0,
+        "files": 18,
+        "content_sha256": "2c5e3b3d7cdc3fed7ea260317208a26c7d7565e134b43e6bf20ab37ecaa8530d"
+      },
+      "amd64": {
+        "logical_bytes": 444075,
+        "native_library_bytes": 0,
+        "files": 18,
+        "content_sha256": "2c5e3b3d7cdc3fed7ea260317208a26c7d7565e134b43e6bf20ab37ecaa8530d"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "dateutil",
+      "native": {
+        "logical_bytes": 428136,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "9cba8a5b981831be0718f5b08b0dedd50f0cb86c353aa95c435c4d90eb10d8ab"
+      },
+      "amd64": {
+        "logical_bytes": 428136,
+        "native_library_bytes": 0,
+        "files": 19,
+        "content_sha256": "9cba8a5b981831be0718f5b08b0dedd50f0cb86c353aa95c435c4d90eb10d8ab"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "google",
+      "native": {
+        "logical_bytes": 1404918,
+        "native_library_bytes": 446816,
+        "files": 59,
+        "content_sha256": "0f12fdfdb2b29f2c58c094ab11f42e26f495aee6bcf078d7aa7d4c18957b5b4d"
+      },
+      "amd64": {
+        "logical_bytes": 1380094,
+        "native_library_bytes": 421992,
+        "files": 59,
+        "content_sha256": "c0cbea858ce78e89d479662233af33b4063ebf1065cab8995975acf924c4211c"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "httpcore",
+      "native": {
+        "logical_bytes": 261935,
+        "native_library_bytes": 0,
+        "files": 32,
+        "content_sha256": "32febec9003c98e9f7646134cef8d2b2b81c66b2069e56734974b1fbf8c798ed"
+      },
+      "amd64": {
+        "logical_bytes": 261935,
+        "native_library_bytes": 0,
+        "files": 32,
+        "content_sha256": "32febec9003c98e9f7646134cef8d2b2b81c66b2069e56734974b1fbf8c798ed"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "httpx",
+      "native": {
+        "logical_bytes": 284396,
+        "native_library_bytes": 0,
+        "files": 24,
+        "content_sha256": "7db56cac4db94df94ac11487f7c9db36a9bc4e3c4aa1318dea0768bfb2b17a8c"
+      },
+      "amd64": {
+        "logical_bytes": 284396,
+        "native_library_bytes": 0,
+        "files": 24,
+        "content_sha256": "7db56cac4db94df94ac11487f7c9db36a9bc4e3c4aa1318dea0768bfb2b17a8c"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "idna",
+      "native": {
+        "logical_bytes": 332039,
+        "native_library_bytes": 0,
+        "files": 11,
+        "content_sha256": "59b285cab0f59f64e05ebf1eacd1cc5032a27a282e504f6087ac90d36480b206"
+      },
+      "amd64": {
+        "logical_bytes": 332039,
+        "native_library_bytes": 0,
+        "files": 11,
+        "content_sha256": "59b285cab0f59f64e05ebf1eacd1cc5032a27a282e504f6087ac90d36480b206"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "jinja2",
+      "native": {
+        "logical_bytes": 490066,
+        "native_library_bytes": 0,
+        "files": 26,
+        "content_sha256": "a4fd3be4f7a7afbecb7fc3d08399d930b805927e8eba02935280e3b1ea0a5b65"
+      },
+      "amd64": {
+        "logical_bytes": 490066,
+        "native_library_bytes": 0,
+        "files": 26,
+        "content_sha256": "a4fd3be4f7a7afbecb7fc3d08399d930b805927e8eba02935280e3b1ea0a5b65"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "jsonschema",
+      "native": {
+        "logical_bytes": 463467,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "426e282b0e65b65bcb0b1d16e5175368383ffafa01b0aaeab5ae7aeb10e366e5"
+      },
+      "amd64": {
+        "logical_bytes": 463467,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "426e282b0e65b65bcb0b1d16e5175368383ffafa01b0aaeab5ae7aeb10e366e5"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "jupyterlab_plotly",
+      "native": {
+        "logical_bytes": 9324460,
+        "native_library_bytes": 0,
+        "files": 16,
+        "content_sha256": "1ea7d950d5d227617ccb42d016a76397b56499778876eca3567be3bc4b508626"
+      },
+      "amd64": {
+        "logical_bytes": 9324460,
+        "native_library_bytes": 0,
+        "files": 16,
+        "content_sha256": "1ea7d950d5d227617ccb42d016a76397b56499778876eca3567be3bc4b508626"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "markupsafe",
+      "native": {
+        "logical_bytes": 248644,
+        "native_library_bytes": 230712,
+        "files": 6,
+        "content_sha256": "c038b07ef8ebffe19258ee2208aa65aa216182f05f05ef616a6e0bf8dd503dde"
+      },
+      "amd64": {
+        "logical_bytes": 61868,
+        "native_library_bytes": 43936,
+        "files": 6,
+        "content_sha256": "ddb9fd9b8025f23ba0a7e3318338bb8069ddcd9a4739c2a1f2b9e00409277062"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "narwhals",
+      "native": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "amd64": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "numpy",
+      "native": {
+        "logical_bytes": 25204104,
+        "native_library_bytes": 12331547,
+        "files": 1018,
+        "content_sha256": "0c6666f01ae7ec01950cc3516bfad177b77704f44b7c6f9c3f76b44e6e774b02"
+      },
+      "amd64": {
+        "logical_bytes": 28669526,
+        "native_library_bytes": 15787275,
+        "files": 1018,
+        "content_sha256": "f5672dde7b8613be19bbb661e0f95ff948d81c3c5aeaa779b86d0c5df3b21b04"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "numpy-2.4.6.dist-info",
+      "native": {
+        "logical_bytes": 197185,
+        "native_library_bytes": 0,
+        "files": 22,
+        "content_sha256": "9f4764a7a04cf1afe53c3c9850f7fecd84f418e5ea951d38a8f4bec9987776c9"
+      },
+      "amd64": {
+        "logical_bytes": 197269,
+        "native_library_bytes": 0,
+        "files": 22,
+        "content_sha256": "95a4fefc74cfc969c812c1bde6074149733f267f3651fa603be2ca4cb636a4de"
+      },
+      "attribution": "Wheel RECORD/platform metadata differs by architecture"
+    },
+    {
+      "directory": "numpy.libs",
+      "native": {
+        "logical_bytes": 30371298,
+        "native_library_bytes": 30371298,
+        "files": 2,
+        "content_sha256": "39663fc7d7ec4fb1c20e4b6d9804971ecfa94e12bbe5723cf220c85c1f6fba1c"
+      },
+      "amd64": {
+        "logical_bytes": 28493675,
+        "native_library_bytes": 28493675,
+        "files": 3,
+        "content_sha256": "98603f0857515a175b0dbe5efd3e930e921ffe1f99d207f229af87aadcd79de9"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "packaging",
+      "native": {
+        "logical_bytes": 481499,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "a84e78bed5a0cc193a85b07e94995117f5f34111a9a0806f4b8ab81efd588e42"
+      },
+      "amd64": {
+        "logical_bytes": 481499,
+        "native_library_bytes": 0,
+        "files": 23,
+        "content_sha256": "a84e78bed5a0cc193a85b07e94995117f5f34111a9a0806f4b8ab81efd588e42"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pandas",
+      "native": {
+        "logical_bytes": 45397585,
+        "native_library_bytes": 24720792,
+        "files": 1508,
+        "content_sha256": "6611d457daa0e0143035b3eb7c2f5a5550d98e981ba072edb0384d43115de72a"
+      },
+      "amd64": {
+        "logical_bytes": 43316441,
+        "native_library_bytes": 22639648,
+        "files": 1508,
+        "content_sha256": "765d91b4d2a3fc6e0435de5f66ff59ab2965c5c027d41b45e373a95cf9bf84b5"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pandas-2.3.3.dist-info",
+      "native": {
+        "logical_bytes": 301393,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "f7830d725d4230c855c10fcb792864ec93eb911daf556d503241a7e685ea7a4d"
+      },
+      "amd64": {
+        "logical_bytes": 301339,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "b40351995109072f9d2cf6ff177c92d922e2cba0dd3a048c24e8aca8db93a949"
+      },
+      "attribution": "Wheel RECORD/platform metadata differs by architecture"
+    },
+    {
+      "directory": "pillow.libs",
+      "native": {
+        "logical_bytes": 14096258,
+        "native_library_bytes": 14096258,
+        "files": 18,
+        "content_sha256": "01ebe4aeb1f79be36226c2f4c591c89cbebfa15669dcf695d363178ee752676f"
+      },
+      "amd64": {
+        "logical_bytes": 14686786,
+        "native_library_bytes": 14686786,
+        "files": 18,
+        "content_sha256": "f1a2bcec095e7982799c3e123d1016c5128b299909e3df55fc677625eae65d47"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "plotly",
+      "native": {
+        "logical_bytes": 41823573,
+        "native_library_bytes": 0,
+        "files": 15253,
+        "content_sha256": "f7399f39f0f159c1626144d2c6fd95dbd8046ce7d00aa2c97eb7f752afa995dc"
+      },
+      "amd64": {
+        "logical_bytes": 41823573,
+        "native_library_bytes": 0,
+        "files": 15253,
+        "content_sha256": "f7399f39f0f159c1626144d2c6fd95dbd8046ce7d00aa2c97eb7f752afa995dc"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "plotly-5.24.1.dist-info",
+      "native": {
+        "logical_bytes": 1649494,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "87f175b96f76049825d0e64e4aaabcd85768162386c2d0ca6960a0c286efd921"
+      },
+      "amd64": {
+        "logical_bytes": 1649494,
+        "native_library_bytes": 0,
+        "files": 7,
+        "content_sha256": "87f175b96f76049825d0e64e4aaabcd85768162386c2d0ca6960a0c286efd921"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pyarrow",
+      "native": {
+        "logical_bytes": 155987814,
+        "native_library_bytes": 145635528,
+        "files": 747,
+        "content_sha256": "140262227bdcaac3400d794331d993d8bdabba33f95fa3d815d84787cb355cee"
+      },
+      "amd64": {
+        "logical_bytes": 171119964,
+        "native_library_bytes": 160767688,
+        "files": 747,
+        "content_sha256": "91230100237d9cdc998b8a002ddb614ce1e8560b0b13a5eaa0b332755f99eceb"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pyarrow-26.0.1.dist-info",
+      "native": {
+        "logical_bytes": 188552,
+        "native_library_bytes": 0,
+        "files": 6,
+        "content_sha256": "c37ddda54951bda6b974b4acd2526b347519899d2dc3b7045298836d4601c989"
+      },
+      "amd64": {
+        "logical_bytes": 188525,
+        "native_library_bytes": 0,
+        "files": 6,
+        "content_sha256": "5b1bf7297f719bc7105928bfb32df4f73606c96ac3725100f083d72ef510ee66"
+      },
+      "attribution": "Wheel RECORD/platform metadata differs by architecture"
+    },
+    {
+      "directory": "pydeck",
+      "native": {
+        "logical_bytes": 23737884,
+        "native_library_bytes": 0,
+        "files": 39,
+        "content_sha256": "2bfa3978c4b168d646d720512e1165c52ff8f2f7796e4fef3988e188fb8d0a03"
+      },
+      "amd64": {
+        "logical_bytes": 23737884,
+        "native_library_bytes": 0,
+        "files": 39,
+        "content_sha256": "2bfa3978c4b168d646d720512e1165c52ff8f2f7796e4fef3988e188fb8d0a03"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pytz",
+      "native": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "amd64": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "requests",
+      "native": {
+        "logical_bytes": 217284,
+        "native_library_bytes": 0,
+        "files": 20,
+        "content_sha256": "996d967b530d956c85438c2896f5b9bda6bdef1aab21a92a9db680dd9b21ea01"
+      },
+      "amd64": {
+        "logical_bytes": 217284,
+        "native_library_bytes": 0,
+        "files": 20,
+        "content_sha256": "996d967b530d956c85438c2896f5b9bda6bdef1aab21a92a9db680dd9b21ea01"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "rpds",
+      "native": {
+        "logical_bytes": 1075085,
+        "native_library_bytes": 1072384,
+        "files": 4,
+        "content_sha256": "8f8ff70745626c6d4e85709e99d81a5aeebca9a49a6e60fcb9c22e6484638c6b"
+      },
+      "amd64": {
+        "logical_bytes": 1059437,
+        "native_library_bytes": 1056736,
+        "files": 4,
+        "content_sha256": "6ce327d874d363777e4eba0c96ad9a9c47511c43ee876f1d9fc41cc047891aa8"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "starlette",
+      "native": {
+        "logical_bytes": 264127,
+        "native_library_bytes": 0,
+        "files": 37,
+        "content_sha256": "a96a4f463d478e543458e06fc7b882c1e9aaaad725886c6905fa3ec3910ac2d5"
+      },
+      "amd64": {
+        "logical_bytes": 264127,
+        "native_library_bytes": 0,
+        "files": 37,
+        "content_sha256": "a96a4f463d478e543458e06fc7b882c1e9aaaad725886c6905fa3ec3910ac2d5"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "streamlit",
+      "native": {
+        "logical_bytes": 31934465,
+        "native_library_bytes": 0,
+        "files": 907,
+        "content_sha256": "f2b8bc30eb81adeebe68139e857b13e09701a14ccfec0ff1559c7f5e63919741"
+      },
+      "amd64": {
+        "logical_bytes": 31934465,
+        "native_library_bytes": 0,
+        "files": 907,
+        "content_sha256": "f2b8bc30eb81adeebe68139e857b13e09701a14ccfec0ff1559c7f5e63919741"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "typing_extensions.py",
+      "native": {
+        "sha256": "4040ca1a1ecbee00d1385c12a93084d1c5bd46f0b774f07e5ae7e91c4f55e696",
+        "bytes": 165012,
+        "owners": [
+          "typing_extensions"
+        ]
+      },
+      "amd64": {
+        "sha256": "4040ca1a1ecbee00d1385c12a93084d1c5bd46f0b774f07e5ae7e91c4f55e696",
+        "bytes": 165012,
+        "owners": [
+          "typing_extensions"
+        ]
+      },
+      "attribution": "Identical pure-Python file content and size; filesystem allocation only"
+    },
+    {
+      "directory": "tzdata",
+      "native": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "amd64": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "urllib3",
+      "native": {
+        "logical_bytes": 438441,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "098940ea4af2e54d55315d098588481d69f58c03786e7bbe8b056e24a39dce49"
+      },
+      "amd64": {
+        "logical_bytes": 438441,
+        "native_library_bytes": 0,
+        "files": 38,
+        "content_sha256": "098940ea4af2e54d55315d098588481d69f58c03786e7bbe8b056e24a39dce49"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "uvicorn",
+      "native": {
+        "logical_bytes": 281597,
+        "native_library_bytes": 0,
+        "files": 46,
+        "content_sha256": "f1ee2ee40c3af86e3bd8f7926f7eb3c8b81d05c7e9600f825da9cd700a1f1544"
+      },
+      "amd64": {
+        "logical_bytes": 281597,
+        "native_library_bytes": 0,
+        "files": 46,
+        "content_sha256": "f1ee2ee40c3af86e3bd8f7926f7eb3c8b81d05c7e9600f825da9cd700a1f1544"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "watchdog",
+      "native": {
+        "logical_bytes": 277392,
+        "native_library_bytes": 0,
+        "files": 28,
+        "content_sha256": "3b5154f10576e62aff5d271267d02da08c1d4177a7508e2be19491e1d8639f84"
+      },
+      "amd64": {
+        "logical_bytes": 277392,
+        "native_library_bytes": 0,
+        "files": 28,
+        "content_sha256": "3b5154f10576e62aff5d271267d02da08c1d4177a7508e2be19491e1d8639f84"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "websockets",
+      "native": {
+        "logical_bytes": 849126,
+        "native_library_bytes": 223440,
+        "files": 52,
+        "content_sha256": "c72e3ac63b4e49fc651a4881e3a375ae4d3cc335ea7181e5166c37df5eecd79c"
+      },
+      "amd64": {
+        "logical_bytes": 663350,
+        "native_library_bytes": 37664,
+        "files": 52,
+        "content_sha256": "94a00dda1263c667a70f51b2b625712503ff2f7e1dab6f5ce5dd7c8294840252"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    }
+  ],
+  "monitoring": [
+    {
+      "directory": "alembic",
+      "native": {
+        "logical_bytes": 1078337,
+        "native_library_bytes": 0,
+        "files": 97,
+        "content_sha256": "3da0757502b7d5ad6b2cb8080f7d23a15e2640b7a509d8a549addac21423e54a"
+      },
+      "amd64": {
+        "logical_bytes": 1078337,
+        "native_library_bytes": 0,
+        "files": 97,
+        "content_sha256": "3da0757502b7d5ad6b2cb8080f7d23a15e2640b7a509d8a549addac21423e54a"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "cryptography",
+      "native": {
+        "logical_bytes": 14140975,
+        "native_library_bytes": 13652416,
+        "files": 112,
+        "content_sha256": "cff070c90433994de1fd209cedee487de64e119fbcab424ad4c88fd3b7565fd8"
+      },
+      "amd64": {
+        "logical_bytes": 14922935,
+        "native_library_bytes": 14434376,
+        "files": 112,
+        "content_sha256": "847852b2eddadced34eb126db620e42e0a3467e5879776a52290b6fd57a1d3c6"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "databricks",
+      "native": {
+        "logical_bytes": 8319098,
+        "native_library_bytes": 0,
+        "files": 103,
+        "content_sha256": "5db78d6e452499550498c8b6d7ee739a911d10c0dc01b7e571ce8686424e0eb7"
+      },
+      "amd64": {
+        "logical_bytes": 8319098,
+        "native_library_bytes": 0,
+        "files": 103,
+        "content_sha256": "5db78d6e452499550498c8b6d7ee739a911d10c0dc01b7e571ce8686424e0eb7"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "evidently",
+      "native": {
+        "logical_bytes": 27089877,
+        "native_library_bytes": 0,
+        "files": 620,
+        "content_sha256": "9afc2f501e11c24de2241a3afc8d67fffb6d4f3585f5caa26ceb88efa634c854"
+      },
+      "amd64": {
+        "logical_bytes": 27089877,
+        "native_library_bytes": 0,
+        "files": 620,
+        "content_sha256": "9afc2f501e11c24de2241a3afc8d67fffb6d4f3585f5caa26ceb88efa634c854"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "faker",
+      "native": {
+        "logical_bytes": 9054462,
+        "native_library_bytes": 0,
+        "files": 753,
+        "content_sha256": "fcab430b1bc37119ebfd83a0c8da464b803e3514e8278f53b7960c79bb660918"
+      },
+      "amd64": {
+        "logical_bytes": 9054462,
+        "native_library_bytes": 0,
+        "files": 753,
+        "content_sha256": "fcab430b1bc37119ebfd83a0c8da464b803e3514e8278f53b7960c79bb660918"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "google",
+      "native": {
+        "logical_bytes": 2344614,
+        "native_library_bytes": 446816,
+        "files": 139,
+        "content_sha256": "b375609fcfae0f3dbd8ca541fdbcf847bb989865811535d88142a2d5dfc90f35"
+      },
+      "amd64": {
+        "logical_bytes": 2319790,
+        "native_library_bytes": 421992,
+        "files": 139,
+        "content_sha256": "4c7fb6bf60e600e3a80a57c7e7432b1fa679ac145287eec573c7e033c514d955"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "httptools",
+      "native": {
+        "logical_bytes": 1893157,
+        "native_library_bytes": 1862312,
+        "files": 15,
+        "content_sha256": "f41375cfca1950689b8bdb527d61ef532061e4d5df30c83562034d03e707a67a"
+      },
+      "amd64": {
+        "logical_bytes": 1640725,
+        "native_library_bytes": 1609880,
+        "files": 15,
+        "content_sha256": "cf6ee6cb6b30cca1d649b7a81002d5c1d5bfd78e063a638b4358d097cb5d7d22"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "joblib",
+      "native": {
+        "logical_bytes": 899691,
+        "native_library_bytes": 0,
+        "files": 136,
+        "content_sha256": "ce3c4ebaa88eea493596026449982bb2b55a4bad6414446c8502255efdc5cad5"
+      },
+      "amd64": {
+        "logical_bytes": 899691,
+        "native_library_bytes": 0,
+        "files": 136,
+        "content_sha256": "ce3c4ebaa88eea493596026449982bb2b55a4bad6414446c8502255efdc5cad5"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "jupyterlab_plotly",
+      "native": {
+        "logical_bytes": 9324460,
+        "native_library_bytes": 0,
+        "files": 16,
+        "content_sha256": "1ea7d950d5d227617ccb42d016a76397b56499778876eca3567be3bc4b508626"
+      },
+      "amd64": {
+        "logical_bytes": 9324460,
+        "native_library_bytes": 0,
+        "files": 16,
+        "content_sha256": "1ea7d950d5d227617ccb42d016a76397b56499778876eca3567be3bc4b508626"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "litestar",
+      "native": {
+        "logical_bytes": 1943127,
+        "native_library_bytes": 0,
+        "files": 382,
+        "content_sha256": "a0cf70a90d38e5d6c9b8d5559911537f986ad711044b197c8e9679706d01a875"
+      },
+      "amd64": {
+        "logical_bytes": 1943127,
+        "native_library_bytes": 0,
+        "files": 382,
+        "content_sha256": "a0cf70a90d38e5d6c9b8d5559911537f986ad711044b197c8e9679706d01a875"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "mlflow",
+      "native": {
+        "logical_bytes": 17513071,
+        "native_library_bytes": 0,
+        "files": 1420,
+        "content_sha256": "7d63f17d062f24d3feccc588fcdd8b94316aafd25aecbfd7a7b9e4c814d2fc18"
+      },
+      "amd64": {
+        "logical_bytes": 17513071,
+        "native_library_bytes": 0,
+        "files": 1420,
+        "content_sha256": "7d63f17d062f24d3feccc588fcdd8b94316aafd25aecbfd7a7b9e4c814d2fc18"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "multidict",
+      "native": {
+        "logical_bytes": 2020478,
+        "native_library_bytes": 1932256,
+        "files": 10,
+        "content_sha256": "11e4f0ccc7981dddcd82bbb82db8b932717a166f87f248e8a7176083ac64a824"
+      },
+      "amd64": {
+        "logical_bytes": 1730934,
+        "native_library_bytes": 1642712,
+        "files": 10,
+        "content_sha256": "28c3b29f08b9489b530e2a65f66573f4dffb8882866e18e85ff6bdfccdadc6a5"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "narwhals",
+      "native": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "amd64": {
+        "logical_bytes": 2048903,
+        "native_library_bytes": 0,
+        "files": 164,
+        "content_sha256": "088f6dd3b90561d3c3f0bb709e41595a1199178547a1cf07cde85bf0c64df0a8"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "nltk",
+      "native": {
+        "logical_bytes": 6190641,
+        "native_library_bytes": 0,
+        "files": 374,
+        "content_sha256": "880b756a60b71d12741ca9c9aaf8209bc6a4ea72e68e969842302cf2f3d0a205"
+      },
+      "amd64": {
+        "logical_bytes": 6190641,
+        "native_library_bytes": 0,
+        "files": 374,
+        "content_sha256": "880b756a60b71d12741ca9c9aaf8209bc6a4ea72e68e969842302cf2f3d0a205"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "numpy",
+      "native": {
+        "logical_bytes": 25204104,
+        "native_library_bytes": 12331547,
+        "files": 1018,
+        "content_sha256": "0c6666f01ae7ec01950cc3516bfad177b77704f44b7c6f9c3f76b44e6e774b02"
+      },
+      "amd64": {
+        "logical_bytes": 28669526,
+        "native_library_bytes": 15787275,
+        "files": 1018,
+        "content_sha256": "f5672dde7b8613be19bbb661e0f95ff948d81c3c5aeaa779b86d0c5df3b21b04"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "numpy.libs",
+      "native": {
+        "logical_bytes": 30371298,
+        "native_library_bytes": 30371298,
+        "files": 2,
+        "content_sha256": "39663fc7d7ec4fb1c20e4b6d9804971ecfa94e12bbe5723cf220c85c1f6fba1c"
+      },
+      "amd64": {
+        "logical_bytes": 28493675,
+        "native_library_bytes": 28493675,
+        "files": 3,
+        "content_sha256": "98603f0857515a175b0dbe5efd3e930e921ffe1f99d207f229af87aadcd79de9"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "opentelemetry",
+      "native": {
+        "logical_bytes": 1641260,
+        "native_library_bytes": 0,
+        "files": 275,
+        "content_sha256": "ce7db275d30cf096ceffebce8d963dc3d8749881cb900e914997fe59ae667801"
+      },
+      "amd64": {
+        "logical_bytes": 1641260,
+        "native_library_bytes": 0,
+        "files": 275,
+        "content_sha256": "ce7db275d30cf096ceffebce8d963dc3d8749881cb900e914997fe59ae667801"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pandas",
+      "native": {
+        "logical_bytes": 45397585,
+        "native_library_bytes": 24720792,
+        "files": 1508,
+        "content_sha256": "6611d457daa0e0143035b3eb7c2f5a5550d98e981ba072edb0384d43115de72a"
+      },
+      "amd64": {
+        "logical_bytes": 43316441,
+        "native_library_bytes": 22639648,
+        "files": 1508,
+        "content_sha256": "765d91b4d2a3fc6e0435de5f66ff59ab2965c5c027d41b45e373a95cf9bf84b5"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pandera",
+      "native": {
+        "logical_bytes": 2194203,
+        "native_library_bytes": 0,
+        "files": 284,
+        "content_sha256": "cac96bb03b898bc418e44d5dbd3a662f1c81f39a49415fa067e740400d58493c"
+      },
+      "amd64": {
+        "logical_bytes": 2194203,
+        "native_library_bytes": 0,
+        "files": 284,
+        "content_sha256": "cac96bb03b898bc418e44d5dbd3a662f1c81f39a49415fa067e740400d58493c"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "plotly",
+      "native": {
+        "logical_bytes": 41823573,
+        "native_library_bytes": 0,
+        "files": 15253,
+        "content_sha256": "f7399f39f0f159c1626144d2c6fd95dbd8046ce7d00aa2c97eb7f752afa995dc"
+      },
+      "amd64": {
+        "logical_bytes": 41823573,
+        "native_library_bytes": 0,
+        "files": 15253,
+        "content_sha256": "f7399f39f0f159c1626144d2c6fd95dbd8046ce7d00aa2c97eb7f752afa995dc"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "plotly-5.24.1.dist-info",
+      "native": {
+        "logical_bytes": 1649406,
+        "native_library_bytes": 0,
+        "files": 6,
+        "content_sha256": "2d20d0a4104e01ccfd35ddec0478e91275e89d460bf2bd300df42c2c8592da29"
+      },
+      "amd64": {
+        "logical_bytes": 1649406,
+        "native_library_bytes": 0,
+        "files": 6,
+        "content_sha256": "2d20d0a4104e01ccfd35ddec0478e91275e89d460bf2bd300df42c2c8592da29"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "psycopg_binary",
+      "native": {
+        "logical_bytes": 1522606,
+        "native_library_bytes": 1518690,
+        "files": 6,
+        "content_sha256": "dd69552835ae272c11a150138804b0659d595c8a6bdbbdae396d01a9e1700f90"
+      },
+      "amd64": {
+        "logical_bytes": 1195006,
+        "native_library_bytes": 1191090,
+        "files": 6,
+        "content_sha256": "f8963c908c03cf046569a987ad89443692becf923375a6224a3a4d0593e5a431"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "psycopg_binary.libs",
+      "native": {
+        "logical_bytes": 11930614,
+        "native_library_bytes": 11930614,
+        "files": 14,
+        "content_sha256": "5dfb09d1c3ee604598c3d8b761226b4664d7d2a6e7c63361e262ed5e89612bcd"
+      },
+      "amd64": {
+        "logical_bytes": 9602990,
+        "native_library_bytes": 9602990,
+        "files": 14,
+        "content_sha256": "d666ef460d07e37c2ff971cd2c5d86d4b0d7243958f2f0fe51750fb297607f58"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pyarrow",
+      "native": {
+        "logical_bytes": 155987814,
+        "native_library_bytes": 145635528,
+        "files": 747,
+        "content_sha256": "140262227bdcaac3400d794331d993d8bdabba33f95fa3d815d84787cb355cee"
+      },
+      "amd64": {
+        "logical_bytes": 171119964,
+        "native_library_bytes": 160767688,
+        "files": 747,
+        "content_sha256": "91230100237d9cdc998b8a002ddb614ce1e8560b0b13a5eaa0b332755f99eceb"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pydantic",
+      "native": {
+        "logical_bytes": 1834873,
+        "native_library_bytes": 0,
+        "files": 108,
+        "content_sha256": "2b06b6e71ca7ce90d36b82d98b0bbcc4d8df004318bca05efc3ec06f65e306d6"
+      },
+      "amd64": {
+        "logical_bytes": 1834873,
+        "native_library_bytes": 0,
+        "files": 108,
+        "content_sha256": "2b06b6e71ca7ce90d36b82d98b0bbcc4d8df004318bca05efc3ec06f65e306d6"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pydantic_core",
+      "native": {
+        "logical_bytes": 4780378,
+        "native_library_bytes": 4548744,
+        "files": 6,
+        "content_sha256": "49d7ec750cc74b5c2a6a91276cdb2ce55acee123c28d2ad94acca83edd6e06fd"
+      },
+      "amd64": {
+        "logical_bytes": 5248546,
+        "native_library_bytes": 5016912,
+        "files": 6,
+        "content_sha256": "dbeb2157354596478c275024c37b7eee4e38d8cea1210aef7bf7fdbba8ea5a26"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "pygments",
+      "native": {
+        "logical_bytes": 4577209,
+        "native_library_bytes": 0,
+        "files": 343,
+        "content_sha256": "cd1e993c1fc28062bd3133a8da7c841e59ca8023555e761ec7f65e4139c9b5a4"
+      },
+      "amd64": {
+        "logical_bytes": 4577209,
+        "native_library_bytes": 0,
+        "files": 343,
+        "content_sha256": "cd1e993c1fc28062bd3133a8da7c841e59ca8023555e761ec7f65e4139c9b5a4"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "pytz",
+      "native": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "amd64": {
+        "logical_bytes": 926506,
+        "native_library_bytes": 0,
+        "files": 610,
+        "content_sha256": "8014c0b7dd5cfd70f9925505955bf929704cf5d0413c66f69598d911fb10e050"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "regex",
+      "native": {
+        "logical_bytes": 3143302,
+        "native_library_bytes": 2734168,
+        "files": 5,
+        "content_sha256": "e92f7250ad8d54043f6413928f5d5a9f6760d357e3460e097fcd5c15de7bfec6"
+      },
+      "amd64": {
+        "logical_bytes": 2984350,
+        "native_library_bytes": 2575216,
+        "files": 5,
+        "content_sha256": "2685bb26362bce512334fa1cf2a26dc9e989b77ca36e5ee731a63e2acbed8707"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "rich",
+      "native": {
+        "logical_bytes": 1218165,
+        "native_library_bytes": 0,
+        "files": 101,
+        "content_sha256": "4ffbb9a8d23a10a7764689c8a2e56389efc38f7025ca01ff78ccd21dfe0a49ea"
+      },
+      "amd64": {
+        "logical_bytes": 1218165,
+        "native_library_bytes": 0,
+        "files": 101,
+        "content_sha256": "4ffbb9a8d23a10a7764689c8a2e56389efc38f7025ca01ff78ccd21dfe0a49ea"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "scipy",
+      "native": {
+        "logical_bytes": 91890400,
+        "native_library_bytes": 60878613,
+        "files": 1416,
+        "content_sha256": "813fbe0c87d9f4efc5e9a6a373fe3326fce611e62c02ba5b06359e2f15feda38"
+      },
+      "amd64": {
+        "logical_bytes": 83181902,
+        "native_library_bytes": 52170125,
+        "files": 1416,
+        "content_sha256": "746bda1efacd827f2ed1f61ba74504b8c5380e104cbf9ab58b0aeb0983db72e2"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "scipy.libs",
+      "native": {
+        "logical_bytes": 28003507,
+        "native_library_bytes": 28003507,
+        "files": 3,
+        "content_sha256": "68a7021998e77b04fa95558d4c86cf08bd35b05b432986c244b4399a8f725ef6"
+      },
+      "amd64": {
+        "logical_bytes": 30877053,
+        "native_library_bytes": 30877053,
+        "files": 5,
+        "content_sha256": "97b612fda1f461148c17e168a6cec309eb6852abe5490869c79ba44ba2fdf4ed"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "sklearn",
+      "native": {
+        "logical_bytes": 39799677,
+        "native_library_bytes": 24148922,
+        "files": 1002,
+        "content_sha256": "402f5c6fd580392a7006f26a1ae2f037dff1b835abc8ae292ff80642fef6ce61"
+      },
+      "amd64": {
+        "logical_bytes": 31083437,
+        "native_library_bytes": 15432682,
+        "files": 1002,
+        "content_sha256": "9380790c3613cc4ce91902beee9978b48565cb629aa60bc3ca53455c4956e9f6"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "sqlalchemy",
+      "native": {
+        "logical_bytes": 19178230,
+        "native_library_bytes": 10518496,
+        "files": 270,
+        "content_sha256": "8c7157cd1f2f718c8c2249a1a2c57b53c9a38b9db9237c4c3980ccf79ce8077a"
+      },
+      "amd64": {
+        "logical_bytes": 17999526,
+        "native_library_bytes": 9339792,
+        "files": 270,
+        "content_sha256": "1382889267309d0bd8601575fd93051806010a3153a166a17c51bea2f0f75990"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "statsmodels",
+      "native": {
+        "logical_bytes": 43323705,
+        "native_library_bytes": 11471016,
+        "files": 1565,
+        "content_sha256": "f8bad594cd0ed2db9a5eed0317b61a76ee189d56d3fc474e73c1f8fac9d76403"
+      },
+      "amd64": {
+        "logical_bytes": 41675097,
+        "native_library_bytes": 9822408,
+        "files": 1565,
+        "content_sha256": "5ac233d8ef88ffaeb19cd6a054afc3a499c4ca9f914dd377395b7ef51b7a66e1"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "tzdata",
+      "native": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "amd64": {
+        "logical_bytes": 514283,
+        "native_library_bytes": 0,
+        "files": 627,
+        "content_sha256": "9b32708988d6195bf3916d411f1cc54fbf1c110d4faea815045e87c695f57a33"
+      },
+      "attribution": "Identical file content; any allocated-byte difference is filesystem allocation"
+    },
+    {
+      "directory": "uvloop",
+      "native": {
+        "logical_bytes": 14296419,
+        "native_library_bytes": 13877568,
+        "files": 57,
+        "content_sha256": "dee620873ac9ef0adda1f54515b7f964b7812e0e9c05e7ce2986572e72b77f5f"
+      },
+      "amd64": {
+        "logical_bytes": 14020971,
+        "native_library_bytes": 13602120,
+        "files": 57,
+        "content_sha256": "852735305b812869a9c084585d8c710690d14458bef401ab376573da0b0a0bc0"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "watchfiles",
+      "native": {
+        "logical_bytes": 1216506,
+        "native_library_bytes": 1167952,
+        "files": 10,
+        "content_sha256": "3adf0dbad49ce0260c421f6e88ac9fb93517aec5a5b5f4914f4fc4fdaeb39dd0"
+      },
+      "amd64": {
+        "logical_bytes": 1209282,
+        "native_library_bytes": 1160728,
+        "files": 10,
+        "content_sha256": "36e3a70525061906649e806f709a45dc7b58cfd88f1198bf55bfc3958a2fec13"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "xgboost",
+      "native": {
+        "logical_bytes": 15392033,
+        "native_library_bytes": 14580465,
+        "files": 54,
+        "content_sha256": "68c434a6de0c4562b7fb82d187b218f117d136b469e9611277c9f7d84a92d28e"
+      },
+      "amd64": {
+        "logical_bytes": 17947329,
+        "native_library_bytes": 17135761,
+        "files": 54,
+        "content_sha256": "ffec0ca7fc583dc9e9a910c30968026ffba6c2a7a3057bd25a0c4295d7eaf1d1"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    },
+    {
+      "directory": "yaml",
+      "native": {
+        "logical_bytes": 2902490,
+        "native_library_bytes": 2684984,
+        "files": 18,
+        "content_sha256": "f9710a7b5ff3f7d071164784567ee83b6e5be081b696eb99d2f435a413321b7e"
+      },
+      "amd64": {
+        "logical_bytes": 2867682,
+        "native_library_bytes": 2650176,
+        "files": 18,
+        "content_sha256": "b737b3a5634aa625ab5cc65a56027ed1f234071298e549f3f63bf0cdeb68427c"
+      },
+      "attribution": "Architecture-specific native libraries in the same pinned distribution"
+    }
+  ]
+}

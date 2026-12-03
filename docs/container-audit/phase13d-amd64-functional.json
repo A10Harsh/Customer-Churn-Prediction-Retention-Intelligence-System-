@@ -1,0 +1,46 @@
+{
+  "architecture": "linux/amd64",
+  "execution": "emulated correctness only",
+  "default_monitoring_absent": true,
+  "initial_smoke": {
+    "api_ready": true,
+    "dashboard_http": 200,
+    "authentication_rejected": true,
+    "prediction_id_created": true,
+    "batch_predictions": 2,
+    "shap_retrieved": true,
+    "monitoring_state": "INSUFFICIENT_DATA"
+  },
+  "monitoring": {
+    "state": "CRITICAL",
+    "summary": "reports/generated/monitoring/2026-12-03T125951-576208+0000_35d33d8f-be45-4014-b2c3-00f99c52c7e5.json",
+    "html": "reports/generated/monitoring/2026-12-03T125951-576208+0000_35d33d8f-be45-4014-b2c3-00f99c52c7e5.html",
+    "mlflow_run_id": "a3a3853a9fa8426bb345605c0cc85afd"
+  },
+  "report_smoke": {
+    "api_ready": true,
+    "dashboard_http": 200,
+    "authentication_rejected": true,
+    "prediction_id_created": true,
+    "batch_predictions": 2,
+    "shap_retrieved": true,
+    "monitoring_state": "CRITICAL"
+  },
+  "api_without_monitoring_imports": true,
+  "monitoring_page": true,
+  "shutdown_exit_codes": {
+    "api": 143,
+    "dashboard": 0,
+    "db": 0,
+    "migrate": 0
+  },
+  "api_shutdown_complete": true,
+  "persistent_counts": {
+    "customers": 2007,
+    "predictions": 2007,
+    "explanations": 2,
+    "revision": "0003_recommendations"
+  },
+  "nonroot_uid": 10001,
+  "swagger_http": 200
+}

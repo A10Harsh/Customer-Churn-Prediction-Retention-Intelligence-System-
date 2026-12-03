@@ -1,0 +1,32 @@
+import json, os, pathlib, secrets, subprocess, time, urllib.request
+root=pathlib.Path.cwd()
+out=root/'docs/container-audit/phase13d-startup-before.json'
+env=os.environ.copy()
+env.update(COMPOSE_DB_ADMIN_PASSWORD=secrets.token_hex(16),COMPOSE_DB_APP_PASSWORD=secrets.token_hex(16),COMPOSE_API_KEY=secrets.token_hex(24),API_HOST_PORT='18080',DASHBOARD_HOST_PORT='18501')
+cmd=['docker','compose','--env-file','/dev/null','-p','retention-phase13d-startup','-f',str(root/'compose.yaml')]
+def call(args):
+ return subprocess.run(cmd+args,env=env,capture_output=True,text=True,check=True,timeout=180).stdout
+runs=[]
+try:
+ for i in range(10):
+  call(['--profile','monitoring','down','--volumes','--remove-orphans'])
+  start=time.monotonic(); ready={}
+  p=subprocess.Popen(cmd+['up','-d','--wait','--wait-timeout','120','--no-build','--pull','never'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,text=True)
+  while p.poll() is None:
+   for name,url in [('api','http://127.0.0.1:18080/health/ready'),('dashboard','http://127.0.0.1:18501/_stcore/health')]:
+    if name not in ready:
+     try:
+      with urllib.request.urlopen(url,timeout=.15) as r:
+       if r.status==200: ready[name]=time.monotonic()-start
+     except Exception: pass
+   time.sleep(.1)
+   if time.monotonic()-start>150: p.kill();raise RuntimeError('Startup timeout')
+  if p.returncode: raise RuntimeError(p.stderr.read())
+  elapsed=time.monotonic()-start
+  ids=call(['ps','-aq']).split()
+  states=json.loads(subprocess.check_output(['docker','inspect',*ids]))
+  runs.append(dict(run=i+1,compose_ready_s=elapsed,first_http_s=ready,containers={s['Config']['Labels']['com.docker.compose.service']:{k:s['State'][k] for k in ['StartedAt','FinishedAt','Status']} for s in states}))
+  out.write_text(json.dumps(runs,indent=2)+'\n')
+  print(i+1,round(elapsed,3),ready,flush=True)
+finally:
+ call(['--profile','monitoring','down','--volumes','--remove-orphans'])

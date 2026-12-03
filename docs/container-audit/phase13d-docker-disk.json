@@ -1,0 +1,137 @@
+{
+  "note": "PostgreSQL 16.16-bookworm is a multi-platform index; its display includes both downloaded platforms. Use selected-platform OCI layer descriptors for deployment content sizes. Shared/unique values reflect all locally retained images.",
+  "images": [
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:15:08 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:236643cbc2131a45a3f3adc13ec81398ac41cfd0f35e1f9179f4e89d0eaa245b",
+      "Repository": "customer-retention-dashboard",
+      "SharedSize": "173.6MB",
+      "Size": "867MB",
+      "Tag": "local",
+      "UniqueSize": "693.3MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:14:58 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:1b91661aad470a9974ced451cd8162ad37940a202f706727fee91ddeb88011be",
+      "Repository": "customer-retention-monitoring",
+      "SharedSize": "148.6MB",
+      "Size": "1.25GB",
+      "Tag": "phase13d-amd64",
+      "UniqueSize": "1.106GB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:14:05 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:140c3537baed644de67061d87c6ed1bf3fb3928427429ef3b9db94f442ba1021",
+      "Repository": "customer-retention-api",
+      "SharedSize": "174.5MB",
+      "Size": "1.04GB",
+      "Tag": "local",
+      "UniqueSize": "866.8MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:13:49 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:e93d837aaf13ff0b2b8efac29ed033255fa20712f2a0d33a026a027a77b3385c",
+      "Repository": "customer-retention-dashboard",
+      "SharedSize": "147.8MB",
+      "Size": "859MB",
+      "Tag": "phase13d-amd64",
+      "UniqueSize": "711MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:12:49 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:e9128d204e21203ddf9bb7b28cfa2c7373a1182af38c2b2015465cb3758f5ed3",
+      "Repository": "customer-retention-api",
+      "SharedSize": "148.6MB",
+      "Size": "1.01GB",
+      "Tag": "phase13d-amd64",
+      "UniqueSize": "860.8MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-03 18:11:22 +0530 IST",
+      "CreatedSince": "5 hours ago",
+      "Digest": "",
+      "ID": "sha256:bdb9d3a556d09d1f33151485c055614b17855cc7c0297d726b5ae5de56a0851b",
+      "Repository": "customer-retention-monitoring",
+      "SharedSize": "174.5MB",
+      "Size": "1.28GB",
+      "Tag": "local",
+      "UniqueSize": "1.104GB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-02 15:48:16 +0530 IST",
+      "CreatedSince": "31 hours ago",
+      "Digest": "",
+      "ID": "sha256:c3b2f61bb31d8719cae0eab9a18eeca8dda5af4dd2f82dc0fba51d24b2c3b355",
+      "Repository": "customer-retention-monitoring",
+      "SharedSize": "174.5MB",
+      "Size": "1.28GB",
+      "Tag": "phase13d-before",
+      "UniqueSize": "1.104GB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-02 12:22:19 +0530 IST",
+      "CreatedSince": "35 hours ago",
+      "Digest": "",
+      "ID": "sha256:b5bf8d5fb84572caa8e1ac87f84ae1f1ff746ca17f17a15ffc7d08ace49cb343",
+      "Repository": "customer-retention-api",
+      "SharedSize": "174.5MB",
+      "Size": "1.02GB",
+      "Tag": "phase13d-before",
+      "UniqueSize": "844.7MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-12-02 12:19:45 +0530 IST",
+      "CreatedSince": "35 hours ago",
+      "Digest": "",
+      "ID": "sha256:ae9776734889e8878cd303c5c2999e14eb7c4edcb4ba7f2c611657ee223d7e6b",
+      "Repository": "customer-retention-dashboard",
+      "SharedSize": "173.6MB",
+      "Size": "867MB",
+      "Tag": "phase13d-before",
+      "UniqueSize": "693.3MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-11-24 10:05:07 +0530 IST",
+      "CreatedSince": "9 days ago",
+      "Digest": "",
+      "ID": "sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37",
+      "Repository": "postgres",
+      "SharedSize": "480.3MB",
+      "Size": "1.31GB",
+      "Tag": "16.16-bookworm",
+      "UniqueSize": "832.4MB"
+    },
+    {
+      "Containers": "0",
+      "CreatedAt": "2026-11-24 10:01:04 +0530 IST",
+      "CreatedSince": "9 days ago",
+      "Digest": "",
+      "ID": "sha256:d755a91aff87574a57060f86ecc0d55f83ccb51ceec6ec6f904c1210d018d998",
+      "Repository": "postgres",
+      "SharedSize": "480.3MB",
+      "Size": "642MB",
+      "Tag": "phase13d-amd64",
+      "UniqueSize": "161.4MB"
+    }
+  ]
+}

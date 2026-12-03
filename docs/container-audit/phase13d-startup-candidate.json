@@ -1,0 +1,302 @@
+[
+  {
+    "run": 1,
+    "compose_ready_s": 19.874770750058815,
+    "first_http_s": {
+      "api": 12.808541666017845,
+      "dashboard": 15.314237207989208
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:00:51.748203545Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:00:57.351133089Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:00:43.480808139Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:00:49.080029919Z",
+        "FinishedAt": "2026-12-03T13:00:51.526005461Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 2,
+    "compose_ready_s": 19.287594457971863,
+    "first_http_s": {
+      "api": 11.676545582944527,
+      "dashboard": 14.629775292007253
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:01:12.75939193Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:01:18.358638335Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:01:05.051752135Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:01:10.654158012Z",
+        "FinishedAt": "2026-12-03T13:01:12.645284305Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 3,
+    "compose_ready_s": 19.320987374987453,
+    "first_http_s": {
+      "api": 11.614301042049192,
+      "dashboard": 14.64874591701664
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:01:33.495057467Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:01:39.089772887Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:01:25.77680588Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:01:31.398338216Z",
+        "FinishedAt": "2026-12-03T13:01:33.327097675Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 4,
+    "compose_ready_s": 20.45358650002163,
+    "first_http_s": {
+      "api": 13.473168583004735,
+      "dashboard": 16.12358079093974
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:01:55.299334588Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:02:00.989609758Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:01:46.578108876Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:01:52.188129962Z",
+        "FinishedAt": "2026-12-03T13:01:55.08813838Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 5,
+    "compose_ready_s": 19.95059633301571,
+    "first_http_s": {
+      "api": 12.804704083013348,
+      "dashboard": 15.32381054200232
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:02:17.219736959Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:02:22.841229004Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:02:08.993129761Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:02:14.597582375Z",
+        "FinishedAt": "2026-12-03T13:02:16.988836918Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 6,
+    "compose_ready_s": 19.35776479204651,
+    "first_http_s": {
+      "api": 11.692809083033353,
+      "dashboard": 14.723868625005707
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:02:38.118262636Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:02:43.710336055Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:02:30.417457466Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:02:36.018556885Z",
+        "FinishedAt": "2026-12-03T13:02:37.982345761Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 7,
+    "compose_ready_s": 19.507024249993265,
+    "first_http_s": {
+      "api": 11.948025375022553,
+      "dashboard": 14.960390832973644
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:02:59.114843257Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:03:04.733303593Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:02:51.284077378Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:02:56.964555214Z",
+        "FinishedAt": "2026-12-03T13:02:59.005990507Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 8,
+    "compose_ready_s": 19.36345658299979,
+    "first_http_s": {
+      "api": 11.8610272500664,
+      "dashboard": 14.692447500070557
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:03:20.167102419Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:03:25.76605113Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:03:12.438236721Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:03:18.053063835Z",
+        "FinishedAt": "2026-12-03T13:03:20.079617419Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 9,
+    "compose_ready_s": 19.321315375040285,
+    "first_http_s": {
+      "api": 11.546056458028033,
+      "dashboard": 14.683710125042126
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:03:41.000366554Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:03:46.606504751Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:03:33.289277842Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:03:38.89112172Z",
+        "FinishedAt": "2026-12-03T13:03:40.843421929Z",
+        "Status": "exited"
+      }
+    }
+  },
+  {
+    "run": 10,
+    "compose_ready_s": 19.49874933308456,
+    "first_http_s": {
+      "api": 11.962527540978044,
+      "dashboard": 14.836815000046045
+    },
+    "containers": {
+      "api": {
+        "StartedAt": "2026-12-03T13:04:02.33333805Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "dashboard": {
+        "StartedAt": "2026-12-03T13:04:08.002721969Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "db": {
+        "StartedAt": "2026-12-03T13:03:54.555344338Z",
+        "FinishedAt": "0001-01-01T00:00:00Z",
+        "Status": "running"
+      },
+      "migrate": {
+        "StartedAt": "2026-12-03T13:04:00.147641216Z",
+        "FinishedAt": "2026-12-03T13:04:02.221659425Z",
+        "Status": "exited"
+      }
+    }
+  }
+]

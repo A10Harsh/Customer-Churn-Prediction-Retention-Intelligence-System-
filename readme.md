@@ -289,3 +289,24 @@ model artifacts, and port availability. An occupied port is reported and its
 owner is left running. `stop_app.sh` checks each recorded PID, start time, and
 command before stopping it; repeated calls and stale PID files are safe. The
 scripts manage only this local FastAPI/Streamlit pair and never stop PostgreSQL.
+
+## Local Docker stack and CI
+
+The API, dashboard, PostgreSQL, and Alembic migration can run with Docker
+Compose after provisioning the approved frozen model bundle and Compose secrets.
+The API, dashboard and optional monitoring job use separate Docker build targets.
+Monitoring runs explicitly through the `monitoring` Compose profile; the API
+serves saved reports without installing Evidently. See the
+[image size audit](docs/container-size-audit.md) for measured savings and tradeoffs.
+See [docs/deployment.md](docs/deployment.md) for artifact checks, startup,
+shutdown, monitoring commands, CI requirements, and GHCR delivery. The existing
+`scripts/run_app.sh` and `scripts/stop_app.sh` remain available for development
+without Docker.
+
+Phase 13D reduced the measured native cold-stack median from 52.90 to 19.43
+seconds with about 2% API disk growth. Native and amd64 images retain identical
+locked dependency versions; 3,000 synthetic predictions matched exactly. No safe
+additional dashboard slimming met the 5% gate. See
+[deployment results](docs/deployment.md#phase-13d-results) and
+[the image audit](docs/container-size-audit.md#phase-13d-results) for measurements,
+methodology and deployment limitations.

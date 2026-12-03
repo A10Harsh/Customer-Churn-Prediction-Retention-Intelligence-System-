@@ -1,0 +1,172 @@
+{
+  "top40": [
+    {
+      "path": "llvmlite",
+      "disk_bytes": 176054272
+    },
+    {
+      "path": "scipy",
+      "disk_bytes": 95662080
+    },
+    {
+      "path": "pandas",
+      "disk_bytes": 49221632
+    },
+    {
+      "path": "sklearn",
+      "disk_bytes": 42442752
+    },
+    {
+      "path": "numpy.libs",
+      "disk_bytes": 30380032
+    },
+    {
+      "path": "numpy",
+      "disk_bytes": 28143616
+    },
+    {
+      "path": "scipy.libs",
+      "disk_bytes": 28016640
+    },
+    {
+      "path": "zstandard",
+      "disk_bytes": 21983232
+    },
+    {
+      "path": "sqlalchemy",
+      "disk_bytes": 19845120
+    },
+    {
+      "path": "numba",
+      "disk_bytes": 18833408
+    },
+    {
+      "path": "xgboost",
+      "disk_bytes": 15532032
+    },
+    {
+      "path": "cryptography",
+      "disk_bytes": 14516224
+    },
+    {
+      "path": "psycopg_binary.libs",
+      "disk_bytes": 11964416
+    },
+    {
+      "path": "google",
+      "disk_bytes": 9715712
+    },
+    {
+      "path": "langsmith",
+      "disk_bytes": 5791744
+    },
+    {
+      "path": "pydantic_core",
+      "disk_bytes": 4796416
+    },
+    {
+      "path": "pandera",
+      "disk_bytes": 2990080
+    },
+    {
+      "path": "langchain_core",
+      "disk_bytes": 2965504
+    },
+    {
+      "path": "yaml",
+      "disk_bytes": 2945024
+    },
+    {
+      "path": "pytz",
+      "disk_bytes": 2793472
+    },
+    {
+      "path": "tzdata",
+      "disk_bytes": 2727936
+    },
+    {
+      "path": "shap",
+      "disk_bytes": 2543616
+    },
+    {
+      "path": "narwhals",
+      "disk_bytes": 2457600
+    },
+    {
+      "path": "pydantic",
+      "disk_bytes": 2109440
+    },
+    {
+      "path": "_kernel_lib.cpython-311-aarch64-linux-gnu.so",
+      "disk_bytes": 1740800
+    },
+    {
+      "path": "psycopg_binary",
+      "disk_bytes": 1540096
+    },
+    {
+      "path": "alembic",
+      "disk_bytes": 1392640
+    },
+    {
+      "path": "joblib",
+      "disk_bytes": 1314816
+    },
+    {
+      "path": "xxhash",
+      "disk_bytes": 1253376
+    },
+    {
+      "path": "pyasn1_modules",
+      "disk_bytes": 1040384
+    },
+    {
+      "path": "fastapi",
+      "disk_bytes": 1040384
+    },
+    {
+      "path": "websockets",
+      "disk_bytes": 983040
+    },
+    {
+      "path": "charset_normalizer",
+      "disk_bytes": 978944
+    },
+    {
+      "path": "psycopg",
+      "disk_bytes": 909312
+    },
+    {
+      "path": "uuid_utils",
+      "disk_bytes": 843776
+    },
+    {
+      "path": "anyio",
+      "disk_bytes": 643072
+    },
+    {
+      "path": "urllib3",
+      "disk_bytes": 548864
+    },
+    {
+      "path": "packaging",
+      "disk_bytes": 532480
+    },
+    {
+      "path": "dateutil",
+      "disk_bytes": 499712
+    },
+    {
+      "path": "pyasn1",
+      "disk_bytes": 491520
+    }
+  ],
+  "categories": {
+    "shared_objects_bytes": 449432563,
+    "tests_bytes": 50626432,
+    "docs_bytes": 5414
+  },
+  "duplicates": [],
+  "gpu_packages": [],
+  "build_packages": []
+}

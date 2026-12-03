@@ -1,0 +1,44 @@
+[
+  {
+    "action": "die",
+    "service": "monitoring",
+    "exitCode": "0",
+    "signal": null
+  },
+  {
+    "action": "kill",
+    "service": "dashboard",
+    "exitCode": null,
+    "signal": "15"
+  },
+  {
+    "action": "die",
+    "service": "dashboard",
+    "exitCode": "0",
+    "signal": null
+  },
+  {
+    "action": "kill",
+    "service": "api",
+    "exitCode": null,
+    "signal": "15"
+  },
+  {
+    "action": "die",
+    "service": "api",
+    "exitCode": "143",
+    "signal": null
+  },
+  {
+    "action": "kill",
+    "service": "db",
+    "exitCode": null,
+    "signal": "2"
+  },
+  {
+    "action": "die",
+    "service": "db",
+    "exitCode": "0",
+    "signal": null
+  }
+]

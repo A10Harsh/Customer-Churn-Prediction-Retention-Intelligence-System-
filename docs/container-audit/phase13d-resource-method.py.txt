@@ -1,0 +1,64 @@
+# Superseded: periodic Docker stats lines contained ANSI prefixes and were skipped.
+# Cgroup/RSS snapshots remain valid; use v2 for periodic CPU/working-set results.
+import importlib.util,json,os,pathlib,secrets,subprocess,sys,time,urllib.request,uuid,threading
+root=pathlib.Path.cwd();label=sys.argv[1]
+env=os.environ.copy();env.update(COMPOSE_DB_ADMIN_PASSWORD='REPLACE_WITH_TEST_ADMIN_PASSWORD',COMPOSE_DB_APP_PASSWORD='REPLACE_WITH_TEST_APP_PASSWORD',COMPOSE_API_KEY='REPLACE_WITH_TEMPORARY_TEST_API_KEY_32_CHARS',API_HOST_PORT='18080',DASHBOARD_HOST_PORT='18501',API_BASE='http://127.0.0.1:18080',DASHBOARD_BASE='http://127.0.0.1:18501')
+os.environ.update(env)
+spec=importlib.util.spec_from_file_location('smoke',root/'scripts/container_smoke.py');smoke=importlib.util.module_from_spec(spec);spec.loader.exec_module(smoke)
+cmd=['docker','compose','--env-file','/dev/null','-p','retention-phase13d-resource','-f',str(root/'compose.yaml')]
+def call(args):return subprocess.check_output(cmd+args,env=env,stderr=subprocess.DEVNULL,text=True,timeout=180)
+probe="""import pathlib,json
+p=pathlib.Path('/sys/fs/cgroup');rss=[]
+for d in pathlib.Path('/proc').iterdir():
+ if d.name.isdigit():
+  try:
+   cmd=(d/'cmdline').read_bytes().split(b'\\0')
+   if any(x.endswith(b'/uvicorn') or x==b'uvicorn' for x in cmd):
+    rss.append(int(next(l.split()[1] for l in (d/'status').read_text().splitlines() if l.startswith('VmRSS:')))*1024)
+  except (FileNotFoundError,StopIteration,PermissionError):pass
+print(json.dumps({'current_bytes':int((p/'memory.current').read_text()),'peak_bytes':int((p/'memory.peak').read_text()),'server_rss_bytes':sum(rss)}))"""
+stream_samples=[]
+active_stage='startup'
+def read_stats(proc):
+ for line in proc.stdout:
+  try: stream_samples.append(dict(stage=active_stage,monotonic=time.monotonic(),data=json.loads(line)))
+  except ValueError: pass
+def sample(stage,rep,latencies):
+ global active_stage
+ active_stage=stage
+ time.sleep(4)
+ cid=call(['ps','-q','api']).strip()
+ stats=json.loads(subprocess.check_output(['docker','stats','--no-stream','--format','{{json .}}',cid],text=True))
+ c=json.loads(call(['exec','-T','api','python','-c',probe]))
+ results.append(dict(rep=rep,stage=stage,latencies_ms=latencies,stats={k:stats[k] for k in ('MemUsage','MemPerc','CPUPerc')},cgroup=c,periodic_stats=[s for s in stream_samples if s['stage']==stage]))
+ (root/f'docs/container-audit/phase13d-resources-{label}.json').write_text(json.dumps(results,indent=2)+'\n')
+def request(*a,**kw):
+ status,data,lat=smoke.request(*a,**kw);assert 200<=status<300,(status,data);return data,lat
+results=[]
+call(['up','-d','--wait','--wait-timeout','120','--no-build','--pull','never'])
+for rep in range(1,6):
+ call(['up','-d','--wait','--wait-timeout','120','--no-deps','--force-recreate','api'])
+ cid=call(['ps','-q','api']).strip()
+ stream_samples=[]
+ stats_process=subprocess.Popen(['docker','stats','--format','{{json .}}',cid],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True)
+ reader=threading.Thread(target=read_stats,args=(stats_process,),daemon=True);reader.start()
+ active_stage='idle'
+ time.sleep(5);sample('idle',rep,[])
+ identifier='P13D-'+uuid.uuid4().hex
+ request('/api/v1/customers',method='POST',payload=smoke.customer(identifier,12))
+ active_stage='single'
+ pred,lat=request('/api/v1/predictions',method='POST',payload={'customer_id':identifier});sample('single',rep,[lat])
+ active_stage='batch100'
+ _,lat=request('/api/v1/predictions/batch',method='POST',payload={'customers':[{'customer':smoke.customer('P13D-'+uuid.uuid4().hex,1+i%72)} for i in range(100)]});sample('batch100',rep,[lat])
+ path=f"/api/v1/predictions/{pred['prediction_id']}/explanation"
+ active_stage='cold_shap'
+ _,lat=request(path,method='POST');sample('cold_shap',rep,[lat])
+ active_stage='warm_shap10'
+ latencies=[]
+ for i in range(10):
+  pred,_=request('/api/v1/predictions',method='POST',payload={'customer_id':identifier})
+  _,lat=request(f"/api/v1/predictions/{pred['prediction_id']}/explanation",method='POST');latencies.append(lat)
+ sample('warm_shap10',rep,latencies)
+ stats_process.terminate();stats_process.wait(timeout=10);reader.join(timeout=5)
+ print(label,rep,flush=True)
+# Leave only this isolated stack running for monitoring and persistence verification.
