@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "shared_all_three_compressed_bytes": 47339918,
+    "shared_all_three_layers": 6,
+    "unique_to_each_compressed_bytes": {
+      "api": 176797853,
+      "dashboard": 127063251,
+      "monitoring": 205886965,
+      "postgres": 159285047
+    },
+    "always_running_deduplicated_compressed_bytes": 510701567
+  },
+  "amd64": {
+    "shared_all_three_compressed_bytes": 47689108,
+    "shared_all_three_layers": 6,
+    "unique_to_each_compressed_bytes": {
+      "api": 181845772,
+      "dashboard": 131498776,
+      "monitoring": 212142559
+    }
+  }
+}

@@ -1,0 +1,25 @@
+-------------------------------------------------------------------------------------------------
+TOTAL                                                  5596    679   1460    297    85%
+Required test coverage of 85% reached. Total coverage: 85.37%
+============================= slowest 20 durations =============================
+6.29s call     tests/integration/test_model_diagnostics_pipeline.py::test_diagnostics_pipeline_publishes_synthetic_artifacts
+3.24s call     tests/integration/test_optimization_orchestration.py::test_optimization_publishes_and_resumes_frozen_synthetic_studies
+2.91s call     tests/integration/test_enhancement_orchestration.py::test_enhancement_publishes_and_resumes_synthetic_study
+2.10s call     tests/integration/test_eda_pipeline.py::test_outputs_are_reproducible
+1.29s call     tests/integration/test_eda_pipeline.py::test_failed_generation_preserves_current_report
+1.24s call     tests/unit/test_ann_training.py::test_weight_and_early_stopping
+1.24s call     tests/integration/test_eda_pipeline.py::test_complete_eda_orchestration
+1.23s call     tests/integration/test_eda_pipeline.py::test_input_is_preserved
+1.20s call     tests/unit/test_dashboard.py::test_all_pages_render_when_backend_is_unavailable
+1.12s call     tests/integration/test_eda_pipeline.py::test_only_development_parquet_is_read
+1.05s call     tests/unit/test_monitoring.py::test_cli_demo_generates_html_and_strict_json
+0.93s call     tests/unit/test_monitoring.py::test_evidently_stable_and_shifted
+0.81s call     tests/unit/test_ann_training.py::test_synthetic_ann_cli_logging
+0.73s call     tests/unit/test_model_training.py::test_local_mlflow_logging_with_synthetic_data
+0.68s call     tests/unit/test_final_model.py::test_bootstrap_reproducible_and_counts
+0.60s call     tests/unit/test_dashboard.py::test_shap_charts_keep_raw_margin_units
+0.58s setup    tests/integration/test_api.py::test_health_docs_and_request_correlation
+0.57s call     tests/unit/test_explainability.py::test_global_artifacts_use_synthetic_development_sample_and_cache
+0.53s call     tests/unit/test_monitoring.py::test_current_decimal_snapshots_support_large_evidently_report
+0.43s call     tests/unit/test_final_model.py::test_synthetic_evaluation_governance
+================= 266 passed, 17 warnings in 65.41s (0:01:05) ==================

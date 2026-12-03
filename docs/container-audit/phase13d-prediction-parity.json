@@ -1,0 +1,12 @@
+{
+  "synthetic_customers": 3000,
+  "native_exact_matches": 3000,
+  "amd64_exact_matches": 3000,
+  "maximum_probability_difference": 0,
+  "identical_classes": true,
+  "output_sha256": {
+    "before": "1d8b58d5eb91d1c8d09e25113a457db6ec26e9e5bdbeb2fced1e756e8fdba19c",
+    "candidate": "1d8b58d5eb91d1c8d09e25113a457db6ec26e9e5bdbeb2fced1e756e8fdba19c",
+    "amd64": "1d8b58d5eb91d1c8d09e25113a457db6ec26e9e5bdbeb2fced1e756e8fdba19c"
+  }
+}

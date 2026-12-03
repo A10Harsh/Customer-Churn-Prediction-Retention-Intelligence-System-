@@ -1,0 +1,11 @@
+import json
+import pandas as pd
+from retention.database.inference import frozen_predictor
+# Fully synthetic cohort; never reads held-out observations.
+base={'gender':'Female','SeniorCitizen':0,'Partner':'Yes','Dependents':'No','tenure':12,'PhoneService':'Yes','MultipleLines':'No','InternetService':'DSL','OnlineSecurity':'Yes','OnlineBackup':'No','DeviceProtection':'No','TechSupport':'Yes','StreamingTV':'No','StreamingMovies':'No','Contract':'One year','PaperlessBilling':'Yes','PaymentMethod':'Electronic check','MonthlyCharges':55.5,'TotalCharges':666.0}
+rows=[]
+for i in range(3000):
+ r=base.copy();r.update(tenure=1+i%72,MonthlyCharges=20.0+i%90,TotalCharges=(20.0+i%90)*(1+i%72));rows.append(r)
+p=frozen_predictor()
+result=p.predict(pd.DataFrame(rows))
+print(json.dumps({'probabilities_hex':[float(x).hex() for x in result['churn_probability']], 'classes':[int(x) for x in result['predicted_churn']]}))

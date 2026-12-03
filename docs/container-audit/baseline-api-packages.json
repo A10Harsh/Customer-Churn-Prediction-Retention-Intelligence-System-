@@ -1,0 +1,177 @@
+{
+  "top40": [
+    {
+      "path": "plotly",
+      "disk_bytes": 196755456
+    },
+    {
+      "path": "llvmlite",
+      "disk_bytes": 177123328
+    },
+    {
+      "path": "pyarrow",
+      "disk_bytes": 162635776
+    },
+    {
+      "path": "scipy",
+      "disk_bytes": 126885888
+    },
+    {
+      "path": "pandas",
+      "disk_bytes": 84357120
+    },
+    {
+      "path": "statsmodels",
+      "disk_bytes": 69406720
+    },
+    {
+      "path": "sklearn",
+      "disk_bytes": 61423616
+    },
+    {
+      "path": "mlflow",
+      "disk_bytes": 44384256
+    },
+    {
+      "path": "numpy",
+      "disk_bytes": 43413504
+    },
+    {
+      "path": "numba",
+      "disk_bytes": 37646336
+    },
+    {
+      "path": "evidently",
+      "disk_bytes": 35758080
+    },
+    {
+      "path": "sqlalchemy",
+      "disk_bytes": 30822400
+    },
+    {
+      "path": "numpy.libs",
+      "disk_bytes": 30380032
+    },
+    {
+      "path": "scipy.libs",
+      "disk_bytes": 28016640
+    },
+    {
+      "path": "faker",
+      "disk_bytes": 25645056
+    },
+    {
+      "path": "google",
+      "disk_bytes": 23314432
+    },
+    {
+      "path": "zstandard",
+      "disk_bytes": 22175744
+    },
+    {
+      "path": "databricks",
+      "disk_bytes": 17620992
+    },
+    {
+      "path": "pip",
+      "disk_bytes": 17092608
+    },
+    {
+      "path": "xgboost",
+      "disk_bytes": 16777216
+    },
+    {
+      "path": "cryptography",
+      "disk_bytes": 15392768
+    },
+    {
+      "path": "nltk",
+      "disk_bytes": 14536704
+    },
+    {
+      "path": "uvloop",
+      "disk_bytes": 14516224
+    },
+    {
+      "path": "psycopg_binary.libs",
+      "disk_bytes": 11964416
+    },
+    {
+      "path": "langsmith",
+      "disk_bytes": 11796480
+    },
+    {
+      "path": "setuptools",
+      "disk_bytes": 11333632
+    },
+    {
+      "path": "pygments",
+      "disk_bytes": 9928704
+    },
+    {
+      "path": "jupyterlab_plotly",
+      "disk_bytes": 9388032
+    },
+    {
+      "path": "litestar",
+      "disk_bytes": 6717440
+    },
+    {
+      "path": "pandera",
+      "disk_bytes": 6578176
+    },
+    {
+      "path": "langchain_core",
+      "disk_bytes": 6266880
+    },
+    {
+      "path": "narwhals",
+      "disk_bytes": 5840896
+    },
+    {
+      "path": "pydantic_core",
+      "disk_bytes": 4988928
+    },
+    {
+      "path": "opentelemetry",
+      "disk_bytes": 4808704
+    },
+    {
+      "path": "pydantic",
+      "disk_bytes": 4497408
+    },
+    {
+      "path": "shap",
+      "disk_bytes": 4300800
+    },
+    {
+      "path": "regex",
+      "disk_bytes": 3829760
+    },
+    {
+      "path": "yaml",
+      "disk_bytes": 3264512
+    },
+    {
+      "path": "dynaconf",
+      "disk_bytes": 3133440
+    },
+    {
+      "path": "rich",
+      "disk_bytes": 3104768
+    }
+  ],
+  "categories": {
+    "shared_objects_bytes": 630049563,
+    "bytecode_bytes": 314980905,
+    "tests_bytes": 157627350,
+    "docs_bytes": 11015,
+    "static_or_package_data_bytes": 21472722
+  },
+  "duplicates": [],
+  "gpu_packages": [],
+  "build_packages": [
+    "pip",
+    "setuptools"
+  ]
+}

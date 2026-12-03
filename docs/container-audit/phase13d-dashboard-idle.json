@@ -1,0 +1,442 @@
+[
+  {
+    "variant": "before",
+    "rep": 1,
+    "cgroup": {
+      "current_bytes": 69361664,
+      "peak_bytes": 73842688,
+      "pid1_rss_bytes": 67092480
+    },
+    "stats": [
+      {
+        "BlockIO": "1.61MB / 0B",
+        "CPUPerc": "0.99%",
+        "Container": "retention-phase13d-idle-before-1",
+        "ID": "007dfcb3f3fe",
+        "MemPerc": "0.71%",
+        "MemUsage": "55.61MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "1.61MB / 0B",
+        "CPUPerc": "1.02%",
+        "Container": "retention-phase13d-idle-before-1",
+        "ID": "007dfcb3f3fe",
+        "MemPerc": "0.71%",
+        "MemUsage": "55.34MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "1.61MB / 0B",
+        "CPUPerc": "1.05%",
+        "Container": "retention-phase13d-idle-before-1",
+        "ID": "007dfcb3f3fe",
+        "MemPerc": "0.71%",
+        "MemUsage": "55.34MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 2,
+    "cgroup": {
+      "current_bytes": 66990080,
+      "peak_bytes": 71741440,
+      "pid1_rss_bytes": 67080192
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.48%",
+        "Container": "retention-phase13d-idle-before-2",
+        "ID": "6282abe530a7",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "1.23%",
+        "Container": "retention-phase13d-idle-before-2",
+        "ID": "6282abe530a7",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.71%",
+        "Container": "retention-phase13d-idle-before-2",
+        "ID": "6282abe530a7",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 3,
+    "cgroup": {
+      "current_bytes": 67203072,
+      "peak_bytes": 72105984,
+      "pid1_rss_bytes": 67076096
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.64%",
+        "Container": "retention-phase13d-idle-before-3",
+        "ID": "ad81dad34654",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.15MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.69%",
+        "Container": "retention-phase13d-idle-before-3",
+        "ID": "ad81dad34654",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.12MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.57%",
+        "Container": "retention-phase13d-idle-before-3",
+        "ID": "ad81dad34654",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.12MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 4,
+    "cgroup": {
+      "current_bytes": 67317760,
+      "peak_bytes": 72376320,
+      "pid1_rss_bytes": 67096576
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.43%",
+        "Container": "retention-phase13d-idle-before-4",
+        "ID": "5b6763b2765d",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.15MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.58%",
+        "Container": "retention-phase13d-idle-before-4",
+        "ID": "5b6763b2765d",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.15MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.72%",
+        "Container": "retention-phase13d-idle-before-4",
+        "ID": "5b6763b2765d",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.15MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 5,
+    "cgroup": {
+      "current_bytes": 67055616,
+      "peak_bytes": 72429568,
+      "pid1_rss_bytes": 67092480
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.60%",
+        "Container": "retention-phase13d-idle-before-5",
+        "ID": "793fd4e14e21",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.14MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.63%",
+        "Container": "retention-phase13d-idle-before-5",
+        "ID": "793fd4e14e21",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.14MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.62%",
+        "Container": "retention-phase13d-idle-before-5",
+        "ID": "793fd4e14e21",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.14MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-before-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 1,
+    "cgroup": {
+      "current_bytes": 66752512,
+      "peak_bytes": 71933952,
+      "pid1_rss_bytes": 67067904
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.45%",
+        "Container": "retention-phase13d-idle-candidate-1",
+        "ID": "f8d1d82f307e",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.12MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.72%",
+        "Container": "retention-phase13d-idle-candidate-1",
+        "ID": "f8d1d82f307e",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.12MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.61%",
+        "Container": "retention-phase13d-idle-candidate-1",
+        "ID": "f8d1d82f307e",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.12MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-1",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 2,
+    "cgroup": {
+      "current_bytes": 67305472,
+      "peak_bytes": 71942144,
+      "pid1_rss_bytes": 67076096
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.57%",
+        "Container": "retention-phase13d-idle-candidate-2",
+        "ID": "80e9bee864c9",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.64%",
+        "Container": "retention-phase13d-idle-candidate-2",
+        "ID": "80e9bee864c9",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.50%",
+        "Container": "retention-phase13d-idle-candidate-2",
+        "ID": "80e9bee864c9",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-2",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 3,
+    "cgroup": {
+      "current_bytes": 66985984,
+      "peak_bytes": 72171520,
+      "pid1_rss_bytes": 67084288
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.62%",
+        "Container": "retention-phase13d-idle-candidate-3",
+        "ID": "8fe16af75979",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.16MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.70%",
+        "Container": "retention-phase13d-idle-candidate-3",
+        "ID": "8fe16af75979",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.14MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.62%",
+        "Container": "retention-phase13d-idle-candidate-3",
+        "ID": "8fe16af75979",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.14MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-3",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 4,
+    "cgroup": {
+      "current_bytes": 66994176,
+      "peak_bytes": 71946240,
+      "pid1_rss_bytes": 67063808
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.62%",
+        "Container": "retention-phase13d-idle-candidate-4",
+        "ID": "ad97bf6ac292",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.17MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.69%",
+        "Container": "retention-phase13d-idle-candidate-4",
+        "ID": "ad97bf6ac292",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.83%",
+        "Container": "retention-phase13d-idle-candidate-4",
+        "ID": "ad97bf6ac292",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-4",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 5,
+    "cgroup": {
+      "current_bytes": 67248128,
+      "peak_bytes": 72310784,
+      "pid1_rss_bytes": 67080192
+    },
+    "stats": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.74%",
+        "Container": "retention-phase13d-idle-candidate-5",
+        "ID": "d2fa691ecc06",
+        "MemPerc": "0.71%",
+        "MemUsage": "55.41MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.78%",
+        "Container": "retention-phase13d-idle-candidate-5",
+        "ID": "d2fa691ecc06",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.91%",
+        "Container": "retention-phase13d-idle-candidate-5",
+        "ID": "d2fa691ecc06",
+        "MemPerc": "0.70%",
+        "MemUsage": "55.13MiB / 7.653GiB",
+        "Name": "retention-phase13d-idle-candidate-5",
+        "NetIO": "1.17kB / 126B",
+        "PIDs": "5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+# Direct runtime roots; transitive versions constrained by requirements-lock.txt.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+pandera[pandas]==0.36.0
+pyyaml==6.0.3
+python-dotenv==1.2.4
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9

@@ -1,0 +1,34 @@
+{
+  "api_lifespan": {
+    "baseline": {
+      "rss_kib": 323864,
+      "anonymous_cgroup_bytes": 199471104,
+      "startup_s": 1.459
+    },
+    "final": {
+      "rss_kib": 291172,
+      "anonymous_cgroup_bytes": 193261568,
+      "startup_s": 3.699
+    },
+    "compiled_control": {
+      "rss_kib": 287808,
+      "anonymous_cgroup_bytes": 188915712,
+      "startup_s": 1.364
+    }
+  },
+  "dashboard_apptest": {
+    "baseline_rss_kib": 167172,
+    "final_rss_kib": 172956
+  },
+  "normal_monitoring": {
+    "customers": 2004,
+    "eligible_features": 19,
+    "cgroup_peak_bytes": 366264320
+  },
+  "comparison": {
+    "bit_identical_synthetic_predictions": 3000,
+    "baseline_compose_startup_s": 19.06,
+    "final_compose_startup_s": 26.22
+  },
+  "note": "Single local runs; cgroup file cache and RSS are different memory measures."
+}

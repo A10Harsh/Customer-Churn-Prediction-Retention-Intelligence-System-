@@ -1,0 +1,792 @@
+[
+  {
+    "variant": "before",
+    "rep": 1,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 175412,
+      "cgroup_current": 167473152,
+      "cgroup_peak": 167546880
+    },
+    "stats": [
+      {
+        "BlockIO": "10MB / 0B",
+        "CPUPerc": "154.55%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "0.79%",
+        "MemUsage": "61.7MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "390B / 84B",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "42.4MB / 0B",
+        "CPUPerc": "31.22%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "1.83%",
+        "MemUsage": "143.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "42.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "1.83%",
+        "MemUsage": "143.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "42.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "1.83%",
+        "MemUsage": "143.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "42.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "1.83%",
+        "MemUsage": "143.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-1",
+        "ID": "ba203f06cb3b",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-before-1",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 2,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 174116,
+      "cgroup_current": 124502016,
+      "cgroup_peak": 124653568
+    },
+    "stats": [
+      {
+        "BlockIO": "786kB / 0B",
+        "CPUPerc": "160.02%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "1.35%",
+        "MemUsage": "105.5MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "8.97kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "786kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.8MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "786kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "786kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "786kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-2",
+        "ID": "81d8b02fbcf1",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-before-2",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 3,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 176052,
+      "cgroup_current": 132374528,
+      "cgroup_peak": 132775936
+    },
+    "stats": [
+      {
+        "BlockIO": "7.63MB / 0B",
+        "CPUPerc": "156.53%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "1.37%",
+        "MemUsage": "107.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "9.1kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "7.63MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "1.52%",
+        "MemUsage": "119.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.63MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "1.52%",
+        "MemUsage": "119.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.63MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "1.52%",
+        "MemUsage": "119.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.63MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "1.52%",
+        "MemUsage": "119.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-3",
+        "ID": "dfee4af7f348",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-before-3",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 4,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 173748,
+      "cgroup_current": 129568768,
+      "cgroup_peak": 130035712
+    },
+    "stats": [
+      {
+        "BlockIO": "2.99MB / 0B",
+        "CPUPerc": "159.82%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "1.29%",
+        "MemUsage": "101MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "1.06kB / 992B",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "6.62MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.62MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.62MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.62MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-4",
+        "ID": "5ceced6bfc2e",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-before-4",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "before",
+    "rep": 5,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 174000,
+      "cgroup_current": 129650688,
+      "cgroup_peak": 129925120
+    },
+    "stats": [
+      {
+        "BlockIO": "4.25MB / 0B",
+        "CPUPerc": "156.95%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "1.35%",
+        "MemUsage": "106MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "8.75kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "6.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.6MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "6.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-before-5",
+        "ID": "405fa929f393",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-before-5",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 1,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 173872,
+      "cgroup_current": 171544576,
+      "cgroup_peak": 172224512
+    },
+    "stats": [
+      {
+        "BlockIO": "35.7MB / 0B",
+        "CPUPerc": "145.11%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "1.62%",
+        "MemUsage": "127.1MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "610B / 84B",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "48.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "1.86%",
+        "MemUsage": "145.9MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "48.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "1.86%",
+        "MemUsage": "145.9MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "48.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "1.86%",
+        "MemUsage": "145.9MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "48.4MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "1.86%",
+        "MemUsage": "145.9MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-1",
+        "ID": "d689b0e8740e",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-candidate-1",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 2,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 175928,
+      "cgroup_current": 126275584,
+      "cgroup_peak": 126746624
+    },
+    "stats": [
+      {
+        "BlockIO": "647kB / 0B",
+        "CPUPerc": "158.55%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "1.37%",
+        "MemUsage": "107.6MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "8.97kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "999kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "1.53%",
+        "MemUsage": "119.5MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "999kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "1.53%",
+        "MemUsage": "119.5MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "999kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "1.53%",
+        "MemUsage": "119.5MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "999kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "1.53%",
+        "MemUsage": "119.5MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-2",
+        "ID": "8a9777a60f0a",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-candidate-2",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 3,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 174152,
+      "cgroup_current": 126521344,
+      "cgroup_peak": 127053824
+    },
+    "stats": [
+      {
+        "BlockIO": "2.93MB / 0B",
+        "CPUPerc": "156.54%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "1.37%",
+        "MemUsage": "107.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "9.1kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "3.13MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "3.13MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "3.13MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "3.13MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-3",
+        "ID": "d83d2afb5c59",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-candidate-3",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 4,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 174152,
+      "cgroup_current": 137023488,
+      "cgroup_peak": 137035776
+    },
+    "stats": [
+      {
+        "BlockIO": "12MB / 0B",
+        "CPUPerc": "134.67%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "1.42%",
+        "MemUsage": "111.2MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "9.19kB / 1.12kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "13.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "13.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "13.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "13.5MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "1.50%",
+        "MemUsage": "117.3MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-4",
+        "ID": "f88b9d75af1a",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-candidate-4",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  },
+  {
+    "variant": "candidate",
+    "rep": 5,
+    "page": {
+      "page": "Model Monitoring",
+      "exceptions": 0,
+      "rss_max_kib": 172424,
+      "cgroup_current": 129261568,
+      "cgroup_peak": 129540096
+    },
+    "stats": [
+      {
+        "BlockIO": "7.38MB / 0B",
+        "CPUPerc": "155.04%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "1.30%",
+        "MemUsage": "102.1MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "8.75kB / 1.06kB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "7.57MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "1.47%",
+        "MemUsage": "115.4MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.57MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "1.47%",
+        "MemUsage": "115.4MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "9.96kB / 2kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.57MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "1.47%",
+        "MemUsage": "115.4MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "7.57MB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "1.47%",
+        "MemUsage": "115.4MiB / 7.653GiB",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "10kB / 2.04kB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "retention-phase13d-page-candidate-5",
+        "ID": "92d8bd29112b",
+        "MemPerc": "0.00%",
+        "MemUsage": "0B / 0B",
+        "Name": "retention-phase13d-page-candidate-5",
+        "NetIO": "0B / 0B",
+        "PIDs": "0"
+      }
+    ]
+  }
+]

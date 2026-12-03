@@ -1,0 +1,6 @@
+# Direct runtime roots; transitive versions constrained by requirements-lock.txt.
+-r requirements-model.txt
+pyarrow==26.0.1
+evidently==0.7.23
+mlflow-skinny==3.18.0
+alembic==1.20.1

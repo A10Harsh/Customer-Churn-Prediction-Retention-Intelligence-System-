@@ -1,0 +1,156 @@
+{
+  "plotly": [
+    {
+      "path": "plotly/package_data/plotly.min.js",
+      "bytes": 4558696
+    },
+    {
+      "path": "plotly/package_data/datasets/gapminder.csv.gz",
+      "bytes": 34016
+    },
+    {
+      "path": "plotly/package_data/datasets/election.geojson.gz",
+      "bytes": 31857
+    },
+    {
+      "path": "plotly/package_data/templates/seaborn.json",
+      "bytes": 10999
+    },
+    {
+      "path": "plotly/package_data/templates/simple_white.json",
+      "bytes": 8396
+    }
+  ],
+  "pyarrow": [
+    {
+      "path": "pyarrow/libarrow.so.2600",
+      "bytes": 41668768
+    },
+    {
+      "path": "pyarrow/libarrow_flight.so.2600",
+      "bytes": 28985304
+    },
+    {
+      "path": "pyarrow/libarrow_s3.so.2600",
+      "bytes": 16204936
+    },
+    {
+      "path": "pyarrow/libarrow_compute.so.2600",
+      "bytes": 15588312
+    },
+    {
+      "path": "pyarrow/libparquet.so.2600",
+      "bytes": 11978128
+    }
+  ],
+  "streamlit": [
+    {
+      "path": "streamlit/static/static/js/PlotlyChart.D9Z0_fxz.js",
+      "bytes": 4715877
+    },
+    {
+      "path": "streamlit/static/static/js/DeckGlJsonChart.Bk-DBRSw.js",
+      "bytes": 3050684
+    },
+    {
+      "path": "streamlit/static/static/js/StreamlitSyntaxHighlighter.BUgbX-5b.js",
+      "bytes": 1563578
+    },
+    {
+      "path": "streamlit/static/static/js/elk-QONTBCTQ.BLpgxUc2.js",
+      "bytes": 1462909
+    },
+    {
+      "path": "streamlit/static/static/js/EChartsChart.BsTTxg1D.js",
+      "bytes": 1159650
+    }
+  ],
+  "jupyterlab_plotly": [
+    {
+      "path": "jupyterlab_plotly/nbextension/index.js",
+      "bytes": 4646754
+    },
+    {
+      "path": "jupyterlab_plotly/labextension/static/478.fdc0539db81116781109.js",
+      "bytes": 4558634
+    },
+    {
+      "path": "jupyterlab_plotly/labextension/static/486.6450efe6168c2f8caddb.js",
+      "bytes": 70520
+    },
+    {
+      "path": "jupyterlab_plotly/labextension/static/855.323c80e7298812d692e7.js",
+      "bytes": 14766
+    },
+    {
+      "path": "jupyterlab_plotly/labextension/static/423.d0d3e2912c33c7566484.js",
+      "bytes": 8311
+    }
+  ],
+  "pydeck": [
+    {
+      "path": "pydeck/nbextension/static/index.js.map",
+      "bytes": 19408921
+    },
+    {
+      "path": "pydeck/nbextension/static/index.js",
+      "bytes": 4269385
+    },
+    {
+      "path": "pydeck/io/templates/index.j2",
+      "bytes": 1594
+    },
+    {
+      "path": "pydeck/io/templates/style.j2",
+      "bytes": 337
+    },
+    {
+      "path": "pydeck/nbextension/static/extensionRequires.js",
+      "bytes": 304
+    }
+  ],
+  "numpy": [
+    {
+      "path": "numpy/_core/_multiarray_umath.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 5787465
+    },
+    {
+      "path": "numpy/random/_generator.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 859280
+    },
+    {
+      "path": "numpy/random/mtrand.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 719104
+    },
+    {
+      "path": "numpy/fft/_pocketfft_umath.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 624936
+    },
+    {
+      "path": "numpy/_core/_simd.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 534728
+    }
+  ],
+  "pandas": [
+    {
+      "path": "pandas/_libs/groupby.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 2122984
+    },
+    {
+      "path": "pandas/_libs/hashtable.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 2084872
+    },
+    {
+      "path": "pandas/_libs/algos.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 1918560
+    },
+    {
+      "path": "pandas/_libs/join.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 1322896
+    },
+    {
+      "path": "pandas/_libs/interval.cpython-311-aarch64-linux-gnu.so",
+      "bytes": 1274432
+    }
+  ]
+}

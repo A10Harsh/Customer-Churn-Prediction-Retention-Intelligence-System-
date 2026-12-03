@@ -1,0 +1,4 @@
+# Runtime-only XGBoost 3.2.0 CPU wheels, SHA256 from PyPI for Linux amd64/arm64.
+xgboost-cpu==3.2.0 \
+    --hash=sha256:9c10b1653e1a689bf4094a328144cf3633c9be0e5217a76fbdc2fde6abcb2950 \
+    --hash=sha256:896b9e2bc52ec0921edf92ddd1cebedf47032e94992b7aca0293524d380ce6e9
